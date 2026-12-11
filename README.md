@@ -27,6 +27,9 @@ positive number for the estimated percentage of the grade, and `null` when a
 project is mentioned but its grade share is not stated. The matching grading
 excerpt is stored in `projectSource` when available.
 
+Course bookmarks are saved in the current browser's local storage and can be
+shown with the **Saved** filter.
+
 ## Update for a new semester
 
 See `UPDATE_GUIDE.md`.

@@ -108,6 +108,7 @@ mark{background:var(--amber-soft);color:inherit;border-radius:2px;padding:0 1px}
 .meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .meta .tag{font-size:12.5px;border:1px solid var(--line);border-radius:6px;padding:1px 8px;color:var(--muted);font-variant-numeric:tabular-nums}
 .meta .tag b{color:var(--ink);font-weight:600}
+.bookmark-action{display:flex;align-items:center;gap:10px;margin:10px 0}
 .facs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
 .sheet h2{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:22px 0 6px;font-weight:600}
 .txt{white-space:pre-line;overflow-wrap:anywhere;max-width:68ch}
@@ -115,6 +116,7 @@ mark{background:var(--amber-soft);color:inherit;border-radius:2px;padding:0 1px}
 details.raw{margin-top:22px;border:1px solid var(--line);border-radius:8px;padding:8px 12px}
 details.raw summary{cursor:pointer;font-weight:600;color:var(--muted)}
 .note{color:var(--muted);font-size:13px}
+.save-error{color:#B42318;font-size:12px}
 .credit{margin-top:34px;font-size:12px;color:var(--muted)}
 
 @media (max-width:860px){
@@ -189,7 +191,7 @@ var SECTIONS=[
  {id:'biz',name:'Product, Business & Innovation'},
  {id:'hum',name:'Humanities, Society & Arts'}
 ];
-var C=[], byId={}, state={q:'',view:'sec',cred:null,half:null,fac:null,project:null,years:[],section:null,open:null};
+var C=[], byId={}, state={q:'',view:'sec',cred:null,half:null,fac:null,project:null,years:[],saved:[],savedOnly:false,saveError:'',section:null,open:null};
 var $=function(s){return document.querySelector(s)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function rx(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
@@ -200,6 +202,25 @@ function hl(text,toks){
   return t.replace(re,'<mark>$1</mark>');
 }
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function loadSaved(){
+  var raw=store('iiit-course-finder:saved');
+  if(!raw) return [];
+  try{
+    var ids=JSON.parse(raw);
+    return Array.isArray(ids)?ids.filter(function(id){return typeof id==='number'&&id%1===0}):[];
+  }catch(e){return []}
+}
+function toggleSaved(id){
+  var i=state.saved.indexOf(id);
+  if(i>=0) state.saved.splice(i,1); else state.saved.push(id);
+  if(store('iiit-course-finder:saved',JSON.stringify(state.saved))===null){
+    if(i>=0) state.saved.push(id); else state.saved.splice(state.saved.indexOf(id),1);
+    state.saveError='Could not save bookmarks in this browser.';
+    return false;
+  }
+  state.saveError='';
+  return true;
+}
 
 function prep(){
   C.forEach(function(c){
@@ -222,6 +243,7 @@ function visible(){
     if(state.cred!=null && c.credits!==state.cred) return false;
     if(state.half){ if(state.half==='full'){ if(c.half) return false } else if(c.half.indexOf(state.half)<0) return false }
     if(state.fac && c.faculty.indexOf(state.fac)<0) return false;
+    if(state.savedOnly && state.saved.indexOf(c.id)<0) return false;
     if(state.years.length){
       var years=Array.isArray(c.curriculumYears)&&c.curriculumYears.length?c.curriculumYears.map(String):['other'];
       if(!years.some(function(y){return state.years.indexOf(y)>=0})) return false;
@@ -279,6 +301,7 @@ function renderFilters(){
    +yearOptions.map(function(p){return '<button type="button" class="chip" data-year="'+p[0]+'" aria-pressed="'+(state.years.indexOf(p[0])>=0)+'">'+p[1]+'</button>'}).join('')+'</div>';
   h+='<div class="fgroup"><span class="flabel">Project work</span>'
    +[['with','With project'],['none','No project'],['hide','Hide project courses'],['10+','10%+'],['20+','20%+'],['30+','30%+'],['40+','40%+'],['50+','50%+']].map(function(p){return '<button type="button" class="chip" data-project="'+p[0]+'" aria-pressed="'+(state.project===p[0])+'">'+p[1]+'</button>'}).join('')+'</div>';
+  h+='<div class="fgroup"><span class="flabel">Bookmarks</span><button type="button" class="chip" data-saved-only="1" aria-pressed="'+state.savedOnly+'">Saved ('+state.saved.length+')</button></div>';
   if(state.fac) h+='<div class="fgroup"><span class="flabel">Professor</span><button type="button" class="chip fac" data-clearfac="1">'+esc(state.fac)+' &times;</button></div>';
   h+='<div class="status" id="status" aria-live="polite"></div>';
   $('#filters').innerHTML=h;
@@ -346,6 +369,7 @@ function openCourse(id,push){
    +(c.curriculumYears&&c.curriculumYears.length?'<span class="tag">UG curriculum year <b>'+c.curriculumYears.join(', ')+'</b></span>':'<span class="tag">Elective / no fixed UG year</span>')
    +(c.projectWeight>0?'<span class="tag">Project work <b>~'+c.projectWeight+'%</b> of grade</span>':(c.projectWeight===0?'<span class="tag">No project in grading</span>':''))
    +(c.code==='TBD'?'<span class="tag">Course number to be assigned</span>':'')+'</div>'
+   +'<div class="bookmark-action"><button class="ib" type="button" data-save="'+c.id+'" aria-pressed="'+(state.saved.indexOf(c.id)>=0)+'">'+(state.saved.indexOf(c.id)>=0?'Saved':'Save course')+'</button><span class="save-error" role="status" aria-live="polite">'+esc(state.saveError)+'</span></div>'
    +'<h2 style="margin-top:6px">Professors</h2><div class="facs">'+c.faculty.map(function(f){return '<button type="button" class="chip fac" data-fac="'+esc(f)+'">'+esc(f)+'</button>'}).join('')+'</div>'
    +(c.facultyRaw!==c.faculty.join(' + ')&&/\(|Coordinat|taught/i.test(c.facultyRaw)?'<div class="note">As listed: '+esc(c.facultyRaw)+'</div>':'')
    +block('Programme',c.prog)+block('Prerequisites',c.prereq)+block('Course outcomes',c.co)+block('Syllabus',c.syl)+block('Books and references',c.books)+block('Grading',c.assess)
@@ -379,6 +403,8 @@ document.addEventListener('click',function(e){
   var hf=t.closest('[data-half]'); if(hf){ var v=hf.getAttribute('data-half'); state.half=state.half===v?null:v; render(); return }
   var pj=t.closest('[data-project]'); if(pj){ var v=pj.getAttribute('data-project'); state.project=state.project===v?null:v; render(); return }
   var yr=t.closest('[data-year]'); if(yr){ var v=yr.getAttribute('data-year'); var i=state.years.indexOf(v); if(i>=0) state.years.splice(i,1); else state.years.push(v); render(); return }
+  if(t.closest('[data-saved-only]')){ state.savedOnly=!state.savedOnly; render(); return }
+  var sv=t.closest('[data-save]'); if(sv){ var id=+sv.getAttribute('data-save'); var ok=toggleSaved(id); if(ok) render(); if(state.open===id) openCourse(id,false); return }
   var cp=t.closest('[data-copy]'); if(cp){ copySection(cp); return }
   var sl=t.closest('a[data-sec]'); if(sl){ e.preventDefault(); state.section=sl.getAttribute('data-sec'); var el=document.getElementById('s-'+state.section); if(el) el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'}); document.querySelectorAll('.nav a').forEach(function(a){a.classList.toggle('on',a===sl)}); return }
   if(t.closest('[data-noop]')){ e.preventDefault() }
@@ -422,7 +448,7 @@ fetch('data/courses.json').then(function(r){ if(!r.ok) throw new Error(r.status)
     var brand=document.querySelector('.brand');
     if(brand){ brand.innerHTML=esc(semester+' Course Finder')+'<small>Syllabus '+esc(version)+' &middot; '+esc(date)+'</small>'; }
   }
-  prep(); render();
+  prep(); state.saved=loadSaved().filter(function(id){return !!byId[id]}); render();
   var m=/^#c(\d+)$/.exec(location.hash); if(m) openCourse(+m[1],false);
 }).catch(function(){
   $('#main').innerHTML='<div class="empty"><strong>Could not load the course data</strong>Reload the page to try again.</div>';
