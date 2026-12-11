@@ -6,19 +6,21 @@ from pathlib import Path
 
 
 def estimate_project_weight(course):
-    text = " ".join(str(course.get(key, "") or "") for key in (
-        "assess", "name", "syl", "prog", "teach"
-    ))
-    low = text.lower()
-    match = re.search(r"project.{0,80}?(\d{1,3})\s*%", low)
+    assessment = str(course.get("assess", "") or "")
+    if not assessment.strip():
+        return 14
+    if not re.search(r"\bprojects?\b", assessment, re.I):
+        return 0
+
+    match = re.search(r"\bprojects?\s+(\d{1,3})\b", assessment, re.I)
     if match:
         return min(int(match.group(1)), 100)
-    if re.search(r"\bno project\b|\bwithout project\b", low):
-        return 0
-    if re.search(r"\bproject\b", low):
-        percentages = [int(n) for n in re.findall(r"(\d{1,3})\s*%", text)]
-        return max((n for n in percentages if n <= 100), default=40)
-    return 14
+
+    match = re.search(r"\bprojects?\b.{0,80}?(\d{1,3})\s*%", assessment, re.I)
+    if match:
+        return min(int(match.group(1)), 100)
+    percentages = [int(n) for n in re.findall(r"(\d{1,3})\s*%", assessment)]
+    return max((n for n in percentages if n <= 100), default=40)
 
 
 def main():
@@ -48,8 +50,7 @@ def main():
         for field in ("code", "name", "ltpc", "credits", "faculty", "sec"):
             if field not in course or course[field] in ("", None, []):
                 problems.append(f"{course.get('code', course_id)}: missing {field}")
-        if "projectWeight" not in course:
-            course["projectWeight"] = estimate_project_weight(course)
+        course["projectWeight"] = estimate_project_weight(course)
 
     output = {
         "meta": {

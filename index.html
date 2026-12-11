@@ -226,7 +226,7 @@ function visible(){
       var w=typeof c.projectWeight==='number'?c.projectWeight:14;
       if(state.project==='hide' && w>=10) return false;
       if(state.project==='with' && w<10) return false;
-      if(state.project==='none' && w>=10) return false;
+      if(state.project==='none' && w!==0) return false;
       if(/^([0-9]+)\+$/.test(state.project)){ var min=+state.project.slice(0,-1); if(w<min) return false }
     }
     return matches(c,toks);

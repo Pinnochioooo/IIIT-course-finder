@@ -28,7 +28,7 @@
       "books": "1. R. Motwani and P. Raghavan (1995), Randomized Algorithms, Cambridge University Press.USA.\n2. J. JaJa (1992), Introduction to Parallel Algorithms, Addison-Wesley, USA.\n3. G. Tel (2000).Distributed Algorithms,2nd Edition, Cambridge University Press. USA.",
       "teach": "The course lectures will include activities that promote the understanding of the lecture content by using small examples that students work out during the class itself and promote active and participatory learning. A good part of the lecture will involve problem solving and finding solutions to problems rather than expositing known material. In class tests that are held periodically are useful as summative assessments. Homework assignments are designed to reiterate the material covered in class lectures and also solve problems that are based on simple extensions of concepts described in the lectures.",
       "assess": "– Homeworks: 20%\n– In-class Objective Tests: 20%\n– Quiz1: 15%\n– Quiz 2: 15%\n– End Exam: 30%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 2,
@@ -50,7 +50,7 @@
       "books": "No single textbook but topics will be taken from multiple books & publications Semiconductor Physics and Devices by Donal Neamen Semiconductor Optoelectronics by Jasprit Singh Fundamentals of modern VLSI devices by Ning & Taur Device Electronics for ICs by Muller and Kamins Fundamentals of Semiconductor fabrications by May & Size\nReferences:\nIEEE Journal: Electron Devices, Reliability E-book Links: -",
       "teach": "",
       "assess": "Type of Evaluation Weightage (in %)\nWeekly Evaluations in Tutorial 20 Class Quiz (weekly) 20 Homeworks 10 Midterm 25 Endterm 25",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 3,
@@ -72,7 +72,7 @@
       "books": "1. Cheng, F.Y. “Matrix Analysis of Structural Dynamics”, M. Dekke, NY, 2000.\n2. Menon, D. \"Structural Analysis\", Narosa Publishing House, 2008.\n3. Kanchi, M.B. “Matrix Analysis of Structural Analysis”, John Willey & Sons, 2 nd Edition 1999.\n4. Kasmali A. “Matrix Analysis of Structures”, Brooks/Cole Publishing Co., 1999.\n5. Gere, W. and Weaver, J.M. “Matrix Analysis of Structural Analysis”, 3rd Edition, Van Nostrand Reinhold, NY, 1990.\n6. Martin, H.C. “Introduction to Matrix Method of Structural Analysis”, McGraw Hill Book Co., 1996.\n7. Menon, D. \"Advanced Structural Analysis\", Narosa Publishing House, 2009.\n8. Ghali, A., Neville, A.M. and Brown, T.G. \"Structural Analysis: A Unified Classical and Matrix Approach\" 6th Edition, Chapman & Hall, 2007.\n9. Mcguire, W, Gallagher R.H., Ziemian, R.D. “Matrix Structural Analysis”, 2nd Edition, John Wiley & Sons, Inc., 2000.\n10. Wong, M.B. “Plastic Analysis and Design of Steel Structures”, Elsevier Publications, 2009.\n5.",
       "teach": "In this course, the main objective is to enable the student to have a good grasp of all the fundamental issues in these advanced topics in structural analysis, besides enjoying the learning process, developing analytical, and intuitive skills.\n6.",
       "assess": "Assignments and Quizzes - 40% Mid Semester Exam - 25% End Semester Exam - 35%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 4,
@@ -138,7 +138,7 @@
       "books": "1.Fundamentals of Microelectronics by Behzad Razavi\n2. Microelectronics Circuits by Sedra and Smith\n5.",
       "teach": "Students will be applying the lecture discussion to solved examples shared with them in the class. The assignments given will reinforce the concepts. Class room learning will be done in interactive method as much as possible. Occasionally self assessment test (1minute paper) will be given. In lab class, students will make simple circuits using simple basic components.\n6.",
       "assess": "Type of Evaluation [3 credit\u0002lecture] Weightage (in %) Mid Sem Exam 1 15* Mid Sem Exam 2 15* End Exam 15* Assignments 25 Mini Project 25 1 minute paper (in class) [weekly prescheduled] 5",
-      "projectWeight": 40
+      "projectWeight": 25
     },
     {
       "id": 7,
@@ -182,7 +182,7 @@
       "books": "1. L H Sai, and P Kjcerbye (2001), “Structural Precast Concrete Handbook”, Building andConstruction Authority, 2nd Ed., Singapore.\n2. K S Elliott (2019), “Precast Concrete structures”, CRC Press, 2 nd Ed., USA.\n3. M K Hurst (2003), “Prestressed Concrete Design”, E & FN SPON, 2 nd Ed., London.\nReference Books :\n1. H Wilden (2017), “PCI Design Handbook: Precast and Prestressed Concrete”, PCI Institute, 8 th Ed., Chicago.\n2. “Precast Construction Technology”, Building Materials & Technology Promotion Council, 2019.\n\nE-book Links :\n1. https://www1.bca.gov.sg/docs/default-source/docs-corp-news-and-publications/publications/for\u0002industry/buildability-series/1structural_precast_concrete_handbook_lowres_compressed.pdf\n2. http://students.aiu.edu/submissions/profiles/resources/onlineBook/w3s7W6_Precast%20Concrete%20Str uctures.pdf\n3. https://www.pci.org/ItemDetail?iProductCode=EPUB-MNL-120-17&Category=EPUB\n4. https://railtec.illinois.edu/wp/wp-content/uploads/Nawy-2009-Prestressed-Concrete.pdf",
       "teach": "Lectures on theoretical concepts and principles, followed by analysis and design examples using manual approach as well as software. Students will be encouraged to apply concepts taught in class in individual assignments and group projects. Project based learning through application of computer software and programming language. Efforts will be made to organize an industrialguest lecture to make students learn about the practical aspects and field implementation of the course.",
       "assess": "End Sem Exam 35 Assignments 10 Project 20",
-      "projectWeight": 40
+      "projectWeight": 20
     },
     {
       "id": 9,
@@ -205,7 +205,7 @@
       "teach": "1. Classroom Lectures.\n2. Bi-weekly tutorials for understanding formulations from first principles and design process.\n3. Term project for understanding the design process in detail using analytical numerical methods (Design software).\n4. Active learning by students.",
       "assess": "Type of Evaluation Weighta ge (in %) Quiz-1 10 Mid Sem Exam 20 Quiz-2 10 End Sem Exam 30 Assignments 10 Project 20",
       "raw": "Title of the Course : Analysis and Design of Bridge Structures\nFaculty Name : Jofin George\nNameoftheProgram : Computer Aided Structural Engineering (CASE)\nCourseCode : CE1.609 Credits 4 L- T -P : 3-1-0 Semester, Year : Spring2027 Pre-Requisites\n1. Structural Analysis Type of Evaluation Weightage (in %) Quiz-1 10 Mid SemExam 15 Quiz-2 10\n\n2. Basic understanding of Structural Design\n3. Strength of Materials Course Outcomes (COs) :\nCO1: Description of basic typologies and structural components of bridges.\nCO2: Quantitative comparison of load transfer mechanisms and structural behaviour of different bridge typologies.\nCO3: Apply basic concepts of structural modelling of bridges in concurrence with codal recommendations.\nCO4: Expertise on Earthquake resistant design of bridges.\nCO5: Perform structural analysis and design of bridge infrastructure.\nCO6: Evaluate the bridge performance using skills acquired in CO3, CO4 and CO5.\nPreferred Textbooks Chen,W.-F., and Duan,L., (Eds.) (2000), Bridge Engineering Handbook Reference Books\n1. Krishna Raju,N., (2009), Design of Bridges, Oxford & IBH Publishing CompanyPrivate Limited, New Delhi.\n2. Parke,G., and Hewson,N, (Eds.), (2008), ICE Manual of Bridge Engineering,Second Edition, Thomas Telford Limited, London, UK.\n3. Zhao,J.J., and Tonias,D.E., (2012), Bridge Engineering – Design, Rehabilitationand Maintenance of Modern Highway Bridges, Third Edition, McGraw Hill, New York.\n4. Priestley,M.J.N., Seible,F., and Calvi,G.M., (1996), Seismic Design and Retrofitof Bridges, John Wiley & Sons, Inc.\n5. Hendy,C.R., and Smith,D.A., (2010), Designers’ Guide to EN 1992-2 –Eurocode 2 Design of Concrete Structures.\n6. Part 2 Concrete Bridges, Thomas Telford Limited, London, UK.\nGrading Plan Type of Evaluation Weighta ge (in %) Quiz-1 10 Mid Sem Exam 20 Quiz-2 10 End Sem Exam 30 Assignments 10 Project 20",
-      "projectWeight": 40
+      "projectWeight": 20
     },
     {
       "id": 10,
@@ -295,7 +295,7 @@
       "books": "",
       "teach": "The course is on Imagination, aesthetic sensibility, goodness in life and improving humanities skill. This is achieved b Education. The course does not focus on creating artists out of the students which would be intense, but the course form is secondary, while the means to achieve is primary. The course introduces the students to the thought and th appreciation. The course explains the confluence of art and other popular knowledge systems.\n6.",
       "assess": "It is a 2-credit course The semester evaluations are based on the participation of students in the sessions.",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 14,
@@ -318,7 +318,7 @@
       "books": "Learning Statistics with R by Danielle Navarro:\nhttps://learningstatisticswithr.com/lsr-0.6.pdf\nLecture slides and supplementary reading materials (journal articles, books/book chapters, online resources) will be uploaded on the course page on Moodle.\nReference Books : NA E-book Links : https://learningstatisticswithr.com/lsr-0.6.pdf",
       "teach": "methods employed in the analysis of behavioral and other data. The material will be delivered as a combination of lectures and practical sessions. In the practical sessions, students will be provided with data and code snippets to help them practice the concepts taught in the lectures. They will also receive regular problem sets/assignments/mini- projects which will comprise the majority of the course evaluation. We will primarily rely on R for statistical analysis but may also use other tools as deemed appropriate for the material being covered.",
       "assess": "(The table is only indicative) Description Percentage Assignments 30 Mini-project 20 2 Quizzes (10% each) 20 End sem exam 30 Total 100 Bonus Max 5% (submission of in-class problem sets, mini-project presentations)",
-      "projectWeight": 10
+      "projectWeight": 20
     },
     {
       "id": 15,
@@ -362,7 +362,7 @@
       "books": "Fundamentals of Financial Management, Author(s): Eugene F. Brigham | Joel F. Houston\nReference Books :\n• Finance: The Basics by Erik Banks. Author: Erik Banks Publisher: Routledge.\n• Finance Sense: Corporate Finance For Non-Finance Executives by Chandra Author: Prasanna Chandra",
       "teach": "I believe in inclusive teaching with involvement from the class as much as possible. I tend to keep the teaching and learning hand in hand and ensure we teach, learn and evaluate as we go. This helps students to pace the subject well and also makes them accustomed to the subject in a better way. I keep quizzes and assignments to include them in the classes as much as possible. We keep the Case studies and hands\u0002on culture intact.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 10 Mid SemExam 20 Quiz-2 10 End Sem Exam 40 Assignments 20",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 17,
@@ -384,7 +384,7 @@
       "books": "Introduction to Causal Inference from a Machine Learning Perspective, Brady Neal, December 17, 2020\nReference Books :\n1. Judea Pearl. 2009. Causality: Models, Reasoning and Inference (2nd. ed.). Cambridge University Press, USA.\n2. Hern´an, M.A., and J.M. Robins. 2020. Causal Inference: What If ? Boca Raton: Chapman & Hall / CRC.\n3. Jonas Peters, Dominik Janzing, and Bernhard Schlkopf. 2017. Elements of Causal Inference:\nFoundations and Learning Algorithms. The MIT Press.",
       "teach": "its applications in practice. Hence, it will involve a lot of discussion in class. There are two programming assignments that will help students to work in groups. There are also a use case study and paper reading and presentation which have to be done in groups.\n--------------------------------------------------------------------------------------------------------------------------------------------------------------",
       "assess": "Type of Evaluation Weightage (in %) Mid Sem Exam 20% End Sem Exam 40% Scribing 6% Programming Assignments (2 x 8%) 16% Paper Presentation 8% Use Case Development and Report Writing on it 10%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 18,
@@ -406,7 +406,7 @@
       "books": "1. Classical Dynamics of Particles and Systems by S T Thornton and J B Marion\n2. Course Of Theoretical Physics, Vol. 1 Mechanics by L D Landau & E M Lifshitz\n3. Classical Mechanics by H Goldstein\n5.",
       "teach": "This is the basic course on Classical Mechanics. The focus would be on concepts and intuition building with reasonable stress on the underlying mathematical structure.\n6.",
       "assess": "Assignments + Quizzes – (60%), Final exam (40%)",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 19,
@@ -473,7 +473,7 @@
       "books": "No text book is available on this topic. Apart from the general reference books, list of readings will be assigned for various topics (sample references given below).\nReferenceBooks :\nGrace Lindsey (2021). Models of the Mind: How Physics, Engineering and Mathematics Have Shaped Our Understanding of the Brain. Bloomsbury Publisher (General Reading) Pearl, J. & Mackenzie, D. (2018). The Book of Why: The New Science of Cause and Effect. Basic Books. (General Reading) V. Srinivasa Chakravarthy (2019). Demystifying the Brain: A Computational Approach (1st Edition), Springer, Singapore. (General Reading) Shimon Edelman (2008). Computing the Mind: How the Mind Really Works. New York: Oxford University Press, 2008 Kenji Doya, Shin Ishii, Alexandre Pouget, Rajesh PN Rao (2007). Bayesian brain: Probabilistic approaches to neural coding. MIT press Rumelhart, D.E., J.L. McClelland and the PDP Research Group (1986). Parallel Distributed\nProcessing: Explorations in the Microstructure of Cognition. Volume 1: Foundations, & Volume 2:\n\nPsychological and Biological Models, Cambridge, Massachusetts: MIT Press (Still a classic, highlights various issues in Cognitive Science & Computational Models) C. M. Bishop (2006). Pattern Recognition and Machine Learning. Springer.\nI. Goodfellow, Y. Benjio, A. Courville (2016). Deep Learning. MIT Press\n\nExample Readings/Viewings:\nJacob, RT Pramod, Harish Katti, SP Arun (2021), Qualitative similarities and differences invisual object representations between brains and deep networks, Nature Communications, 12,\n1872.https://doi.org/10.1038/s41467-021-22078-3 Martin Schrimpf, Idan Asher Blank, Greta Tuckute, Carina Kauf, Eghbal A. Hosseini, Nancy Kanwisher, Joshua B. Tenenbaum, Evelina Fedorenko (2021). The neural architecture of language:\nIntegrative modeling converges on predictive processing. Proceedings of the National Academy of Sciences Nov 2021, 118 (45) e2105646118; DOI: 10.1073/pnas.2105646118 Marcus, G. (2020). The Next Decade in AI: Four Steps Towards Robust Artificial Intelligence.\nhttps://arxiv.org/abs/2002.06177.\nManfred Eppe, Christian Gumbsch, Matthias Kerzel, Phuong Nguyen, Martin V. Butz, and Stefan Wermter (2020). Hierarchical principles of embodied reinforcement learning: A review.\narXiv:2012.10147v1 Matt Botvinick (Jul 3, 2020): Neuroscience, Psychology, and AI at DeepMind | Lex Fridman Podcast #106https://www.youtube.com/watch?v=3t06ajvBtl0&ab_channel=LexFridman Yoshua Bengio and Gary Marcus on the best way forward for A",
       "teach": "Lectureswillinitiallyintroducethemotivationsandconcepts,illustratedwithsimplerexamples.This will be followed by assignments and in-class presentation of relevant papers that will ensure that the students are engaged with the methods and the debates. Deeper lectures and final projectare expectedtoleadthestudentstoabroaderbutmoreconcreteunderstandingoftheissuesinCogsci& AI. The practical (programming) assignments and the final project (with significant programming component) give hands-on experience of application of ML and DL algorithms for problems in cognitiveneuroscience.",
       "assess": "",
-      "projectWeight": 40
+      "projectWeight": 14
     },
     {
       "id": 22,
@@ -495,7 +495,7 @@
       "books": "• U. Madhow,“Introduction to Communication Systems,” Cambridge University Press, 2014.\n• J.G.Proakis, M.Salehi, “Fundamentals of Communication Systems”, Pearson Education 2006.\n• B.P.Lathi, “Modern Digital and Analog Communication Systems”, 3rd Edition, Oxford University Press, 2007.\n5.",
       "teach": "Lectures will be integrating ICT into classroom teaching, active learning by students, followed by weekly tutorials involving problem solving,and project-based learning by doing theoretical and simulation assignments.\n6.",
       "assess": "Quizzes: 20\nMidSem: 20\nAssignments: 20\nFinal Quiz: 40",
-      "projectWeight": 40
+      "projectWeight": 0
     },
     {
       "id": 23,
@@ -541,7 +541,7 @@
       "teach": "Lectures develop compiler concepts through tensor and model examples. Tutorials use PyTorch compilation, MLIR and scheduling exercises with correctness checks and reproducible timing. Assignments progress from profiling and rewriting to schedule optimization and a learned cost model. Students critique selected papers and compare heuristics, search and learned policies using held-out workloads and fixed budgets. A team project uses a proposal, implementation milestones, a reproducibility package, a report and an oral presentation.\n==========================================================================",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 10 Mid Sem Exam 10 Quiz-2 10 End Sem Exam 25 Assignments 10 Project 30 Class Participation 5",
       "raw": "Title of the Course : Compilers for Machine Learning Faculty Name(s) : Suresh Purini\nName of the Program: B.Tech in Computer Science and Engineering\nCourse Code : TBD\nCredits : 4 (proposed) L - T – P : 3 - 1 - 0 (proposed) (L - Lecture hours, T-Tutorial hours, P - Practical hours) Semester, Year :\nPre-Requisites Compiler construction, including intermediate representations and basic program analysis; data structures and algorithms; computer architecture; Python/C++ programming; basic machine learning and linear algebra.\nCourse Outcomes\nCO1. Analyze ML execution pipelines and identify compute, memory and compilation bottlenecks using profiling and performance models.\nCO2. Represent tensor computations in graph and multi-level intermediate representations, and implement semantics-preserving rewrites and lowering passes.\nCO3. Design and evaluate CPU and GPU tensor schedules using tiling, fusion, vectorization and parallel mapping.\nCO4. Evaluate compiled ML execution across input shapes, accounting for specialization, memory planning, runtime dispatch and compilation overhead.\nCO5. Build and evaluate learned cost models and optimization policies against heuristic and search baselines using held-out workloads and equal tuning budgets.\nCO6. Conduct a team compiler project through literature review, problem scoping, implementation and reproducible experiments, and communicate results in a report and presentation.\n\nCourse Topics The first three quarters of the course will focus on Compilers for ML, and the final quarter will focus on ML for Compilers.\nModule 1. ML execution stack and performance analysis. Framework execution, graph capture, tracing, static and dynamic shapes, specialization, latency and throughput, arithmetic intensity and profiling.\nTutorial: trace and benchmark a small inference workload.\nModule 2. Tensor representations and progressive lowering. Tensor semantics, graph IR, SSA, MLIR operations and dialects, structured tensor and loop representations, rewrite legality and lowering.\nTutorial: inspect representations and implement a simple rewrite.\nModule 3. Graph and tensor optimizations. Algebraic simplification, operator fusion, layout transformations, dependence analysis, loop interchange, tiling, locality and vectorization. Introduce transformation schedules through TensorIR and the MLIR Transform dialect. Tutorial: optimize matrix multiplication and validate numerical results.\nModule 4. Hardware mapping and runtime systems. GPU execution model, thread and block mapping, memory coalescing, shared memory and matrix instructions; bufferization, allocation, memory planning, dynamic dispatch and asynchronous execution. Tutorial: compare schedules and analyze memory use.\nModule 5. Model compilation and autotuning. PyTorch compilation pipeline, framework integration, compile-time and steady-state measurements, legal schedule search spaces and measurement-driven autotuning. Tutorial: benchmark compiled inference across shapes and collect schedule measurements.\nModule 6. ML for compiler optimization. Program and schedule features, learned performance prediction and ranking, training data collection, optimization selection, phase ordering and reinforcement learning formulations. Evaluate generalization across shapes and workloads, distribution shift, tuning overhead and fallback policies. Tutorial: train a cost model from Module 5 data and compare with fixed heuristics and search under equal budgets.\nReference Books Machine Learning Compiler, online book. Selected chapters on tensor program abstraction, end-to-end execution, automatic optimization, GPU acceleration and graph optimization. https://book.mlc.ai/ Aho, Lam, Sethi and Ullman, Compilers: Principles, Techniques, and Tools, second edition. Background reference for IRs, analysis and optimization.\nAussie AI online book. Selected background reading on AI execution and optimization.\nhttps://www.aussieai.com/book/toc E-book Links and Online Course Resources Machine Learning Compiler online book. https://book.mlc.ai/ ApX, ML Compiler & Runtime Optimization Techniques. https://apxml.com/courses/compiler-runtime\u0002optimization-ml UIUC, Machine Learning for Compilers and Architecture, Fall 2023.\nhttps://mlcomp.cs.illinois.edu/fa2023/ UIUC, Machine Learning for Compilers and Architecture, Fall 2022.\nhttps://charithm.web.illinois.edu/cs598cm/fa2022/ UIUC CS 526, Advanced Compiler Construction, Spring 2026.\nhttps://charithm.web.illinois.edu/cs526/sp2026/ Aussie AI online book contents. https://www.aussieai.com/book/toc\n\nPyTorch ASPLOS 2024 workshop. https://github.com/meta\u0002pytorch/workshops/blob/master/ASPLOS_2024/README.md Stanford CS149, Domain-Specific Programming Systems and AI-Driven Performance Optimization.\nhttps://gfxcourses.stanford.edu/cs149/fall25/lecture/aiperfoptimization/ MLIR Transform dialect documentation. https://mlir.llvm.org/docs/Dialects/Transform/ Grading Plan Type of Evaluation Weightage (in %) Quiz-1 10 Mid Sem Exam 10 Quiz-2 10 End Sem Exam 25 Assignments 10 Project 30 Class Participation 5",
-      "projectWeight": 40
+      "projectWeight": 30
     },
     {
       "id": 25,
@@ -586,7 +586,7 @@
       "books": "PBRT V3(Available for free: https://www.pbr-book.org/3ed-2018/contents)\nReference Textbooks:PBRT V3(Available for free: https://www.pbr-book.org/3ed-2018/contents)",
       "teach": "by understanding the physics of light transport. We will look at how light propagates in the real world and perform a simulation of it in virtual worlds. By doing this, we will learn about ray tracing or path tracing, which is the industry standard to generate photorealistic images for applications like VFX, architecture visualization (or any visualizations) and now even games (primarily with NVIDIA RTX).\nThis course lies at the intersection of art, computer science and physics and should be interesting to teach as well as for students to take.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz 10 % Final Exam 35 % Assignments 55 %",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 27,
@@ -610,7 +610,7 @@
       "teach": "Lectures are conducted in a highly interactive fashion. Use of various system tools such as compilers, assemblers, loaders, linkers, simulators etc. are demonstrated live in the class. Assignments include assembly language programming, digital system design exercises such as Arithmetic and Logic Unit Design, programming using system calls. Most of the ideas introduced in the class are emphasized through these assignments. Teaching Assistants and Faculty conduct office hours every day. Thus students have continuous access to resources to get their doubts clarified and seek any extra help that is required. Some times students are encouraged to come to the board and explain the novel design ideas they came up with while solving assignments or mini-projects.\n6.",
       "assess": "1. Programming Assignments (5 to 6) :25 percent\n2. Two Quizes: 2 x 10 percent\n3. Mid Term: 20 percent\n4. Final Exam: 35 percent",
       "raw": "Title of the Course : Computer Systems Organization\nFaculty Name : Deepak Gangadharan and Abhishek Kr. Singh\nCourse Code : CS2.201 L-T-P : 3-1-0.\nCredits 4 (L = Lecture Hours, T = Tutorial Hours, P = Practical Hours)\nName of the Academic Program:B.Tech in Computer Science and Engineering Semester, Year : Spring 2027\n\n1. Prerequisite Course / Knowledge:\nDigital logic circuits and design. Combinational and Sequential Circuits. Fundamentals of Programming.\n2. Course Outcomes (COs) After completion of this course successfully, the students will be able to:\nCO-1:Explain the Von Neumann Model of Computing. Describe all the steps involved in the execution of a program: composition, compilation, assembly, linking, loading and hardware interpretation of the program instructions. (Cognitive Level: Understand)\nCO-2:Describe the instruction set architecture design principles. Show how programming language constructs can be mapped to sequences of assembly language instructions. Analyze and assess any given ISA. (Cognitive\nLevels: Analyze and Evaluate)\nCO-3: Describe processor design architectural approaches. Compare and contrast sequential designs with pipelined designs. Propose new architectural approaches to optimize on performance and hardware costs (Cognitive Levels: Apply, Analyze and Create)\nCO-4:Describe the basic functionality of an operating system. Clearly explain the system call interface, its design and implementation. Build systems akin to a bash shell, file server etc. using system calls. (Cognitive\nLevels: Understand and Apply)\nCO-5:Describe the basics of process control and management. (Cognitive Levels: Understand and Apply)\nCO-6:Describe the principles of virtual memory management. Analyze various memory management schemes for process isolation and physical memory utilization across multiple processes (Cognitive Levels: Understand, Apply and Analyze)\n3.",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 28,
@@ -655,7 +655,7 @@
       "books": "1. Python refernce book: https://docs.python.org/3.5/tutorial/\n2. https://www.learnpython.org/\n5.",
       "teach": "After going over the theory in the first lecture, the next two meetings (1 lecture and 1 turotiral) will be hands on practice, after which student will hand in the submssion for that Unit. Students are encouraged to form small groups and work through the compter programming and solving teh problems.\n6.",
       "assess": "Each unit will have a submission of a workbook. All submissions will be given equal weightage and will have a weightage of 75% of the grade. An endsem will be conducted which will have one problem, and will have a weightage of 25%; the problem will be choosen to have (a) graphical visualsation, (b) use of one or more scientific modules in python and (c) some amount of theory covered in the lectuers.",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 30,
@@ -721,7 +721,7 @@
       "books": "Quantum Continuous Variables by A. Serafini\nReference Books :Above book and various research papers E-book Links :",
       "teach": "throughout the class hours. I will present the course with good mathematical rigor so that students can apply the techniques themselves to various other problems. The assignments will be thought provoking and will be at the edge of current state-of-the-art theory.",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 20 Quiz-2 20 End Sem Exam 25 Assignments 35",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 33,
@@ -838,7 +838,7 @@
       "teach": "",
       "assess": "Type Weightage in percentage Quizzes/assignments 10 Class Participation 10 Mid-term 20 End term 35 Project 25 =================================================================",
       "raw": "Title of the Course : Debates in Indian Philosophy\nFaculty Name : Saurabh Todariya\nName of the Academic Programs : B.Tech. in CSE & ECE\nCourse Code : HS0.306 L-T-P : 3-0-0 (L = Lecture hours, T = Tutorial hours, P = Practical hours)\nCREDITS : 04\n1. Prerequisite: Nil\n2. Course Outcomes (COs):\nAfter completion of this course successfully, the students will be able to:\n CO1: identify the difference between argument and rhetoric.\n CO2: identify and explain the difference between dualism, realism and pluralism.\n CO3: analyze the difference between cognition, self and memory.\n C04: examine and identify the debates on knowledge and its validation.\n CO5: evaluate the debates in the domain of moral philosophy and apply it in different contexts.\n3.",
-      "projectWeight": 40
+      "projectWeight": 25
     },
     {
       "id": 38,
@@ -860,7 +860,7 @@
       "books": "Software Engineering – A Practitioner’s Approach, 10th Edition, Roger Pressman.\n5.",
       "teach": "The proposed course provides an introduction to software engineering concepts and techniques to undergraduate students using project based methodology. Students work in a small teams to deliver a software system that are proposed by real industrial clients. The course content and project introduces various software technologies, process and project management skills that are needed for the delivery of software in a team setting.\n6.",
       "assess": "Component Percentage (%) Project 40 Client Feedback (R1 1% + R2 3%) 4 Coding Assignments (4) 20 Quizzes (Q1 + Q2, no midterm) 12 Class submissions (3 Questions) 4 Class Assignments 8 End Exam/Research Paper 12 TOTAL 100",
-      "projectWeight": 1
+      "projectWeight": 40
     },
     {
       "id": 39,
@@ -882,7 +882,7 @@
       "books": "1. Boyce di-Prima, Elementary Differential Equations and Boundary Value Problems (John Wiley and sons)\n2. S.L. Ross, Differential Equation, Fourth Edition, JohnWiley& Sons, 1984.\nReference Books:\n1.M.W. Hirsch, S. Smale, R.L. Devaney, Differential Equations, Dynamical Systems, and an Introduction to Chaos, Third edition, Academic Press, 2013.\n2. M. Braun, Differential Equations and their applications, Fourth Edition, Springer, 1993\n3. Erwin Kreyszig, “Advanced Engineering Mathematics”, Wiley",
       "teach": "• Project-Based Learning (PBL): Students work on a project over an extended period, culminating in a final product or presentation that demonstrates mastery of skills and knowledge.\n• Problem-Based Learning (PBL): Students learn by actively working to solve a complex, real-world problem, which requires them to research and apply knowledge.\n• Inquiry-Based Learning: Students are encouraged to ask questions and explore topics to discover answers, promoting a deeper and more self-directed learning process.\n--------------------------------------------------------------------------------------------------------------------------------------------------------------",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 10 Mid Sem Exam 20 Quiz-2 10 End Sem Exam 30 Assignments 10 Project 20",
-      "projectWeight": 40
+      "projectWeight": 20
     },
     {
       "id": 40,
@@ -1082,7 +1082,7 @@
       "books": "1. Introduction to Electrodynamics by David J Griffiths\n2. Classical Electrodynamics by J D Jackson\n3. The Feynman Lectures on Physics, Volume II\n5.",
       "teach": "This is the basic course on Electrodynamics. The focus would be on concepts and intuition building with reasonable stress on the underlying mathematical structure.\n6.",
       "assess": "Assignments + Quizzes – (60%), Final exam (40%)",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 49,
@@ -1105,7 +1105,7 @@
       "books": "and Smith.\nTeaching-LearningStrategiesinbrief(4to5sentences):\nProjectsarethebestwaytoopenstudentmindstolearningelectronicspractically.Makingprojects that do an exciting real-world task will make students curious to understandelectronicsbetter.Theaimofthissubjectistoprovidetheknowledgeofthefundamentalconceptsre latedtoElectronics.Thelearningwillinvolvehandlingwidevarietyofinstruments while testing, trouble shooting, calibration etc. The study of EW-II will helpstudentstogaintheknowledgeofworkingprinciplesandoperationofdifferentinstruments. During EW-II practical sessions, they will acquirethe requisite skills.\nAssessmentmethodsand weightagesinbrief (4to5sentences):\no Project1:40% o Project2:60%",
       "teach": "",
       "assess": "",
-      "projectWeight": 40
+      "projectWeight": 14
     },
     {
       "id": 50,
@@ -1150,7 +1150,7 @@
       "teach": "The course will consist of interactive lectures and classroom-based tasks which are not graded but mandatory. Students will independently read the articles on the recommended reading list and make notes to support their takeaway from the lectures. The tasks will entail looking at research studies in applied linguistics to better understand the concepts learnt in modules II and III, while they ==================================================================",
       "assess": "Grounded in an Assessment for Learning (AfL) framework, assessment in this course comprises a formative quiz (20%) and a summative research proposal (80%), which constitutes the mid-semester evaluation. The formative quiz assesses\n\nstudents’ understanding of the theoretical foundations and ethical paradigms introduced in Module I. Following the quiz, students will develop an empirical research proposal addressing a novel research question or issue in Applied Linguistics, drawing on methodological and analytical frameworks introduced in\nModules II or III. Students may propose either an experimental study in SLA or the construction of a linguistic corpus. The proposal will provide a comprehensive account of the research rationale, methodological design, ethical reflexivity, ethical decision-making, and relevant procedural protocols.\nType of Evaluation Weightage Quiz (Formative Assessment) 20% Research Proposal (Summative Assessment) 80% Total 100%",
       "raw": "Title of the Course : Ethics in Applied Linguistics Research\nName of the Faculty : Priya Prithiviraj\nName of the Program : B.Tech in CSE and B.Tech in ECE, DD\nCourse Code : HS0.225\nCredits : 2 L - T - P per week (L - Lecture hours, T-Tutorial hours, P - Practical hours): 3-1-0 Semester, Year : Spring, 2027\nPrerequisites: Basics of Ethics (HS0.203a) Course Description This course introduces students to situated research ethics and ethical reflexivity across subdisciplines of Applied Linguistics, with a particular focus on experimental Second Language Acquisition (SLA) and research involving human language data. It examines macroethical considerations, including institutional review procedures and professional codes of conduct, alongside microethics (ethics-in-practice) and context-specific ethical dilemmas that arise throughout the research lifecycle. The course also explores how researchers’ positionality and underlying assumptions shape research practices and their implications for research participants and communities. Key topics include informed consent, participant confidentiality, validity and reliability, research integrity, questionable research practices, and open science. Through case studies, students will engage with ethical challenges in language assessment and measurement, experimental data elicitation, corpus construction and the reuse of language data, with particular attention to multilingual child language research.\nCourse Outcomes By the end of this course, students will be able to:\n● CO1: Explain macroethical principles and microethical considerations in Applied Linguistics research. [Understand]\n● CO2: Analyse ethical issues related to consent, positionality, power, and representation in research involving children and multilingual speakers. [Analyse]\n● CO3: Evaluate the methodological validity, reliability, and ethical implications of language assessment and language data analysis. [Evaluate]\n● CO4: Justify ethical decisions in Applied Linguistics research by applying relevant ethical principles, guidelines, and frameworks. [Evaluate]\n● CO5: Develop ethically informed protocols for the collection, analysis, management, and sharing of human language data. [Create] Course Topics\nModule I: Foundations of Ethics in Applied Linguistics Theoretical foundations and underlying assumptions, macroethics vs microethics (ethics-in-practice), procedural ethics and institutional review board (IRB) protocols,\n\nethics creep, ethical reflexivity and researcher positionality, ethics of care and relational accountability, power asymmetries and researcher-participant relationships, informed consent (dynamic, ongoing, and cross-cultural consent protocols), ethical considerations in research involving children (safeguarding and child assent protocols), participant confidentiality and empirical anonymisation.\nModule II: Ethical Imperatives in SLA Research Research Integrity and Methodological Ethics Researcher degrees of freedom, questionable research practices (QRPs), statistical malpractice (p-hacking, HARKing, and selective reporting), methodological rigour as ethics, epistemic accountability in research design, analysis, and interpretation, role of replication studies in research quality reform, sampling biases and the generalisability of findings beyond WEIRD populations.\nValidity, Measurement, and Assessment Ethics Argument-based validation (Kane’s framework), psychometric justice, fairness and bias, operationalising constructs and defining variables, validity and reliability in language assessment/measurement, measurement error and variance partitioning.\nEthical and Methodological Issues in Child Language Research Research methods in child language research, naturalistic and elicited language data, designing language elicitation tasks, transcribing and coding child speech, morphosyntactic and lexical indices in child language assessment, bi-/multilingual assessment and dual-language profiling, cross-linguistic influence, clinical vs typological differentiation.\nModule III: Corpus Linguistics and Open Science Ethics of Corpus Construction and Language Data Management Ethical principles in corpus construction, transcription and annotation ethics, representation of complex multilingual communicative repertoires, voice anonymisation and re-identifiability, consent withdrawal and data minimisation, ethical sharing and secondary reuse of language data.\nOpen Science and Epistemic Equity Open science in applied linguistics, study preregistration and registered reports, repositories for open data and materials, FAIR data principles, epistemic inequity, ethical considerations in research involving low-resource languages and contexts.\nRecommended Reading\n1. De Costa, P. I. (2015). Ethics and applied linguistics research. In B. Paltridge & A.\nPhakiti (Eds.), Research methods in applied linguistics: A practical resource (pp. 245–\n257). Bloomsbury Academic.\n2. Thomas, M., & Pettitt, N. (2017). Informed consent in research on second language acquisition. Second Language Research, 33(2), 271–288.\nhttps://doi.org/10.1177/0267658316670206\n\n3. Mackey, A., & Gass, S. M. (2022). Second language research: Methodology and design (3rd ed.). Routledge. https://doi.org/10.4324/9781003188414\nSelected chapters: Chapters 1, 3, 4, and 5.\n4. Purpura, J. E., Brown, J. D., & Schoonen, R. (2015). Improving the validity of quantitative measures in applied linguistics research. Language Learning, 65, 37–75.\nhttps://doi.org/10.1111/lang.12112\n5. Brookes, G., & McEnery, T. (2024). Corpus linguistics and ethics. In P. I. De Costa, A.\nRabie-Ahmed, & C. Cinaglia (Eds.), Ethical issues in applied linguistics scholarship (pp.\n28–44). John Benjamins. https://doi.org/10.1075/rmal.7.02bro Additional Reading\n1. British Association for Applied Linguistics. (2021). Recommendations on good practice in applied linguistics (4th ed.). https://www.baal.org.uk/wp\u0002content/uploads/2021/03/BAAL-Good-Practice-Guidelines-2021.pdf\n2. British Educational Research Association. (2024). Ethical guidelines for educational research (5th ed.). https://www.bera.ac.uk/publication/ethicalguidelines-for\u0002educational-research-2024\n3. Capewell, C., Hanna, H., & Pongpajon, C. (2024). Watch your language: Ethical issues when working with young people—meaning and power. In S. W. Chong & A. Fox (Eds.), Research ethics case studies. British Educational Research Association.\nhttps://www.bera.ac.uk/publication/research-ethics-case-studies2024-watch-your\u0002language-ethical-issues-when-working-with-young-people-meaning-and-power\n4. Farrow, R., & Holmes, W. (2024). Thinking it through or thinking through ‘it’? The ethics of research involving artificial intelligence and education. In S. W. Chong & A.\nFox (Eds.), Research ethics case studies. British Educational Research Association.\nhttps://www.bera.ac.uk/publication/research-ethicscase-studies-2024-thinking-it\u0002through-or-thinking-through-it-the-ethics-of-research-involvingartificial-intelligence\u0002a",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 52,
@@ -1195,7 +1195,7 @@
       "books": "1. Solon Barocas, Moritz Hardt, Arvind Narayanan, ‘FAIRNESS AND MACHINE LEARNING Limitations and Opportunities’.\n2. Cynthia Dwork and Aaron Roth, ‘The Algorithmic Foundations of Differential Privacy’.\nAnd also, relevant recent papers.\n5.",
       "teach": "This course is good mix of mathematical foundations of ethical AI and practice.\nHence, it will involve lot of discussion in class. The students will be expected to solve problems in the class regularly and will also be tested through surprise quizzes. To enable group based learning and better exposure, the students will be assigned two programming assignments, reading assignment and use case study. These activities will be in groups. Also students will be asked to scribe the lectures – produce high quality notes for a lecture assigned to the group that can be used by other students.\n6.",
       "assess": "Type of Evaluation Weightage (in %) Mid Sem Exam 15 End Sem Exam 25 Quizzes (Option of Reading Assignment + Viva in lieu of in class quizzes) 15 Programming Assignments (2) 15 Reading Assignment 10 Use Case Development 10 Scribes 5 Course Participation 5\n\n--------------------------------------------------------------------------------------------------------------------------------------",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 54,
@@ -1217,7 +1217,7 @@
       "books": "1. Sami Franssila, Introduction to Microfabrication, Wiley VCH,2010\n2. Mario Caironi, Yong-Young Noh, Large Area and Flexible Electronics, Wiley VCH,2015\n3. Takao Someya, Stretchable Electronics, Wiley VCH,2013\n5.",
       "teach": "The course instruction is delivered through lectures slides explained by the instructor. The slides include theoretical concepts with examples of real-world applications of flexible electronic systems to foster student understanding and interest. Assignments are designed to encourage students to critically think about the concepts discussed in the class and to learn to independently solve problems. The students are asked to create a literature survey report detailing the advances in the state-of-the-art of one of the topics in flexible electronic systems.\n6.",
       "assess": "Continuous evaluations:\nAssignments – 20% MCQ Quizzes – 20%\nComprehensive exams: End semester exam – 35% Term-paper report – 25%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 55,
@@ -1240,7 +1240,7 @@
       "teach": "This seminar-style course is centered on active participation and critical inquiry. Each 90-minute session will combine a core presentation with dedicated time for discussion and debate. Students will be introduced to state-of-the-art research and tools, with an emphasis on guided self-exploration beyond the classroom. The primary goal is to cultivate a deep, analytical understanding of the material through critical discussion rather than exhaustive coverage. A significant portion of the learning will occur through engaging with research literature and synthesizing key ideas into original content, such as lecture notes and slides.\n7.",
       "assess": "• Lecture Scribing – 20%\n• Class Participation -- 10%\n• QUIZ1 – 20%\n• End Sem – 50%",
       "raw": "Title of the Course : Foundations for Trustworthy Parallel Computing\nName of the Faculty : Abhishek Kr Singh, SERC, IIIT Hyderabad\nName of the Academic Program : CSE\nCourse Code : CS6.303 Credits 02 L - T - P : 2-0-0 (L - Lecture hours, T-Tutorial hours, P - Practical hours) Semester, Year : Spring, 2027\n1. Prerequisite Course / Knowledge Discrete Mathematics, Fundamentals of Programming, and Computer Organisation.\n2. Course Outcomes (COs) Upon successful completion of this course, the student will be able to:\n• CO1: Model and analyze concurrent programs using classical interleaving semantics and identify fundamental concurrency hazards.\n• CO2: Explain the hardware and semantic reasons for weak memory models and contrast them with the sequential consistency model.\n• CO3: Formally specify and verify the correctness of concurrent algorithms using program logics and model checking principles.\n• CO4: Learn about the state-of-the-art testing and verification techniques for detecting bugs in programs running under weak memory models.\n• CO5: Critically analyze and discuss current research trends in the domain of trustworthy parallel computing.\n3. Course Articulation Matrix",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 56,
@@ -1284,7 +1284,7 @@
       "books": "1. Peter Atkins and Loretta Jones (2010), Chemical Principles: The Quest for Insight, 5 th Edition, W. H. Freeman and Company, New York.\n2. Theodore L. Brown, H. Eugene LeMay, Bruce E. Bursten, Catherine J. Murphy, Patrick M.\nWoodward, Matthew W. Stoltzfus (2018), Chemistry: The Central Science, 14th Edition, Pearson Education, Harlow, United Kingdom.\n3. Donald A. McQuarrie, Peter A. Rock, and Ethan B. Gallogly (2011), General Chemistry, 4th Edition, University Science Books, California.\n4. Raymond Chang and Jason Overby (2011), General Chemistry: The Essential Concepts, 6th Edition, (McGraw-Hill, New York.\n5. Martin S. Silberberg (2013), Principles of General Chemistry, 3rd Edition, McGraw-Hill, New York.\n5.",
       "teach": "The course will involve lectures, exercises/assignments, quizzes, tutorials, and exams.\n6.",
       "assess": "The student assessment in the course involves written tests, quizzes, and assignments.\n1. Assignments: 20%\n2. Quizzes (2*10): 20%\n3. Mid-Sem Exam: 20%\n4. End-Sem Exam (WHOLE Syllabus): 40%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 58,
@@ -1328,7 +1328,7 @@
       "books": "N/A\nReference Books :\n1. Sze, Vivienne, Yu-Hsin Chen, Tien-Ju Yang, and Joel S. Emer. Efficient Processing of Deep Neural Networks. Morgan & Claypool Publishers, 2020.\n2. Hwu, Wen-mei W., David B. Kirk, and Izzat El Hajj. Programming Massively Parallel Processors: A Hands-on Approach, 4th ed. Morgan Kaufmann, 2022.\n\n3. Hennessy, John L., and David A. Patterson. Computer Architecture: A Quantitative Approach, 6th ed. Morgan Kaufmann, 2017.\n4. Reagen, Brandon, Robert Adolf, Paul Whatmough, Gu-Yeon Wei, and David Brooks. Deep Learning for Computer Architects. Morgan & Claypool Publishers, 2017.\n5. Daneshtalab, Masoud, and Mehdi Modarressi. Hardware Architectures for Deep Learning.\nInstitution of Engineering and Technology, 2020.\nE-book Links : N/A",
       "teach": " The course covers in-depth study of architectural techniques to design hardware accelerators for training and inference in artificial intelligence/machine learning (AI/ML) systems. The learners will get clear and detailed exposure to emerging electronic devices, circuits, architectures/systems and software toolchains to efficiently process AI/ML algorithms (course content will be based on state\u0002of-the-art research papers and products on AI hardware).\n We will especially analyze the complex trade-offs among key metrics – model accuracy, performance (latency/throughput), energy/consumption, silicon area (H/W resources) and cost across various accelerator designs and systems for varying workloads and ML models.\n\n The course targets both ECE and CS students. CS students will benefit with developing AI hardware architecture-aware highly efficient AI/ML algorithms and compiler toolchains/software stack. ECE students will benefit with developing energy/area efficient devices/circuits/architectures/systems for AI/ML. Students will get a multidisciplinary exposure towards developing an optimized AI processing system.\n Major portion of evaluation will be through semester-long group projects to design and benchmark AI accelerators with aspects relevant to students’ domain of interest (such as systems/architecture or compilers or circuits - digital/analog/mixed-signal or emerging electronic devices for AI acceleration), along with mid- and end-semester exams.\n We will also hold exp",
       "assess": "Type of Evaluation Weightage (in %) Mid Sem Exam 10 End Sem Exam 10 Project 80",
-      "projectWeight": 40
+      "projectWeight": 80
     },
     {
       "id": 60,
@@ -1394,7 +1394,7 @@
       "books": "No single text books. Required study material will be shared/identified as course progresses.\nReference Books:\nSome references are listed below\n1. RFCs of networking protocols\n2. Various acts/laws - India IT Act, IPR and Privacy Laws, Court Judgements\n3. Information security standards - ISO 27000 family, HIPPA, GDPR\n4. Research papers\n\n5. Security guideline documents/whitepapers published by Operating Systems and IT Systems manufacturers/developers.\nE-book Links:",
       "teach": "Course will be primarily driven by classroom discussions, readings, surveys, exploratory practical assignments.\nIt will involve a lot of critical thinking and active learning by the students to solve practical problems. Students will be asked to make presentations on topics assigned to them for exploration/experiment.",
       "assess": "Based on class participation, presentations, assignments, security audits, Mid/End Sem exams, Simulation exercise, etc. Tentative marks distribution for grading is as follows:\nType of Evaluation Weightage (in %) Participation in class discussions, presentations 25 Assignments 25 Mid Semester Examination 20 End Semester Examination 30",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 63,
@@ -1416,7 +1416,7 @@
       "books": "There is no dedicated textbook for the course. The course broadly covers topics and material from various textbooks, research papers, and other similar courses. Some of them are listed below.\n1. Cover and Thomas. Elements of Information Theory. John Wiley and Sons.\n2. Jaikumar Radhakrishnan, “Entropy and Counting,” Computational Mathematics Modelling and Algorithms, 2003.\n3. David Galvin, “Three Tutorial Lectures on Entropy and Counting”, https://arxiv.org/abs/1406.7872.\n4. ‘Information and Coding Theory’ by Madhur Tulsiani @ TTIC, 2021.\n5. Issa, Wagner, and Kamath, “An Operational Approach to Information Leakage,” IEEE Transactions on Information Theory, 2020.\n6. J. L. Massey, “Guessing and Entropy”, International Symposium on Information Theory, 1994.\n7. I. J. Goodfellow et al., “Generative Adversarial Networks,” NIPS, 2014.",
       "teach": "refresher lecture reviewing all the related concepts from it to ensure all the students are on the same page.\nAll the concepts and the theoretical results in the course are illustrated through examples and/or applications wherever possible so that the students can comprehend them easily.",
       "assess": "Type of Evaluation Weightage (in %) Assignments 15% Quizzes 10%\n\nMid-Sem Exam 20% End-Sem Exam 30% Term Paper 25%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 64,
@@ -1462,7 +1462,7 @@
       "books": "Readings for each of the modules will be given with the commencement of the lectures. There is no single textbook as such for all five modules.",
       "teach": "Each module will have one faculty delivering five lectures of 85 mins each. Through discipline-specific modes of understanding and everyday examples, class lectures will enable students to connect and ponder about themselves, the society and cultures that surround them. The teaching-learning strategy emphasises the merits of avoiding simplistic solutions to complex problems and, instead, ask meaningful questions that enrich debates about how we produce, distribute, consume, reflect, represent, and govern ourselves. Lectures impress upon students the need to critically reflect on issues that are impacted by technology, the historical and social context of the world they live in, the literary and philosophical ideas that permeate human thought and psychological principles of human behaviour.",
       "assess": "This is mainly a writing-driven course, and the evaluation questions in exams are carefully designed to make students think independently. Students are assessed for abilities like critically assessing issues, questioning assumptions, clarifying distinctions, and bringing out nuances. Students are expected to demonstrate these abilities by presenting their views clearly and systematically.\nEach module will have equal weightage of 20% each.\nQuiz 1 20% Mid-Sem 20% Quiz 2 20% End-Sem 40%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 66,
@@ -1485,7 +1485,7 @@
       "teach": "Weekly lectures cover the topics in the syllabus. Tutorials introduce the students to Verilog programming and general instructions on how to write Verilog program for various building blocks of a processor architecture – such as instruction decode, ALU, etc. There is one major project where each student designs and develops a HDL program for a pipelined processor architecture based on the theory covered in the lectures.",
       "assess": "Type of Evaluation Weightage (in %) Quiz 1 10 End Sem Exam 30 Project 60",
       "raw": "Title of the course : Intro to Processor Architecture\nFaculty Name : Priyesh Shukla\nCourse Code : EC2.204 L-T-P : 3-1-0\nCredits : 2 ( Half semester course) (L=Lecture hours, T=Tutorial hours, P=Practical hours)\nName of the Academic Program: B-Tech in Computer Science and Engineering\n1. Prerequisite Course/Knowledge Digital Systems and Microcontrollers\n2. Course Outcomes (COs) After completion of this course successfully, the students will be able to\nCO-1. Explain Instruction Set Architecture (ISA) and the different paradigms RISC and CISC.\nCO-2. Employ the different instructions and addressing modes to write assembly programs.\nCO-3. Describe the instruction encoding in an ISA.\nCO-4. Design and Develop Sequential and Pipelined Implementation of a Processor.\nCO-5. Explain the different types of cache memories in memory hierarchy and its impact.\nCO-6. Explain the importance of virtual memory and associated concepts such as page table, page faults\n\nand address translation.\n3.",
-      "projectWeight": 40
+      "projectWeight": 60
     },
     {
       "id": 67,
@@ -1530,7 +1530,7 @@
       "books": "",
       "teach": "The course will introduce the students to the world of silicon processors and microcontrollers that are essential for all electronic devices. Students will understand the way digital and analog ICs are designed, constraints are overcome, and specifications are met, to obtain a system that performs a given operation. On the application side, students will be familiarized with the domains presently gaining importance for the use of VLSI and embedded systems, such as AI, IoT, healthcare, space applications etc.",
       "assess": "– Class participation: 10%\n– Assignments: 20%\n– Quiz: 25%\n– End Semester Exam: 45% ====================================================================",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 69,
@@ -1574,7 +1574,7 @@
       "books": "• Daniel Reisberg (2019). Cognition: exploring the science of the mind. 7th Edition. W. W. Norton & Company, NY, USA\n• V. Srinivasa Chakravarthy (2019). Demystifying the Brain: A Computational Approach. Springer, Singapore (1st Edition).\nReference Books :\n• Eric Kandel, James H. Schwartz, and Thomas Jessell (2012). Principles of Neural Science. McGraw Hill Education (5th Edition).\n• John R. Anderson (2009). Cognitive Psychology and its Implications. Worth Publishers (7th Edition).\nE-book Links :",
       "teach": "The IBC course is primarily lecture and discussion-based learning course. Students will be introduced to undergraduate-level introductory topics and issues in brain and cognition. Reading material will be assigned.\nStudents will be required to engage in discussions, and to write a term paper on related topics. Students will be encouraged to relate the theory topicsto everyday experiences and will be asked to evaluate the event/phenomenon/ processes critically and scientifically. They will be encouraged to interact with various research teams in Cognitive Science Lab to familiarize themselves with the research projects so that they can start thinking about a future lab to conduct their research work.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quizzes (3 out of 4: each 20%) 60% End Sem Exam 30% Term Paper 10%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 71,
@@ -1596,7 +1596,7 @@
       "books": "1.Todd K Moon, Error Correction Coding, Mathematical Methods and Algorithms.\n2.Essential Coding Theory , V. Guruswami, A. Rudra, M. Sudan\n3.W.C. Huffman and V. Pless, Fundamentals of Error Correcting Codes, Cambridge University Press, 2003.\nReference Books :\n1. S. Lin and D.J. Costello, Error Control Coding, Pearson, 2011\n2. R.E. Blahut, Algebraic Codes for Data Transmission, Cambridge University Press, 2003 E-book Links : https://cse.buffalo.edu/faculty/atri/courses/coding-theory/book/",
       "teach": "The course has lectures supported by assignments. Via the assignments, problems related to the concepts presented in the class are solved by teaching assistants. Problem Sets will be provided for students to apply the concepts learned in the class (some of them could be programming assignments). Exams are conducted periodically so that students can actively engage with the course material.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz 20% Scribing 10% Assignments/Problem Sets 15% End Sem Exam 40% Viva based on Problem Sets 15%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 72,
@@ -1619,7 +1619,7 @@
       "books": "Readings for each of the modules will be given with the commencement of the lectures. There is no single textbook as such for all five modules.",
       "teach": "Each module will have one faculty delivering five lectures of 85 mins each. Through discipline-specific modes of understanding and everyday examples, class lectures will enable students to connect and ponder about themselves, the society and cultures that surround them. The teaching-learning strategy emphasises the merits of avoiding simplistic solutions to complex problems and, instead, ask meaningful questions that enrich debates about how we produce, distribute, consume, reflect, represent, and govern ourselves. Lectures impress upon students the need to critically reflect on issues that are impacted by technology, the historical and social context of the world they live in, the literary and philosophical ideas that permeate human thought and psychological principles of human behaviour.",
       "assess": "This is mainly a writing-driven course, and the evaluation questions in exams are carefully designed to make students think independently. Students are assessed for abilities like critically assessing issues, questioning assumptions, clarifying distinctions, and bringing out nuances. Students are expected to demonstrate these abilities by presenting their views clearly and systematically.\nEach module will have equal weightage of 20% each.\nQuiz 1 20% Mid-Sem 20% Quiz 2 20% End-Sem 40%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 73,
@@ -1641,7 +1641,7 @@
       "books": "1. William Stallings, “Cryptography and Network Security: Principles and Practices,” Pearson Education, 6th Edition, 2014.\n2. Bernard Menezes, “Network Security and Cryptography,” Cengage Learning, 2010.\n3. Behrouz A. Forouzan, “Cryptography and Network Security,” Special Indian Edition, 2010.\n5.",
       "teach": "* Design of efficient and secure symmetric/public key cryptosystems * Design of efficient intrusion detection systems * Understanding various system related attacks and their remedies * Understanding security aspects of IoT-related applications * Understanding Blockchain technology and its usage in various real-life applications\n6.",
       "assess": "• In-Class Tests: 20%\n• Assignments: 20%\n• Mid Semester Examination: 20%\n• End Semester Examination: 40%\n---------------------------------------------------------------------------------------------------------------------------------------------------",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 74,
@@ -1665,7 +1665,7 @@
       "teach": "Weekly lectures cover the theory in the syllabus and the labs will deliver the hands-on experience in building IoT systems. The comprehensive quizzes and end semester examwill test the students on the relevant theory taught for IoT systems. The project will give the students an end-to-end IoT system development covering all the concepts learned in the labs.\n6.",
       "assess": "Type of Evaluation Weightage (in %) Quizzes 15 End Sem Exam 30 Labs 30 Project 25",
       "raw": "Title of the Course : Introduction to IoT\nFaculty Name : Kavita Vemuri + Sourav Garg\nCourse Code : CS3.303 L-T-P :1-0-3 Cr edit s 3 (L=Lecture hours, T=Tutorial hours, P=Practicalhours)\nName of the Academic Program:B-Tech in Computer Science and Engineering\n1. PrerequisiteCourse/Knowledge Basic knowledge of C/C++ programming, Digital Systems and Microcontrollers\n2. Course Outcomes(COs) After completion of this course successfully, the students will be able to\nCO-1. Explain the definition of IoT and the various IoT architectures.\nCO-2. Explain the types and characteristics of commonly used sensors, actuators and microcontrollers.\nCO-3. Explain the communication and application layer IoT protocols.\nCO-4. Explain the concepts of Cloud+Fog Computing, IoT Interoperability, data handling and analytics.\nCO-5. Employ the Arduino Programming concepts to program microcontrollers.\nCO-6. Employ the interfacing of sensors and actuators with microcontroller.\nCO-7. Employ a few communication and application layer protocols.\nCO-8. Employ an Interoperability standard called oneM2M.\n3.",
-      "projectWeight": 40
+      "projectWeight": 25
     },
     {
       "id": 75,
@@ -1687,7 +1687,7 @@
       "books": "John Saeed (2009) Semantics Geoffrey Leech (1983) Semantics: the Study of Meaning\nSUGGESTED READINGS:\nJohnLyons (1995). Linguistic Semantics.\nCruse Alan (2004). Meaning in Language: An Introduction to Semantics and Pragmatics. Part 2 and Part 4.\nLevinson, Stephen C. (1983). Pragmatics.\nBrown, G and Yule, G. (1983). Discourse Analysis.\nCutting Joan (2002). Pragmatics and Discourse: A resource book for students. ‘’",
       "teach": "",
       "assess": "Assignments: 15%,\nMid Sem: 30%,\nEnd Sem: 35%\nSeminar: 20%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 76,
@@ -1731,7 +1731,7 @@
       "books": "1. D J Griffiths, Introduction to Elementary Particles, John Wiley & Sons.\n2. F Halzen and A D Martin, Quarks and Leptons, John Wiley & Sons.\n3. D H Perkins, Introduction to High Energy Physics, Cambridge U.\n5.",
       "teach": "This is an introductory (elective) course on Particle Physics designed to give the students who have no prior exposure to Quantum Field Theory a broad overview and some taste of the exciting world of Particle Physics.\nThe approach would be somewhat intuitive. The design is for students with diverse backgrounds. The focus would be on concepts, simple explanations, and intuition building.\n\n6.",
       "assess": "Assignments + Quizzes – (30%), Mid-term evaluation (30%), Final exam (40%)",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 78,
@@ -1822,7 +1822,7 @@
       "books": "“Statistical Digital Signal Processing and Modeling” by Monson H. Hayes\nReference Books : “Digital Signal Processing” by Proakis & Manolakis, 4 th Edition E-book Links :",
       "teach": "Class lectures will focus on explaining the theory concepts. Tutorials will be used for doubt clarifications and problem solving. Assignments are given to promote the application of theory concepts for problem solving.",
       "assess": "The table is only indicative.\nType of Evaluation Weigh t Quiz 30% Assignments 30% Final Exam 40%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 82,
@@ -1844,7 +1844,7 @@
       "books": "1. Campbell, Lyle. 1998. Historical Linguistics. MIT Press.\n2. Comrie, Bernard. 1981. Language Universals and Linguistic Typology. Oxford : Basil Blackwell.\n3. Aitchison Jean. 1976. The Articulate Mammal. London: Hutchinson. Chapters 1-5.\n4. Subbarao K.V. 2012. South Asian Languages: A Syntactic Typology. Cambridge University Press. Chapters 1,2,5,6 and 8.\n\n5. Masica, Colin P.1979. Defining a Linguistic Area. Chicago and London: The University of Chicago Press.\n6. Emeneau, Murray (1956), \"India as a Linguistic Area\", Language32 (1): 3–16.\n7. Jakobson, Roman. 1968. Child Language, Aphasia and Phonological Universals. The Hauge: Muoton.\n5.",
       "teach": "The teaching process is a mix of theory and activity based. The focus is on using the concepts taught in class to extend to mother tongue. Translation method to compare the languages they know will be done individually, as pairwork and in groups\n6.",
       "assess": "Type of Evaluation Weightage (in %) Assignments 20%, Seminar 10% Graded Exercises 10%, Midsem Exam 20%, Endsem Exam 40%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 83,
@@ -1892,7 +1892,7 @@
       "books": "1. Linear Algebra, 2 nd edition, K. Hoffman and R. Kunze.\n2. Finite Dimensional Vector Spaces, P. Halmos.\n3. Introduction to Linear Algebra, Gilbert Strang.\n4. Linear Algebra Done Wrong, Sergei Treil.\n5. Linear Algebra, A Modern Introduction, David Poole",
       "teach": "Lectures will initially introduce the motivations, concepts, definitions along with simpler examples. This will be followed by assignments and quizzes that will make sure that the students have understood the concepts. These will be followed by deeper lectures and assignments which lead the students to the bigger questions in the area. These will also be supplemented with real world engineering problems so that they can apply the concepts learned by them.",
       "assess": "– Tutorial Quizes: 15%\n– Assignments: 15%\n– Quiz 1: 10%\n– Quiz 2: 10%\n– Mid Exam: 20%\n– End Exam: 30%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 85,
@@ -2051,7 +2051,7 @@
       "books": "1. Robert Tignor et.al.: Worlds Together, Worlds Apart. Vol 2\n2. C.A. Bayly: The Birth of the Modern World, 1780-1914\nReference Books :\n1. Michael Spence: The Next Convergence: The Future of Economic Growth in a Multispeed World\n2. Jurgen Osterhammel: The Transformation of the World: A Global History of the 19th Century\n3. Clifford Connor: A People’s History of Science\n4. Ellen Meiksins Wood: Agrarian Origins of Capitalism\n5. Francois Furet: Interpreting the French Revolution\n6. Eric Hobsbawm: The Age of Revolution: Europe 1789-1848\n7. Priya Setia: Time’s Monster: How History Makes History\n\nE-book Links:",
       "teach": "The course will be held in the workshop mode with student engagement in the topics discussed in each class. Readings will be given out before the class and students will be expected to read and come, and then engage with the topic under discussion.\nEach of the different modules will be taught using research papers and books from different disciplines of the Human Sciences.\nStudents will be asked to submit a written term-paper and make presentation on this paper.\nStudents will be expected to read between 1,200 to 1,500 pages of academic texts, as well as write about 3000 words for their assignment.",
       "assess": "Type of Evaluation Weightage (in %) Term paper and presentation 30% Midsemester Exam 30% End Sem Exam 40%",
-      "projectWeight": 40
+      "projectWeight": 0
     },
     {
       "id": 92,
@@ -2073,7 +2073,7 @@
       "books": "1) Nonlinear Dynamics And Chaos: With Applications to Physics, Biology, Chemistry, And Engineering, by Steven Strogatz.\n2) Foundations of chemical reaction network theory by Martin Feinberg.\n3) Martin Feinberg’s lecture notes: https://crnt.osu.edu/LecturesOnReactionNetworks\n3) Jeremy Gunawardena’s lecture notes: https://vcp.med.harvard.edu/papers/crnt.pdf\n4) An introduction to systems biology: design principles of biological circuits, by Uri Alon.\n5.",
       "teach": "The objective of the course is to give the students a flavor of mathematical techniques used in modeling biological systems. In particular, the focus will be on analyzing biological systems from a dynamical systems point of view. Applications include analysis of enzymatic pathways, reaction networks, epidemic models and\n\nstability of steady states. The course will familiarize students with state-of-the-art softwares like pplane for simulating dynamical systems arising from biological networks.\n6.",
       "assess": "Assignments (25%), Midterm Iexam (20%), Midterm II exam(20%), End semesterexam (35%)",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 93,
@@ -2095,7 +2095,7 @@
       "books": "● Mathematics for Finance: An Introduction to Financial Engineering, by Marek Capinski & Tomasz Zastawniak\n● Portfolio Theory and Risk Management, by Maciej J. Capinski & Ekkehard Kopp",
       "teach": "● The course is designed to balance theoretical foundations with practical applications in quantitative finance.\n● Theoretical concepts from the Capinski textbook will be introduced contextually, as needed to support modeling and analysis.\n● Students will engage with numerous examples and exercises, including pricing models, portfolio construction, and risk management strategies.\n========================================================================",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 10 Mid Sem Exam 20 Quiz-2 10 End Sem Exam 30 Project 30 PO 1 PO 2 PO 3 PO 4 PO 5 PO 6 PO 7 PO 8 PO 9 PO1 0 PO1 1 PO1 2 PSO 1 PSO 2 PSO 3 PSO 4 CO 1 1 2 - 2 - 2 - - - - - 2 2 2 1 2 CO 2 3 2 - 2 2 2 - - 2 1 - 2 2 2 3 2 CO 3 2 3 2 1 2 2 - 1 2 1 - 2 2 2 1 2 CO 4 3 3 2 1 2 2 - 1 2 1 - 2 2 2 2 2",
-      "projectWeight": 40
+      "projectWeight": 30
     },
     {
       "id": 94,
@@ -2118,7 +2118,7 @@
       "books": "",
       "teach": "",
       "assess": "",
-      "projectWeight": 40
+      "projectWeight": 14
     },
     {
       "id": 95,
@@ -2140,7 +2140,7 @@
       "books": " Ranabir Samaddar: The Postcolonial Age of Migration  Lucy Mayblin and Joe Turner: Migration Studies and Colonialism\n\n Ian Goldin, Geoffrey Cameron, and Meera Balarajan: Exceptional People: How migration shaped our world and will define our future  Neilesh Bose: South Asian Migrations in Global History: Labour, Law and Wayward Lives  Ainslie T. Embree and Mark Juergensmeyer (ed.): Frontiers into Borders: Defining South Asian States, 1757- 1857  Vizira Fazila-Yacoobali Zamindar: The Long Partition and the Making of Modern South Asia: Refugees, Boundaries, Histories Reference Books  Sunil S. Amrith: Crossing the Bay of Bengal: The Furies of Nature and the Fortunes of Migrants  Urvashi Butalia: The Other Side of Silence: Voices from the Partition of India  Willem van Schendel: The Bengal Borderland: Beyond State and nation in South Asia  Steven Vertovec: The Hindu Diaspora: Comparative Patterns  Papiya Ghosh: Partition and the South Asian Diaspora: Extending the Subcontinent  Amitav Ghosh: Sea of Poppies  Arjun Appadurai: Modernity at Large: Cultural Dimensions of Globalisation  Vivek Bald: Bengali Harlem and the Lost Histories of South Asian America  Gaitura Bahadur: Coolie Woman: The Odyssey of Indenture  RanabirSammadar (Ed.): Borders of an Epidemic: COVID 19 and Migrant Workers Articles  Md. Mahbubar Rahman and Willem van Schendel: “ ‘I Am Not a Refugee’ : Rethinking Partition Migration.”  David Ludden: “Presidential Address: Maps in the Mind and the Mobility of Asia.”  Radhika Singha: “ The Great War and a ‘Proper’ Passport for the Colony: Border Crossing in British India, c. 1882-1922.”  Willem van Schendel: “Working Through Partition: Making a Living in the Bengal Borderlands.”  Joya Chatterjee: “Dispositions and Destinations: Refugee Agency and ‘Mobility Capital’ in the Bengal Diaspora.”  Alison Blunt: “Cultural Geographies of Migration: Mobility, Transnationality and Diaspora,”  Lucas G. Drouhot, Emanuel Deutschmann, Carolina V. Zuccotti & Emilio Zagheni: “Computational Approaches to Migration and Integration Research: Promises and challenges.”  Thompson: “Moving Stories: Oral History and Migration Studies.”  Sucheta Mazumdar: \"Localities of the Global: Asian migrations between Slavery and Citizenship.”  Leslie Page Moch: \" From Regional to Global Repertoires of Migration.\"  Lynn Hollen Lees: \"Studying Migration on a Global Scale.\"  Ravi Ahuja: “Mobility and Containment: The voyages of South Asian Seamen, 1900-1960.” E-boo",
       "teach": "The course will be based on classroom lectures and will require intensive reading, writing and active participation during the class. On an average, each student will be required to read between 500 to 800 pages of books and articles, and submit written work between 3,000 to 4,000 words, cumulatively.\nClassroom discussions will be structured around certain pre-circulated question based on the larger thematic focus of that lecture and broad ideas emanating from prescribed readings for it. Students are expected to not only be able to grasp and articulate the arguments presented in the course literature but also to engage critically with how they speak to the more free-flowing discussion taking shape in the classroom based on these readings and the lecture.\nPictures, Extracts from primary sources, audio and video resources will be used to illustrate the points being taught.\nThe assignments and exams will focus on training students to develop their own ideas, and apply computer science tools, to the topics on hand.\n=======================================================================",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 8% Mid SemExam 20% Quiz-2 7% End Sem Exam 35%\n\nAssignments (15x2) 30%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 96,
@@ -2207,7 +2207,7 @@
       "books": "1. Molecular Modeling by Andrew Leach\n2. Molecular Modeling and Simulations by Tamar Schlick\n5.",
       "teach": "The course aims to enable students to model a given chemical or biological molecular process. Lectures followed by practicals on the same aspects will be done in tandem. A bird’s eye view will be followed where the emphasis is more on the philosophical understanding of the methods than elaborate derivations of all concepts. The evaluations will be continuous and will test the students’ understanding of concepts and their implementations in performing a given task.\n6.",
       "assess": "Assignments - 20% Quiz - 30% Exams - 50%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 99,
@@ -2229,7 +2229,7 @@
       "books": "1. F A Cotton (2008), Chemical Applications of Group Theory, 3 rd Ed., Wiley, London\n2. M Tinkham (2003), Group Theory and Quantum Mechanics, Dover, USA\n3. P W Atkins and R S Friedman (2012), Molecular Quantum Mechanics, Oxford University Press, London\n5.",
       "teach": "Regular classes will be supplemented with weekly Tutorials. Class exercises and assignment problems will be discussed as and when necessary.\nAssignments are open for discussion before submission, though submission must be original.\nInstructor is available 24X7 for discussions over the net either by a meeting or over email. This interactive process has helped the students to develop clarity on the learning material.\n6.",
       "assess": "Two Quizzes : 20% Mid sem Exam 25% Assignments (8) 20% Final exam 35%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 100,
@@ -2295,7 +2295,7 @@
       "books": "",
       "teach": "Students will be introduced to the broad field of music cognition. The objective of the course is to give an appreciation of the main concepts of the field of Music Cognition and Technology. Students will learn about topics in music psychology (from perception to cognition), familiarize yourselves with music signal analysis and music information retrieval (MIR), ending with the interdisciplinary field of cognitive neurosciences of music (with a focus on functional magnetic resonance imaging (fMRI) studies). Apart from this, the course provides an overview of main areas of contemporary research of music perception and cognition such as musical preferences and personality, music and movement, music and emotion, music and mental well-being, and music processing in the brain.\nBy attending lectures, in addition to a few guest lectures by leading music researchers from around the world, students will be exposed to this interdisciplinary field and open questions. Students learn by working in groups to solve existing open problems in addition to creating their own research problem and addressing it to the best of their abilities.\nLectures are highly interactive as the course requires a student to actively participate and think and be creative. Students learn by doing assignments designed to achieve course outcomes and collaboratively working on a final project. The final project wherein students learn by working in teams, especially to devise a research question, identify hypotheses,",
       "assess": "Quiz 1 =10% Quiz 2 =10% Assign ments = 30% Final Projec t = 40% Class participation = 10%",
-      "projectWeight": 40
+      "projectWeight": 0
     },
     {
       "id": 103,
@@ -2407,7 +2407,7 @@
       "teach": "The objective of the course is to familiarize the CND students with basic concepts of organic reaction mechanisms. Since organic reactions are wide spread in natural biological systems as well as their applications in various industries, understanding the mechanisms is crucial. The course would provide the students with tools to analyze outcomes of organic reactions. It will further help them to learn the numerical analysis of molecular reactions later.\n6.",
       "assess": "Assignments – (20%), Class Quizzes + Mid-term evaluation (40%), Final exam (40%)",
       "raw": "Title of the Course : Organic Chemistry\nName of the Faculty : Prabhakar Bhimalapuram\nName of the Academic Program : CND\nCourse Code : SC2.202 L-T-P :3-1-0 (L= Lecture hours, T=Tutorial hours, P=Practical hours) Credits 2\n1. Prerequisite Course / Knowledge: NA\n2. Course Outcomes (COs) (2 credit course):\nCO1: Explain various mechanisms of structural stability of organic compounds and their reactivities\nCO2: Apply the mechanisms to describe types of reactions using stability of reaction intermediates\nCO3: Analyze the outcomes of different organic reactions using the principles of structure and stability of reactants and intermediate compounds\n3.",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 108,
@@ -2495,7 +2495,7 @@
       "books": "1. W. Stallings, Cryptography and Network Security Principles & Practices, 4 th edition, Prentice Hall, 2005\n2. J. Katz and Y. Lindell, Introduction to Modern Cryptography, CRC Press, 2007\n3. B. Schneier, Applied Cryptography, 2 nd edition, John Wiley & Sons, Inc, 2001\n4. Research papers\n5.",
       "teach": "Lectures by integrating ICT into classroom teaching; tutorials involving problem solving; being a fundamental course, it requires critical thinking and active learning by the students to solve problems.\n5.",
       "assess": "Assignments 30 marks Mid Semester Examination 30 marks End Semester Examination 40 marks",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 112,
@@ -2563,7 +2563,7 @@
       "books": " Dostoevsky, F.M. Crime and Punishment. Translated by Richard Pevear and Larissa Volokhonsky. Vintage,\n1993.\n Shafer-Landau, R. 2019. Living Ethics: An Introduction with Readings. Oxford University Press.\nReference Books :\n Cahn, S. M. ed. Exploring Ethics: An Introductory Anthology 5 thEdition. Oxford University Press, 2020.\n Leatherbarrow, W.J, ed. The Cambridge Companion to Dostoevskii. Cambridge University Press, 2002 (Reprint 2004).\n Shafer-Landau, R. Ethical Theory: An Anthology 2 ndEdition. Wiley-Blackwell, 2013.\n Stich, S. and Donaldson, T. Philosophy: Asking Questions, Seeking Answers. Oxford University Press. 2019.\n Vaughn, L. Doing Ethics: Moral Reasoning, Theory and Contemporary Issues 5 thEdition. W. W. Norton and Co, 2019.\nE-book Links : –",
       "teach": "The teaching-learning strategy in this course will consist of lectures based on set readings, which students are expected to complete in advance of the class. These lectures will incorporate prompts for classroomdiscussion and activities based on the readings to enable active learning and critical thinking. This learning will be further consolidated through assessments that will be designed to test and develop the student’s knowledge and skills, especially interpretative reading and writing.",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 (3-5 questions; answers of 200-300 words) 20% Assignment 1 (1000-word essay) 30% Quiz-2 (3-5 questions; answers of 200-300 words) 20% Assignment 2 (1000-word essay) 30%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 115,
@@ -2585,7 +2585,7 @@
       "books": "1. Aleksandr Pushkin: “The Queen of Spades” (1834), selections from The Tales of the Late Ivan Petrovich Belkin (1831).\n2. Zinaida Volkonskaya: “The Dream: A Letter” (1829).\n3. Mikhail Lermontov: “Ashik-Kerib” (1837).\n4. Nikolai Gogol: “The Nose” (1835-6), Selections from Evenings on a Farm Near Dikanka (1829-32).\n5. Ivan Turgenev: Selections from A Hunter's Sketches (1852).\n6. Karolina Pavlova: “At the Tea-Table” (1859).\n7. Marko Vovchok: “After Finishing School” (1859).\n8. Lev Tolstoy: “Quench the Spark” (1885), selections from Sevastopol Sketches (1855).\n9. Sofya Soboleva: “Pros and Cons” (1863).\n10. Fyodor Dostoevsky: “The Crocodile” (1865), “Notes from Underground” (1846).\n11. Anton Chekhov: “Death of a Clerk” (1883), “Lady with the Dog” (1899).\n12. Olga Shapir: “The Settlement” (1892).\n13. Maxim Gorky: “Old Izergill” (1895).\nReference Books :\n1. Martin Puchner, ed. The Norton Anthology of World Literature, vol. 2, fourth ed. (2019).\n2. Catriona Kelly, ed. An Anthology of Russian Women’s Writing, 1777-1992 (1994).\n3. Nicholas Rzhevsky, ed. An Anthology of Russian Literature from Earliest Writings to Modern Fiction:\nIntroduction to a Culture (1996).\n4. Dominic Lieven, ed. The Cambridge History of Russia, vol. 2 (Imperial Russia, 1689-1917; 2008).",
       "teach": "The teaching-learning strategy in this course will consist of lectures based on set readings, which students are expected to complete in advance of the class. These lectures will incorporate prompts for classroom discussion and activities based on the readings to enable active learning and critical thinking. This learning will be further consolidated through assessments that will be designed to test and develop the student’s knowledge and skills, especially interpretative reading and writing.\n==================================================================================",
       "assess": "Type of Evaluation Weightage (in %) Quizzes 20% (2 x 10%)\n\nIn-Class Writing Assignments 20% (2 x 10%) Mid-Semester Exam 25% End-Semester Exam 35%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 116,
@@ -2630,7 +2630,7 @@
       "books": "All content (slides, papers, reports) for the course will be shared during the course.",
       "teach": "Learning\n• Lectures\n• Reading research papers and blogs\n• Class participation: questions, discussions\n• Online discussion: Teams\n• Guest lectures Learning by doing\n• Course project\n• Real world implementation\nPOTENTIAL GUEST LECTURES:\n1. Neel Nanda, Google DeepMind\n2. Arun Jose, Independent Researcher\n3. Prof. Ravi Balaraman, IIT Madras\n4. Daniel Paleka, PhD Student, ETH Zurich\n5. Dr. Adam Gleave, CEO FAR AI\n6. Dr. Dan Hendrycks, Director of Center for AI Safety\n7. Dr. Ethan Perez, Research Scientist, Anthropic\n8. Prof. Vincent Conitzer, Carnegie Mellon University RELATION TO EXISTING IIIT COURSES:\n1. Fairness, Privacy and Ethics by Prof. Sujit Gujar – Our course is about potentially catastrophic harms from modern AI like misuse, deception, toxicity etc. We will not cover fairness, privacy, inequity concerns.\n\n2. Values, Ethics and AI by Prof. Shatrunjay Rawat – This course focuses on human values and how they should be kept in mind while designing technology like AI. Our course will only explore this in the inverse sense, how can we make sure future AIdon’t violate human values.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quizzes 20.0 Assignments + Activities 30.0 Project report + Blog + Video 20.0 [12 + 4 + 4] Project\n30.0 Total 100",
-      "projectWeight": 40
+      "projectWeight": 30
     },
     {
       "id": 118,
@@ -2653,7 +2653,7 @@
       "books": "1. Trajectory Planning for Automatic Machines and Robots by Luigi Biagiotti · Claudio Melchiorri\n2. Introduction to Robotics: Mechanics and Control by John J Craig",
       "teach": "Classes invoke rich graphical content in the form of images, representations, videos to elucidate difficult concepts in robotic motion planning. Code walkthroughs, simulation of algorithms used to enhance understanding. Learning by doing, coding and simulation is highly promoted and encouraged. Students understand difficult mathematical concepts and abstraction by coding it using state of the art software, simulation frameworks, libraries and solvers.",
       "assess": "– Programming Assignments: 50%\n– Mid Sem : 20%\n– End Exam: 30%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 119,
@@ -2698,7 +2698,7 @@
       "books": "1. Molecular Biology of the Cell by Alberts, Johnson, Lewis, Morgan, Raff, Roberts, Walter\n2.Lehninger Principles of Biochemistry by David L. Nelson and Michael M. Cox\n3.Reading the Story in DNA: A Beginners Guide to Molecular Evolution by Lindell Bromham\n4. An Introduction to Computational Physics by Tao Pang\n5. Molecular Modelling – Principles and Applications by A. R. Leach\n5.",
       "teach": "The objective of the course is to give the CSE students a flavour of biological sciences and scientific computing. To familiarize the students with available web-based resources (databases and tools) for biological sequence analysis and extract meaningful information. Whenever possible, after a theory lecture to follow up with analysis of real sequence data. Give the student small programming tasks in biological data analysis to be able to appreciate the role of computing in biological data analysis. Applications of computational and mathematical models in natural sciences are also discussed.\n6.",
       "assess": "Assignments – (10%), Class Quizzes + Mid-term evaluation (20%), Final exam (20%)",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 121,
@@ -2721,7 +2721,7 @@
       "books": "1. Introduction to Protein by Branden and Tooze\n2. Fundamentals of Biochemistry by Voet, Voet, and Pratt\n3. B.SC. PRACTICAL PHYSICS, S Chand EdutechPvt. Ltd.\n5.",
       "teach": "The course is a hands-on laboratory course requiringstudents to perform experiments after showing some prerequisite preparation. Then, the student’s setup of the experiment is checked, before allowing to proceed to experimental measurements. After completion of all measurements, students will perform the required calculations for drawing the conclusions. Finally, a viva voice examination is conducted for the experiment to check a broad level of knowledge of the experiment.\n6.",
       "assess": "· Laboratory record- 40% · Viva – 10% ·Quiz - 15% ·Exams - 35%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 122,
@@ -2879,7 +2879,7 @@
       "books": "1. D. A. McQuarrie (2000), Statistical Mechanics, University Science Books, Paris\n2. P W Atkins (2018), 11th Ed.Physical Chemistry, Oxford University Press, London\n3. F Reif (2017), Fundamentals of Statistical and thermal Physics,(Berkeley Physics, vol. 5), McGraw Hill Education, NY\n5.",
       "teach": "Teaching currently is on line. Along with prepared slides, tools are used to write material extempore and draw pictures to explain the material.\nAssignments are open for discussion before submission, though submission must be original. Class exercises are used for effective learning.\nInstructor is available 24X7 for discussions over the net either by a meeting or over email. This interactive process has helped the students to develop clarity on the learning material.\n6.",
       "assess": "Quiz 25% Final Exam 55% Assignments (4) 20% ==============================================================================",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 129,
@@ -2949,7 +2949,7 @@
       "teach": "The course will be delivered on a live, interactive basis. The delivery will involve lectures to introduce frameworks, presentations, videos, and class discussions centered on real-world case studies. There will be periodic assignments which will enable participants to reflect and respond to situations based on Type of Evaluation Weightage (in %) Ongoing Assignments (Mini-cases, Memos) 20% End-Semester Exam 20% Final Project & Presentation 60%\n\ntheir learning in the program. The final project will bring all the learnings together, challenging students to develop an actionable financial and operational plan for a real-life startup situation.",
       "assess": "7.",
       "raw": "Title of the Course : Sustainable Growth Strategy for Startup\nName of the Faculty : Sridhar Kalyanasundaram\nName of the Program : M.Tech – Product Design and Management\nCourse Code : PD2.403 Credits 2 L-T-P (Lecture-Tutorial-Practical hours) : 2-1-0\n1. Prerequisites: Exposure to business models and basic financial statements. Comfort with basic quantitative analysis (spreadsheets, ratios).\n2. Course Objectives This course aims to equip students with the financial and strategic tools to build a profitable, scalable startup. The key objectives are:\n● To introduce frameworks for startup financial and operational strategy.\n● To provide a deep, practical understanding of various revenue and pricing strategies across B2B and B2C models.\n● To master the key performance metrics that inform strategic decision-making and measure a startup's health.\n● To develop an actionable financial forecast and operational strategy focused on achieving profitability and extending runway.\n3. Course Outcomes (COs) Upon successful completion of this course, students will be able to:\n● CO1: Evaluate how changes in key business variables (e.g., pricing, customer acquisition cost, churn rate) impact a startup's financial projections and sustainability.\n● CO2: Design and evaluate various B2C and B2B revenue models and pricing strategies.\n● CO3: Calculate, interpret, and make decisions based on key startup metrics like LTV, CAC, Churn, and ARPU.\n● CO4: Develop a comprehensive financial forecast and operational strategy to manage cash flow and extend runway.\n4. Course Modules & Session Plan\n\nSl. Module Optimized Session Topic 1 M1: Foundations From Business Plan toOperational Strategy 2 Key Business Levers& Financial Statements 3 M2: B2C Business: Revenue, Pricing & Metrics B2C Revenue Architecture 4 B2C Pricing & Go-to-Market (GTM) Strategy 5 B2C Metrics Deep Dive (CAC, LTV, Engagement) 6 M3: B2B Business: Revenue, Pricing & Metrics B2B Revenue Architecture 7 B2B Pricing & Sales Strategy 8 B2B Metrics Deep Dive (MRR/ARR, NRR, Sales Efficiency) 9 M4: Financial Management& Sustainable Operations Financial Modeling for Startups 10 Managing Burn, Runway & Cash Flow\n\n11 Capital Efficiency& Bootstrapping Strategies 12 M5: Project Presenting the Sustainable Growth Plan (Part 1) 13 Presenting the Sustainable Growth Plan (Part 2)\n5. Reference Books The reference books are organized as a guided tour through the startup journey:\nPart 1: The Blueprint (Designing the Initial Plan)\n● \"Business Model Generation\" by Alexander Osterwalder & Yves Pigneur\n● \"Running Lean\" by Ash Maurya Part 2: The Process (Testing and Iterating)\n● \"The Lean Startup\" by Eric Ries Part 3: The Ambition & Market (Defining a Unique Space)\n● \"Zero to One\" by Peter Thiel\n● \"Blue Ocean Strategy\" by W. Chan Kim and Renée Mauborgne Part 4: The Execution (Making It Happen)\n● \"Playing to Win: How Strategy Really Works\" by A.G. Lafley and Roger L. Martin\n● \"Measure What Matters\" by John Doerr\n\n6. Grading Plan\n7.",
-      "projectWeight": 60
+      "projectWeight": 0
     },
     {
       "id": 132,
@@ -2971,7 +2971,7 @@
       "books": "1. J. R. Vacca. \"Network and System Security.\"\n2. B. Menezes. \"Network Security and Cryptography.\"\n\nReference Books :\n1. W. Stallings. \"Cryptography and Network Security: Principles and Practice.\" Research papers.\nE-book Links :",
       "teach": "The main objective of this course is to enable students to have a good understanding of the fundamental principles of computer systems and network security. It is designed to help the students understand various attack and defense techniques. The course is especially useful for students who plan to do research and/or product development in the area of system building.",
       "assess": "Type of Evaluation Weightage (in %) Mid-term exams, quizzes 20 End-term exam 30 Assignments and projects 50",
-      "projectWeight": 14
+      "projectWeight": 50
     },
     {
       "id": 133,
@@ -3018,7 +3018,7 @@
       "teach": "● Introduction: Assignment: Create startup website; Vision; Basic Positioning statement;\n● Creativity & Innovation: Assignment: Based on team’s tech idea considered, list 3 product possibilities, applying Idea hexagon framework.\n● Frameworks & Models: Assignment: Assess opportunity for the ideas. And pick the “venturable business.”\n● Customer Discovery/Opportunity mapping: Assignment: Apply Lean Startup Methodology, and Validate customer interest, need &… ; Assignment: First cut of Musiness Model Canvass filled in\n● Design Thinking: Assignment: Rapidly create and refine the product functionality for the teams product using design thinking process\n● Customer Development: Assignment: Competitive Positioning; Assignment: Update Product functionality capturing the competitive proposition\n● Sales & Market Strategy: Assignment: Evolve the GTM plans\n● Business Plans: Assignment: Completed, defensible, business model canvass; Assignment: Product roadmap- market & technical, GTM plans, revenue projections\n● Technical Architecture considerations: Assignment: Study 2 similar solutions in market and compare/contrast tech architecture used by your product\n● Corporate Technology Innovation : TBD\n● Tech Product Pitch/Plan presentations",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 20% Labs 20% Tech Product Quiz-2 20% Demo and Presentation 10% Final submission 30%",
       "raw": "Title of the Course : Technology Product Entrepreneurship\nFaculty Name : Ramesh Loganathan, Prakash Yalla and Sathish K\nCourse Code : CS9.424 Credits 4 L - T - P :3-1-0 (L - Lecture hours, T-Tutorial hours, P - Practical hours)\nName of the Program : Technology product entrepreneurship\u0002Pre-Requisites : No prerequisites\nCourse Outcomes :\nThis course introduces the fundamentals of technology product entrepreneurship. You will learn the process of building a technology enterprise in a workshop format. Starting from a technology\n\nidea, mapping the idea to a high-potential commercial opportunity, defining/designing/validating the product, figuring out the market avenues & how to sell the product, and planning/managing rapid growth.\nThe class will apply the learning to their tech product ideas and create a venture able product & plan; in a workshop mode thru extensive hands-on assignments concurrent with course modules.\nCO1-Understand how to evaluate product ideas and assess the market opportunity in real-time, along with learning from current scenarios.\nCO2-Connect products with markets and identify market & customer segments with the help of frameworks and business models.\nCO3-Assess competition and evolve Value proposition for the product in cognisance of the current market trends and ever-evolving customer needs.\nCO4-Be able to put a complete business plan for a technology product, after analysing the markets and building a GTM strategy.",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 135,
@@ -3040,7 +3040,7 @@
       "books": "1. Elements of Information Theory Author(s):Thomas M. Cover, Joy A. Thomas.\n2. Changho Suh. (2023). Information Theory for Data Science. Boston–Delft: Now Publishers\n3. Information Theoretic Cryptography, Himanshu Tyagi and Shun Watanabe, Cambridge University Press, Online ISBN: 9781108670203, https://doi.org/10.1017/9781108670203\nReference Books :\n1. Information Theoretic Security, Foundations and Trends in Communications and Information Theory Vol. 5, 2009, Y. Liang, H. V. Poor and S. Shamai (Shitz) DOI:\n\n10.1561/0100000036\n2. Ilan Shomorony and Reinhard Heckel (2022), \"Information-Theoretic Foundations of DNA Data Storage\", Foundations and Trends® in Communications and Information\nTheory: Vol. 19: No. 1, pp 1-106. http://dx.doi.org/10.1561/0100000117 (Available on ArXiv)\n3. Motahari, Abolfazl S.; Bresler, Guy and Tse, David N. C. “Information Theory of DNA Shotgun Sequencing.” IEEE Transactions on Information Theory 59, 10 (October\n2013): 6273– 6289 © 2013 Institute of Electrical and Electronics Engineers (IEEE)\n4. I. Shomorony and R. Heckel, \"DNA-Based Storage: Models and Fundamental Limits,\" in IEEE Transactions on Information Theory, vol. 67, no. 6, pp. 3675-3689, June 2021, doi: 10.1109/TIT.2021.3058966.\n5. M. Bloch et al., \"An Overview of Information-Theoretic Security and Privacy: Metrics, Limits and Applications,\" in IEEE Journal on Selected Areas in Information Theory, vol.\n2, no. 1, pp. 5-22, March 2021, doi: 10.1109/JSAIT.2021.3062755.\n6. Cynthia Dwork and Aaron Roth (2014), \"The Algorithmic Foundations of Differential Privacy\", Foundations and Trends® in Theoretical Computer Science: Vol. 9: No. 3–4, pp 211-407. http://dx.doi.org/10.1561/0400000042\n7. Real-World Cryptography, David Wong, ISBN 9781617296710, Manning Publications, 2021.\n8. Relevant papers for PIR:\na. 'Private information retrieval', Chor, Benny and Kushilevitz, Eyal and Goldreich, Oded and Sudan, Madhu, J. ACM, Nov 1998, https://doi.org/10.1145/293347.293350.\nb. H. Sun and S. A. Jafar, \"The Capacity of Private Information Retrieval,\" in IEEE Transactions on Information Theory, vol. 63, no. 7, pp. 4075-4088, July 2017, doi: 10.1109/TIT.2017.2689028.",
       "teach": "The key goal of the course is to convey a spirit of excitement and grasp basic ideas regarding information-theory’s role in various applications, including communications, data processing, storage, security and privacy, etc. Towards that end we will have worksheets (assignments) regularly to help students to grasp the material. Further, to give the students a taste of current research in these areas, a paper or a topic will be assigned to be presented at the end of course as a term paper presentation.\n=====================================================================",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 20 Mid Sem Exam Quiz-2 End Sem Exam 35 Assignments 20 Project 25 Term Paper Other Evaluation",
-      "projectWeight": 40
+      "projectWeight": 25
     },
     {
       "id": 136,
@@ -3064,7 +3064,7 @@
       "books": "1. Introduction to Quantum Mechanics by David J Griffiths\n2. Introduction to Elementary Particles by David J Griffiths\n\n3. Dynamical Processes on Complex Networks by Alain Barrat, Marc Barthelemy, Alessandro Vespignani\n4. Introduction to Computational Physics, Lecture of Prof. H. J. Herrmann\n5. Introduction to Cosmology by Andrew Liddle\n6. Introduction to Cosmology by Barbara Ryden\n5.",
       "teach": "The objective is to present a broad overview of some of the advanced theories of physics that describe the universe at different length scales. Lectures are designed to keep the in-depth technical details at a minimum level. Instead, focus is given more on intuitive understanding. Lessons are augmented by additional study materials including YouTube videos and not-too-technical scientific articles.\n6.",
       "assess": "Assignments + Quizzes – (30%), Mid-term evaluation (30%), Final exam (40%)",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 137,
@@ -3110,7 +3110,7 @@
       "books": "1. M W Zemansky and R H Dittman (1997), Heat and Thermodynamics, 7 th Ed., McGraw-Hill Education,NY\n2. P W Atkins (2018), 11th Ed.Physical Chemistry, Oxford University Press, London\n5.",
       "teach": "Along with prepared slides, tools are used to write material extempore and draw pictures to explain the material.\nClass exercises are used to ensure effective learning.\nAssignments are open for discussion before submission, though submission must be original.\nInstructor is available 24X7 for discussions over the net either by a meeting or over email. This interactive process has helped the students to develop clarity on the learning material.\n6.",
       "assess": "Quiz 25% Final Exam 55% Assignments (4) 20%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 139,
@@ -3133,7 +3133,7 @@
       "books": "1) Baggini, J. and Fosl, P. 2010. The Philosopher’s Toolkit: A Compendium of Philosophical Concepts and Methods. Wiley-Blackwell.\n2) Stich, S. and Donaldson. T. 2019. Philosophy: Asking Questions, Seeking Answers. Oxford University Press.\n3) Rosen, G., Byrne, A., Cohen, J., Harman, E., and Shiffrin, S. 2018. The Norton Introduction to Philosophy.\nW.W. Norton and Co.\n4) Williamson, T. 2018. Doing Philosophy: From Common Curiosity to Logical Reasoning. Oxford University Press.\n\nSection B: Literature PREFERRED TEXT BOOKS FOR SECTION B\nUnit 1. Dickens, Charles. A Tale of two Cities. 1859.\nWilde, Oscar. The Picture of Dorian Gray. 1890.\nUnit 2. Lee, Harper. To Kill a Mockingbird. 1960 Morrison Toni. Beloved. 1987\nUnit 3. Rushdie, Salman. Haroun and the Sea of Stories. 1990.\nShahid Ali, Agha. The Country Without a Post Office. 1997 REFERENCE BOOKS FOR SECTION B\n1. Leitch, Cain, Finke, Johnson, McGowan, and Williams, eds. The Norton Anthology of Theory and Criticism. 2 nded. New York: W.W. Norton & Co., 2010.\n2. Eagleton, Terry. Literary Theory. 3 rd ed. Minneapolis: University of Minnesota Press, 2008. The Norton Anthology of Poetry (6thed.)\n3. Rivkin, J. and Ryan, M., ed: Literary Theory: An Anthology (Blackwell, Oxford, 2nd ed.)\n5.",
       "teach": "Section A: Philosophy – the general teaching strategy employed is the use of conceptual puzzles to introduce course topics. Lectures make use of this strategy to impress upon students the need to critically reflect on problems and the relevance of doing a careful, philosophical investigation of those issues. Students are taught effective reasoning skills to engage with abstract ideas without spoon feeding them any settled philosophical truths. They are trained to think for themselves in a clear and organized manner and encouraged to ask meaningful questions that enrich debates about what we take for granted in thinking and knowing about the world and ourselves.\nSection B: Literature– Plays, novels and poetry have given their authors and their readers an opportunity to consider what it is to be human. This course looks at some the ways in which literary practices imagine and express our relation to the world. The module will survey sets of concepts and intellectual assumptions that constitute historical, cultural, textual, and critical methods of literary analyses. We shall look at specific texts to see how the field of literary studies has evolved to reformulate its primary concerns and moved beyond canon formation to questions of epistemology and subjectivity.\nStudents are expected to read six full texts in the course of the module.\n6.",
       "assess": "Section A: Philosophy – questions are carefully designed to make students reflect critically on what they read.\nStudents are assessed for abilities like logically dissecting issues, questioning assumptions, clarifying distinctions, and bringing out nuances. In assignments and exams, students are expected to demonstrate these abilities by presenting their views clearly, assessing competing positions systematically, anticipating possible objections to a reasoned conclusion and composing cogent responses to those objections. The\n\nassessment components and their weightages are as follows. Assignments: 35%, Essay 10%, and class participation: 10%.?\nSection A: Literature Type of Evaluation Weightage (in %) In-Class assignments (Due every week) 20% Term Paper 1 10% Term Paper 2 15% Participation 5%",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 140,
@@ -3155,7 +3155,7 @@
       "books": "Mitcham, C. (1994). Thinking through technology: The Path between Engineering and Philosophy. University of Chicago Press.\nvan de Poel, I. and Royakkers. (2011) Ethics, Technology, and Engineering: An Introduction.\nHansson, S.O. (2017). The Ethics of Technology: Methods and Approaches. Rowman & Littlefield International, Ltd.\nEdgerton, D. (2008). The shock of the old: Technolog and global history since 1900.\nProfile Books.\nFeibleman, J. K. (1966). Technology as skills. Technology and culture, 7(3), 318-328.\nOldenziel, R. (2001). Man the maker, woman the consumer: The consumption junction revisited. In Creager, A. N., Lunbeck, E., & Schiebinger, L. (Eds.). (2001). Feminism in twentieth-century science, technology, and medicine. University of Chicago Press.\n128 – 148) Preston, B. (2023). Technology and Human Agency: Sustainable Technology as Microcosm. Techne: Research in Philosophy & Technology, 27(1).\nREFERENCE BOOKS Ahmed, S. (2019). What’s the use: On the uses of use. Durham: Duke University Press Albrechtslund, A. (2007). Ethics and technology design. Ethics and information technology, 9(1), 63-72.\n\nBrunton and Nissenbaum. (2015). Obfuscation: A user’s guide for privacy and protest.\nMIT Press.\nLudlow, P. (1996). High noon on the electronic frontier: Conceptual issues in cyberspace. MIT Press.\nMueller, G. (2021). Breaking things at work: The Luddites are right about why you hate your job. Verso Books.\nVallor, S. (2016). Technology and the virtues: A philosophical guide to a future worth wanting. Oxford University Press.\nYoung, M. T. (2018). Artifacts as Rules: Wittgenstein and the Sociology of Technology.\nTechne: Research in Philosophy & Technology, 22(3).\nYoung, M. T. (2021). Maintenance. In The Routledge handbook of the philosophy of engineering (pp. 356-368). Routledge.\nYoung, M. T. (2024). Technology in Process: Maintenance and the Metaphysics of Artefacts. In M. T. Young and M. Coeckelbergh (eds.). 2024. Maintenance and Philosophy of Technology (pp. 58-85). New York: Routledge.\n5.",
       "teach": "This course aims at reading, critically evaluating, and thinking through contemporary debates in technology ethics from the dual perspectives of design as well as use. For this purposes, the main strategy is to share the readings and resource material beforehand for the students to acquaint themselves with the topics and use the class time to discuss and evaluate the implications of the various positions respective to each topic. Continuous",
       "assess": "students have acquired the requisite conceptual understanding to explicate and argue for their position with greater nuance and logical rigor.\n6.Assessment Methods and Weightages in Brief Continuous assessment in the form of quiz and exam will make up the entire weightage of the evaluation. The assigned weightage is as follows:\nType of Evaluation Weightage (in %) Quiz 20 Pop quiz 20 Endsem 60",
-      "projectWeight": 14
+      "projectWeight": 0
     },
     {
       "id": 141,
@@ -3201,7 +3201,7 @@
       "books": "Reinforcement learning: An Introduction by Sutton and Barto\nReference Books :\n1) Applied probability models with Optimization Applications by Sheldon Ross\n2) Approximate Dynamic programming by Warren Powell\n3) Simulation based optimization: Parametric optimization techniques and Reinforcement learning. Abhijit Gosavi, 2015\n4) Optimal Adaptive Control and Differential Games by Reinforcement Learning Principles. D. Vrabie, Kyriakos G. Vamvoudakis, Frank L. Lewis, 2013.\nE-book Links : NA",
       "teach": "● The course is planned to be a balance between theory and practice.\n● Traditionally, this course has been a theory intensive course with little emphasis on implementation and applications. We will however flip this around.\n● We will introduce theoretical mathematical concepts on a need to know basis or as and when required.\n● The emphasis will be to look at a lot of examples of MDP’s and RL algorithms and possible be able to use them in real world examples.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 10 Mid SemExam 20 Quiz-2 10 End Sem Exam 20 Assignments 20 Project 20 Term Paper 0 Other Evaluation 0",
-      "projectWeight": 40
+      "projectWeight": 20
     },
     {
       "id": 143,
@@ -3270,7 +3270,7 @@
       "books": "1. R.R. Gaur, R. Sangal, G. P. Bagaria. 2009. A Foundation course in Human Values and Professional Ethics.\nExcel books, New Delhi.\n2. Randy Pausch. 2008. The Last Lecture. Hachette Books.\n3. E. F. Schumacher. 1973. Small is beautiful: a study of economics as if people mattered. Blond & Briggs, Britain.\n4. P. L. Dhar, R. R. Gaur. 1990. Science and Humanism. Commonwealth Publishers.\n5.",
       "teach": "This is a discussed based course. The instructor shares information on a topic and guides the discussion in the class by asking the right questions. By keeping the objectives in mind, the instructor adopts different techniques including smaller group discussions, role-play/skit, use of video clips/films or images to analyse and some activities to keep the students engaged in class throughout. Talks by experts who made a difference are also organised for the batch.\n6.",
       "assess": "This is a Pass/Fail course. The assessment methods include submissions of assignments and term papers.\nCritical thinking is expected from watching relevant short films or by reading assigned books. The\n\nclassroom participation is also taken into consideration for evaluation. There are a few community-based activities and projects also. Participation in them is also important.\n----------------------------------------------------------------------------------------------------------------------------------------",
-      "projectWeight": 14
+      "projectWeight": 40
     }
   ]
 }
