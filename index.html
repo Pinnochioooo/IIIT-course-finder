@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spring 27 Course Finder</title>
+<meta name="claude:search" content="A searchable catalogue of the Spring 2027 course syllabus. Courses are grouped into topic sections, each shown as a compact list with course code, credits and professor names. Search across names, professors, prerequisites and syllabus text, open any course for outcomes, units, books and grading, or switch to a by-professor index. Course directory, syllabus browser.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: sticky search bar on top, section index on the left, compact course lists in the middle, course sheet slides in from the right. */
+:root{
+  --bg:#F3F6F8; --surface:#FFFFFF; --ink:#151B23; --muted:#59646F; --line:#DCE2E8;
+  --accent:#0A6C8E; --accent-ink:#FFFFFF; --accent-soft:#E0EFF4; --amber:#8A5300; --amber-soft:#FBEED6;
+  --hover:#EAF1F5; --shadow:0 12px 40px rgba(15,25,35,.18);
+  --f-display:'Space Grotesk',system-ui,sans-serif; --f-body:'Inter',system-ui,sans-serif; --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0E1318; --surface:#161D25; --ink:#E6EBF0; --muted:#94A0AD; --line:#27323D;
+  --accent:#4DB4D4; --accent-ink:#04202A; --accent-soft:#12303B; --amber:#E8B25E; --amber-soft:#3A2D14;
+  --hover:#1C2630; --shadow:0 12px 40px rgba(0,0,0,.55); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E1318; --surface:#161D25; --ink:#E6EBF0; --muted:#94A0AD; --line:#27323D;
+  --accent:#4DB4D4; --accent-ink:#04202A; --accent-soft:#12303B; --amber:#E8B25E; --amber-soft:#3A2D14;
+  --hover:#1C2630; --shadow:0 12px 40px rgba(0,0,0,.55); color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14.5px;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--surface)}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+mark{background:var(--amber-soft);color:inherit;border-radius:2px;padding:0 1px}
+
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--surface);border-bottom:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding-block:12px}
+.brand{font-family:var(--f-display);font-weight:700;font-size:20px;letter-spacing:-.01em;white-space:nowrap}
+.brand small{display:block;font-family:var(--f-body);font-weight:500;font-size:11.5px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.search{flex:1 1 280px;min-width:0;position:relative}
+.search input{width:100%;height:42px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:0 74px 0 38px;font:inherit;font-size:15px}
+.search input::placeholder{color:var(--muted)}
+.search svg{position:absolute;left:12px;top:12px;width:18px;height:18px;color:var(--muted)}
+.search .kbd{position:absolute;right:10px;top:10px;font-family:var(--f-mono);font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 6px}
+.search .clear{position:absolute;right:6px;top:6px;height:30px;border:0;background:transparent;color:var(--muted);padding:0 8px;border-radius:6px}
+.tabs{display:flex;gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:3px}
+.tabs button{border:0;background:transparent;padding:6px 12px;border-radius:6px;color:var(--muted);font-weight:500}
+.tabs button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.filters{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding-bottom:12px}
+.fgroup{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.flabel{font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-weight:600;margin-right:2px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 11px;font-size:13px;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.chip.fac{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.status{margin-left:auto;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;padding-block:22px 80px}
+.nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 132px);align-self:start;max-height:calc(100vh - 160px);overflow:auto;padding-right:4px}
+.nav h2{font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin:0 0 8px;font-weight:600}
+.nav a{display:flex;justify-content:space-between;gap:10px;padding:6px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:13.5px}
+.nav a:hover{background:var(--hover)}
+.nav a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.nav a span.n{font-variant-numeric:tabular-nums;color:var(--muted)}
+.nav a.on span.n{color:inherit}
+.nav a.zero{opacity:.4}
+
+.sec{margin-bottom:30px;scroll-margin-top:170px}
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:8px}
+.sec-h h2{font-family:var(--f-display);font-size:20px;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.sec-h .cnt{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.sec-h .tools{margin-left:auto;display:flex;gap:6px}
+.sec-h .tools button{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:3px 10px;font-size:12.5px;color:var(--muted)}
+.sec-h .tools button:hover{color:var(--ink);background:var(--hover)}
+.list{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.row{display:grid;grid-template-columns:86px minmax(0,1.5fr) 72px minmax(0,1.3fr);gap:4px 14px;align-items:baseline;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:transparent;padding:9px 14px}
+.row:first-child{border-top:0}
+.row:hover{background:var(--hover)}
+.code{font-family:var(--f-mono);font-size:12.5px;color:var(--accent)}
+.cname{font-weight:600;min-width:0;overflow-wrap:anywhere}
+.cname .b{margin-left:6px}
+.ltpc{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12.5px;white-space:nowrap}
+.profs{color:var(--muted);min-width:0;overflow-wrap:anywhere}
+.snip{grid-column:2 / -1;font-size:12.5px;color:var(--muted);overflow-wrap:anywhere}
+.snip b{font-weight:600;color:var(--ink)}
+.b{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.03em;padding:0 6px;border-radius:4px;background:var(--amber-soft);color:var(--amber);vertical-align:1px}
+.b.tbd{background:var(--accent-soft);color:var(--accent)}
+.colhead{display:grid;grid-template-columns:86px minmax(0,1.5fr) 72px minmax(0,1.3fr);gap:14px;padding:8px 14px;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;border-bottom:1px solid var(--line);background:var(--bg)}
+.empty{padding:50px 16px;text-align:center;color:var(--muted)}
+.empty strong{display:block;font-family:var(--f-display);font-size:18px;color:var(--ink);margin-bottom:4px}
+
+.pf{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.pf-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:6px}
+.pf-h h3{margin:0;font-family:var(--f-display);font-size:16px}
+.pf-h span{color:var(--muted);font-size:13px}
+.pf ul{list-style:none;margin:0;padding:0}
+.pf li button{display:flex;gap:12px;width:100%;text-align:left;border:0;background:transparent;padding:4px 6px;border-radius:6px;align-items:baseline}
+.pf li button:hover{background:var(--hover)}
+.pf .code{flex:0 0 78px}
+
+.scrim{position:fixed;inset:0;background:rgba(8,14,20,.45);z-index:70}
+.sheet{position:fixed;top:0;right:0;bottom:0;width:min(680px,100%);background:var(--surface);z-index:80;box-shadow:var(--shadow);display:flex;flex-direction:column;border-left:1px solid var(--line)}
+.sheet-bar{display:flex;align-items:center;gap:8px;padding:calc(10px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 10px 12px;border-bottom:1px solid var(--line)}
+.sheet-bar .sp{flex:1}
+.ib{border:1px solid var(--line);background:var(--surface);border-radius:6px;height:32px;min-width:32px;padding:0 10px;color:var(--muted)}
+.ib:hover{background:var(--hover);color:var(--ink)}
+.ib:disabled{opacity:.35;cursor:default}
+.sheet-body{overflow:auto;padding:18px max(20px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) 20px;overscroll-behavior:contain}
+.sheet h1{font-family:var(--f-display);font-size:24px;line-height:1.2;margin:4px 0 10px;letter-spacing:-.01em;text-wrap:balance}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.meta .tag{font-size:12.5px;border:1px solid var(--line);border-radius:6px;padding:1px 8px;color:var(--muted);font-variant-numeric:tabular-nums}
+.meta .tag b{color:var(--ink);font-weight:600}
+.facs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.sheet h2{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:22px 0 6px;font-weight:600}
+.txt{white-space:pre-line;overflow-wrap:anywhere;max-width:68ch}
+.txt.tight{max-width:none}
+details.raw{margin-top:22px;border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+details.raw summary{cursor:pointer;font-weight:600;color:var(--muted)}
+.note{color:var(--muted);font-size:13px}
+.credit{margin-top:34px;font-size:12px;color:var(--muted)}
+
+@media (max-width:860px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:14px;padding-top:12px}
+  .nav{position:static;max-height:none;overflow:visible;padding:0}
+  .nav h2{display:none}
+  .nav .navlist{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}
+  .nav a{flex:0 0 auto;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 12px;gap:8px;scroll-snap-align:start}
+  .sec{scroll-margin-top:150px}
+  .colhead{display:none}
+  .row{grid-template-columns:auto minmax(0,1fr) auto;padding:10px 12px}
+  .row .code{grid-column:1}
+  .row .cname{grid-column:2}
+  .row .ltpc{grid-column:3;text-align:right}
+  .row .profs{grid-column:1 / -1}
+  .snip{grid-column:1 / -1}
+  .status{margin-left:0;width:100%}
+  .brand small{display:none}
+}
+@media (prefers-reduced-motion:no-preference){
+  .sheet{animation:in .18s ease-out}
+  @keyframes in{from{transform:translateX(24px);opacity:0}to{transform:none;opacity:1}}
+}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Spring 27 Course Finder<small>Syllabus Ver. 2 &middot; 10 Dec 2026</small></div>
+    <div class="search">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4" stroke-linecap="round"/></svg>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search courses, professors, topics, books" aria-label="Search courses">
+      <span class="kbd" id="kbd">/</span>
+      <button class="clear" id="clr" type="button" hidden aria-label="Clear search">Clear</button>
+    </div>
+    <div class="tabs" role="group" aria-label="View">
+      <button type="button" id="tab-sec" aria-pressed="true">By section</button>
+      <button type="button" id="tab-prof" aria-pressed="false">By professor</button>
+    </div>
+  </div>
+  <div class="wrap filters" id="filters"></div>
+</header>
+
+<main class="wrap layout">
+  <nav class="nav" aria-label="Sections"><h2>Sections</h2><div class="navlist" id="nav"></div></nav>
+  <div id="main"><div class="empty"><strong>Loading courses</strong>Reading the syllabus data.</div></div>
+</main>
+
+<div id="overlay"></div>
+
+<script>
+(function(){
+var SECTIONS=[
+ {id:'alg',name:'Algorithms, Theory & Mathematics'},
+ {id:'pls',name:'Compilers & Software Engineering'},
+ {id:'sys',name:'Systems, Architecture & Data'},
+ {id:'ai',name:'AI, Machine Learning & Responsible AI'},
+ {id:'vis',name:'Vision, Graphics & Human-Computer Interaction'},
+ {id:'nlp',name:'Language, NLP & Speech'},
+ {id:'ele',name:'Electronics, VLSI & Devices'},
+ {id:'com',name:'Communications, Signals & Information'},
+ {id:'rob',name:'Robotics & Control'},
+ {id:'sec',name:'Security, Law & Governance'},
+ {id:'cog',name:'Cognitive Science & Neuroscience'},
+ {id:'phy',name:'Physics, Chemistry & Quantum'},
+ {id:'bio',name:'Biology & Life Sciences'},
+ {id:'geo',name:'Spatial, Earth & Environment'},
+ {id:'civ',name:'Civil & Structural Engineering'},
+ {id:'biz',name:'Product, Business & Innovation'},
+ {id:'hum',name:'Humanities, Society & Arts'}
+];
+var C=[], byId={}, state={q:'',view:'sec',cred:null,half:null,fac:null,project:null,section:null,open:null};
+var $=function(s){return document.querySelector(s)};
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function rx(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
+function tokens(q){return q.toLowerCase().split(/\s+/).filter(Boolean)}
+function hl(text,toks){
+  var t=esc(text); if(!toks.length) return t;
+  var re=new RegExp('('+toks.map(function(x){return rx(esc(x))}).join('|')+')','gi');
+  return t.replace(re,'<mark>$1</mark>');
+}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+
+function prep(){
+  C.forEach(function(c){
+    byId[c.id]=c;
+    c._h={
+      head:(c.code+' '+c.name+' '+c.facultyRaw).toLowerCase(),
+      body:[['Syllabus',c.syl],['Outcomes',c.co],['Prerequisites',c.prereq],['Books',c.books],['Grading',c.assess],['Programme',c.prog],['Full sheet',c.raw||'']].map(function(p){return [p[0],(p[1]||'')]})
+    };
+    c._all=(c._h.head+' '+c._h.body.map(function(p){return p[1]}).join(' ')).toLowerCase();
+  });
+}
+
+function matches(c,toks){
+  for(var i=0;i<toks.length;i++) if(c._all.indexOf(toks[i])<0) return false;
+  return true;
+}
+function visible(){
+  var toks=tokens(state.q);
+  return C.filter(function(c){
+    if(state.cred!=null && c.credits!==state.cred) return false;
+    if(state.half){ if(state.half==='full'){ if(c.half) return false } else if(c.half.indexOf(state.half)<0) return false }
+    if(state.fac && c.faculty.indexOf(state.fac)<0) return false;
+    if(state.project){
+      var w=typeof c.projectWeight==='number'?c.projectWeight:14;
+      if(state.project==='hide' && w>=10) return false;
+      if(state.project==='with' && w<10) return false;
+      if(state.project==='none' && w>=10) return false;
+      if(/^([0-9]+)\+$/.test(state.project)){ var min=+state.project.slice(0,-1); if(w<min) return false }
+    }
+    return matches(c,toks);
+  });
+}
+function score(c,toks){
+  if(!toks.length) return 0;
+  var s=0;toks.forEach(function(t){ if(c.code.toLowerCase().indexOf(t)>=0)s+=4; if(c.name.toLowerCase().indexOf(t)>=0)s+=3; if(c.facultyRaw.toLowerCase().indexOf(t)>=0)s+=3 });
+  return s;
+}
+function snippet(c,toks){
+  if(!toks.length) return '';
+  var head=c._h.head; if(toks.every(function(t){return head.indexOf(t)>=0})) return '';
+  var t=toks.filter(function(x){return head.indexOf(x)<0})[0]||toks[0];
+  for(var i=0;i<c._h.body.length;i++){
+    var lab=c._h.body[i][0],txt=c._h.body[i][1].replace(/\s+/g,' ');
+    var p=txt.toLowerCase().indexOf(t);
+    if(p>=0){
+      var a=Math.max(0,p-45),b=Math.min(txt.length,p+t.length+75);
+      return '<b>'+lab+':</b> '+(a?'…':'')+hl(txt.slice(a,b),toks)+(b<txt.length?'…':'');
+    }
+  }
+  return '';
+}
+
+function rowHTML(c,toks){
+  var sn=snippet(c,toks);
+  return '<button type="button" class="row" data-id="'+c.id+'">'
+   +'<span class="code">'+hl(c.code,toks)+'</span>'
+   +'<span class="cname">'+hl(c.name,toks)+(c.half?'<span class="b">'+esc(c.half)+'</span>':'')+(c.code==='TBD'?'<span class="b tbd">NEW</span>':'')+'</span>'
+   +'<span class="ltpc">'+esc(c.ltpc)+'</span>'
+   +'<span class="profs">'+hl(c.facultyRaw,toks)+'</span>'
+   +(sn?'<span class="snip">'+sn+'</span>':'')
+   +'</button>';
+}
+function plain(c){return c.code+'  '+c.name+'  ('+c.ltpc+')  —  '+c.faculty.join(', ')}
+
+function renderFilters(){
+  var h='';
+  h+='<div class="fgroup"><span class="flabel">Credits</span>'+[2,3,4,5].map(function(n){return '<button type="button" class="chip" data-cred="'+n+'" aria-pressed="'+(state.cred===n)+'">'+n+'</button>'}).join('')+'</div>';
+  h+='<div class="fgroup"><span class="flabel">Duration</span>'
+   +[['H1','First half'],['H2','Second half'],['full','Full semester']].map(function(p){return '<button type="button" class="chip" data-half="'+p[0]+'" aria-pressed="'+(state.half===p[0])+'">'+p[1]+'</button>'}).join('')+'</div>';
+  h+='<div class="fgroup"><span class="flabel">Project work</span>'
+   +[['with','With project'],['none','No project'],['hide','Hide project courses'],['10+','10%+'],['20+','20%+'],['30+','30%+'],['40+','40%+'],['50+','50%+']].map(function(p){return '<button type="button" class="chip" data-project="'+p[0]+'" aria-pressed="'+(state.project===p[0])+'">'+p[1]+'</button>'}).join('')+'</div>';
+  if(state.fac) h+='<div class="fgroup"><span class="flabel">Professor</span><button type="button" class="chip fac" data-clearfac="1">'+esc(state.fac)+' &times;</button></div>';
+  h+='<div class="status" id="status" aria-live="polite"></div>';
+  $('#filters').innerHTML=h;
+}
+
+function render(){
+  var list=visible(), toks=tokens(state.q);
+  $('#clr').hidden=!state.q; $('#kbd').hidden=!!state.q;
+  $('#tab-sec').setAttribute('aria-pressed',state.view==='sec');
+  $('#tab-prof').setAttribute('aria-pressed',state.view==='prof');
+  var counts={}; list.forEach(function(c){counts[c.sec]=(counts[c.sec]||0)+1});
+  var navh='';
+  if(state.view==='sec'){
+    SECTIONS.forEach(function(s){navh+='<a href="#s-'+s.id+'" data-sec="'+s.id+'" class="'+(counts[s.id]?'':'zero')+(state.section===s.id?' on':'')+'"><span>'+esc(s.name)+'</span><span class="n">'+(counts[s.id]||0)+'</span></a>'});
+  } else {
+    navh='<a href="#" class="on" data-noop="1"><span>All professors</span><span class="n">'+profMap(list).length+'</span></a>';
+  }
+  $('#nav').innerHTML=navh;
+  var out='';
+  if(!list.length){
+    out='<div class="empty"><strong>No courses match</strong>Try fewer words, or clear the filters above.</div>';
+  } else if(state.view==='sec'){
+    SECTIONS.forEach(function(s){
+      var rows=list.filter(function(c){return c.sec===s.id});
+      if(!rows.length) return;
+      rows.sort(function(a,b){return score(b,toks)-score(a,toks)||a.name.localeCompare(b.name)});
+      out+='<section class="sec" id="s-'+s.id+'"><div class="sec-h"><h2>'+esc(s.name)+'</h2><span class="cnt">'+rows.length+' course'+(rows.length>1?'s':'')+'</span>'
+        +'<span class="tools"><button type="button" data-copy="'+s.id+'">Copy list</button></span></div>'
+        +'<div class="list"><div class="colhead"><span>Code</span><span>Course</span><span>L-T-P-C</span><span>Professors</span></div>'
+        +rows.map(function(c){return rowHTML(c,toks)}).join('')+'</div></section>';
+    });
+  } else {
+    profMap(list).forEach(function(p){
+      out+='<div class="pf"><div class="pf-h"><h3>'+hl(p.name,toks)+'</h3><span>'+p.courses.length+' course'+(p.courses.length>1?'s':'')+'</span></div><ul>'
+        +p.courses.map(function(c){return '<li><button type="button" data-id="'+c.id+'"><span class="code">'+esc(c.code)+'</span><span class="cname">'+hl(c.name,toks)+(c.half?'<span class="b">'+esc(c.half)+'</span>':'')+'</span></button></li>'}).join('')
+        +'</ul></div>';
+    });
+  }
+  $('#main').innerHTML=out;
+  renderFilters();
+  var f=$('#status'); if(f) f.textContent=list.length+' of '+C.length+' courses';
+}
+function profMap(list){
+  var m={};
+  list.forEach(function(c){c.faculty.forEach(function(f){(m[f]=m[f]||[]).push(c)})});
+  return Object.keys(m).sort(function(a,b){return a.localeCompare(b)}).map(function(k){return {name:k,courses:m[k].sort(function(a,b){return a.name.localeCompare(b.name)})}});
+}
+
+/* detail sheet */
+var lastList=[];
+function block(title,txt,cls){ if(!txt) return ''; return '<h2>'+title+'</h2><div class="txt '+(cls||'')+'">'+esc(txt)+'</div>' }
+function openCourse(id,push){
+  var c=byId[id]; if(!c) return; state.open=id;
+  lastList=[].concat.apply([],SECTIONS.map(function(s){return visible().filter(function(x){return x.sec===s.id})}));
+  if(state.view==='prof') lastList=visible();
+  var i=lastList.findIndex(function(x){return x.id===id});
+  var sec=SECTIONS.filter(function(s){return s.id===c.sec})[0];
+  var toks=tokens(state.q);
+  var h='<div class="scrim" id="scrim"></div><aside class="sheet" role="dialog" aria-modal="true" aria-label="'+esc(c.name)+'">'
+   +'<div class="sheet-bar"><button class="ib" id="prev" type="button" aria-label="Previous course" '+(i<=0?'disabled':'')+'>&larr;</button><button class="ib" id="next" type="button" aria-label="Next course" '+(i<0||i>=lastList.length-1?'disabled':'')+'>&rarr;</button>'
+   +'<span class="note">'+esc(sec?sec.name:'')+'</span><span class="sp"></span><button class="ib" id="close" type="button">Close</button></div>'
+   +'<div class="sheet-body" id="sbody"><span class="code">'+esc(c.code)+'</span><h1>'+esc(c.name)+'</h1>'
+   +'<div class="meta"><span class="tag">L-T-P-C <b>'+esc(c.ltpc)+'</b></span><span class="tag"><b>'+c.credits+'</b> credits</span>'
+   +(c.half?'<span class="tag">Half semester <b>'+esc(c.half)+'</b></span>':'')+(c.cap?'<span class="tag">Max <b>'+esc(c.cap)+'</b> students</span>':'')
+   +(c.code==='TBD'?'<span class="tag">Course number to be assigned</span>':'')+'</div>'
+   +'<h2 style="margin-top:6px">Professors</h2><div class="facs">'+c.faculty.map(function(f){return '<button type="button" class="chip fac" data-fac="'+esc(f)+'">'+esc(f)+'</button>'}).join('')+'</div>'
+   +(c.facultyRaw!==c.faculty.join(' + ')&&/\(|Coordinat|taught/i.test(c.facultyRaw)?'<div class="note">As listed: '+esc(c.facultyRaw)+'</div>':'')
+   +block('Programme',c.prog)+block('Prerequisites',c.prereq)+block('Course outcomes',c.co)+block('Syllabus',c.syl)+block('Books and references',c.books)+block('Grading',c.assess)+block('Teaching and learning',c.teach);
+  if(!c.syl||!c.co) h+='<p class="note" style="margin-top:20px">This course sheet is laid out differently from the others, so some sections could not be separated automatically.</p>';
+  if(c.raw) h+='<details class="raw" '+((!c.syl&&!c.co)?'open':'')+'><summary>Full course sheet text</summary><div class="txt" style="margin-top:8px">'+hl(c.raw,toks)+'</div></details>';
+  h+='<div class="credit">Source: Syllabus for Courses of Spring 2027, Ver. 2 (10-12-2026). Entry #'+c.id+' of 145.</div></div></aside>';
+  $('#overlay').innerHTML=h;
+  $('#close').focus();
+  if(push!==false){ try{ history.replaceState(null,'','#c'+id) }catch(e){ location.hash='c'+id } }
+}
+function closeCourse(){
+  if(state.open==null) return; state.open=null; $('#overlay').innerHTML='';
+  try{ history.replaceState(null,'',location.pathname+location.search) }catch(e){ location.hash='' }
+}
+function step(d){
+  var i=lastList.findIndex(function(x){return x.id===state.open}); var n=lastList[i+d];
+  if(n){ openCourse(n.id); var b=$('#sbody'); if(b) b.scrollTop=0 }
+}
+
+/* events */
+document.addEventListener('click',function(e){
+  var t=e.target;
+  var row=t.closest('[data-id]'); if(row){ openCourse(+row.getAttribute('data-id')); return }
+  if(t.closest('#scrim')||t.closest('#close')){ closeCourse(); return }
+  if(t.closest('#prev')){ step(-1); return }
+  if(t.closest('#next')){ step(1); return }
+  var f=t.closest('[data-fac]'); if(f){ state.fac=f.getAttribute('data-fac'); closeCourse(); render(); window.scrollTo(0,0); return }
+  if(t.closest('[data-clearfac]')){ state.fac=null; render(); return }
+  var cr=t.closest('[data-cred]'); if(cr){ var n=+cr.getAttribute('data-cred'); state.cred=state.cred===n?null:n; render(); return }
+  var hf=t.closest('[data-half]'); if(hf){ var v=hf.getAttribute('data-half'); state.half=state.half===v?null:v; render(); return }
+  var pj=t.closest('[data-project]'); if(pj){ var v=pj.getAttribute('data-project'); state.project=state.project===v?null:v; render(); return }
+  var cp=t.closest('[data-copy]'); if(cp){ copySection(cp); return }
+  var sl=t.closest('a[data-sec]'); if(sl){ e.preventDefault(); state.section=sl.getAttribute('data-sec'); var el=document.getElementById('s-'+state.section); if(el) el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'}); document.querySelectorAll('.nav a').forEach(function(a){a.classList.toggle('on',a===sl)}); return }
+  if(t.closest('[data-noop]')){ e.preventDefault() }
+});
+function copySection(btn){
+  var id=btn.getAttribute('data-copy'); var s=SECTIONS.filter(function(x){return x.id===id})[0];
+  var toks=tokens(state.q);
+  var rows=visible().filter(function(c){return c.sec===id});
+  var txt=s.name+'\n'+rows.map(plain).join('\n');
+  var done=function(ok){ var o=btn.textContent; btn.textContent=ok?'Copied':'Select and copy manually'; setTimeout(function(){btn.textContent='Copy list'},1600) };
+  try{ navigator.clipboard.writeText(txt).then(function(){done(true)},function(){fallback()}) }catch(e){ fallback() }
+  function fallback(){
+    var ta=document.createElement('textarea'); ta.value=txt; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select();
+    var ok=false; try{ ok=document.execCommand('copy') }catch(e){}
+    document.body.removeChild(ta); done(ok);
+  }
+}
+var tmr;
+$('#q').addEventListener('input',function(e){ clearTimeout(tmr); var v=e.target.value; tmr=setTimeout(function(){ state.q=v.trim(); render() },90) });
+$('#clr').addEventListener('click',function(){ $('#q').value=''; state.q=''; render(); $('#q').focus() });
+$('#tab-sec').addEventListener('click',function(){ state.view='sec'; render() });
+$('#tab-prof').addEventListener('click',function(){ state.view='prof'; render() });
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){ if(state.open!=null) closeCourse(); else if(document.activeElement===$('#q')) $('#q').blur(); return }
+  var typing=/INPUT|TEXTAREA/.test(document.activeElement.tagName);
+  if(e.key==='/'&&!typing){ e.preventDefault(); $('#q').focus(); return }
+  if(state.open!=null&&!typing){ if(e.key==='ArrowLeft') step(-1); if(e.key==='ArrowRight') step(1) }
+});
+window.addEventListener('hashchange',function(){
+  var m=/^#c(\d+)$/.exec(location.hash);
+  if(m) openCourse(+m[1],false); else if(state.open!=null){ state.open=null; $('#overlay').innerHTML='' }
+});
+
+fetch('data/courses.json').then(function(r){ if(!r.ok) throw new Error(r.status); return r.json() }).then(function(d){
+  C=Array.isArray(d)?d:(d.courses||[]);
+  if(d.meta){
+    var semester=d.meta.semester||'';
+    var version=d.meta.version||'';
+    var date=d.meta.date||'';
+    var count=d.meta.courseCount||C.length;
+    var brand=document.querySelector('.brand');
+    if(brand){ brand.innerHTML=esc(semester+' Course Finder')+'<small>Syllabus '+esc(version)+' &middot; '+esc(date)+'</small>'; }
+  }
+  prep(); render();
+  var m=/^#c(\d+)$/.exec(location.hash); if(m) openCourse(+m[1],false);
+}).catch(function(){
+  $('#main').innerHTML='<div class="empty"><strong>Could not load the course data</strong>Reload the page to try again.</div>';
+});
+})();
+</script>
+
+</body>
+</html>

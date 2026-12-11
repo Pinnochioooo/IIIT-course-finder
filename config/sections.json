@@ -1,0 +1,21 @@
+{
+  "sections": [
+    {"id":"alg","name":"Algorithms, Theory & Mathematics"},
+    {"id":"pls","name":"Compilers & Software Engineering"},
+    {"id":"sys","name":"Systems, Architecture & Data"},
+    {"id":"ai","name":"AI, Machine Learning & Responsible AI"},
+    {"id":"vis","name":"Vision, Graphics & Human-Computer Interaction"},
+    {"id":"nlp","name":"Language, NLP & Speech"},
+    {"id":"ele","name":"Electronics, VLSI & Devices"},
+    {"id":"com","name":"Communications, Signals & Information"},
+    {"id":"rob","name":"Robotics & Control"},
+    {"id":"sec","name":"Security, Law & Governance"},
+    {"id":"cog","name":"Cognitive Science & Neuroscience"},
+    {"id":"phy","name":"Physics, Chemistry & Quantum"},
+    {"id":"bio","name":"Biology & Life Sciences"},
+    {"id":"geo","name":"Spatial, Earth & Environment"},
+    {"id":"civ","name":"Civil & Structural Engineering"},
+    {"id":"biz","name":"Product, Business & Innovation"},
+    {"id":"hum","name":"Humanities, Society & Arts"}
+  ]
+}
