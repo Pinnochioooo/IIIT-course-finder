@@ -1013,7 +1013,7 @@
       "books": "",
       "teach": "",
       "assess": "",
-      "projectWeight": null,
+      "projectWeight": 0,
       "projectSource": ""
     },
     {
@@ -1999,7 +1999,7 @@
       "teach": "",
       "assess": "",
       "raw": "Title of the Course : Linguistic Data III-Data modelling in ILs\nName of the faculty : Rajakrishnan P Rajkumar\nCourse Code : CL3.406 Credits 2 L - T - P : 3-1-0 (L - Lecture hours, T-Tutorial hours, P - Practical hours) Semester, Year : Spring, 2027 [H1] Pre-requisite: Introduction to Linguistics 1\nCOURSE OUTCOME:\nCO-1: Provide understanding of to the necessary concepts and methods for analyzing linguistic data at different levels of language organization.\nCO-2: Acquire practical training in analyzing data, storing and modelling it for NLP applications\nCO-3: Get training in general analytical thinking, practice and accountability with respect to linguistic data.\nCO-4: They will explore data from different Indian Languages (ILs).\nCO-5: The students will be exposed to different schemas necessary for future research. We focus simultaneously on language data and on the techniques used.\nCOURSE TOPICS:\nUnit 1: Introduction to Linguistic analysis and Analytical techniques in Linguistics.\nUnit 2: Basics of Data and Data Collection and Extraction; Crowd Sourcing; Structured Data acquisition and Pre-processing\nUnit 3: Morphological Data Analysis and Compilation. Modelling morphological analysis and generation REFERENCES BOOKS Handel, Zev (Compiled and revised). 2009.Asian Linguistics Workbook. Seattle: University of Washington.\nBased on Hal Schiffman’s Asian Linguistics Workbook, a Draft version.\nHeine, Bernd and Heiko Narrog (Eds.). 2009. The Oxford Handbook of Linguistic Analysis. New York: OUP.\nLangacker, Ronald Wayne. 1972. Fundamentals of Linguistic Analysis. New York: Harcourt Brace Jovanovich.\nNida, E. Nida.1949. Morphology: The Descriptive Analysis of Words (2nd edition). Ann Arbor, MI:University of Michigan Press.\nSylak-Glassman, J., 2016. The composition and use of the universal morphological feature schema (unimorph schema). Johns Hopkins University.\nPO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO 2 PSO 3 PSO 4\nCO1 2 2 1 1 2 2 1 1 2 3 1 2 3\nCO2 2 3 3 3 2 2 1 1 2 3 1 2 3\nCO3 2 2 3 3 2 2 3 1 1 3 1 3 3\nCO4 2 2 1 1 2 2 1 1 2 3 1 2 3\nCO5 2 3 3 3 2 2 1 1 2 3 1 2 3\nGrading Scheme:\nAssignment: 40 points\nQuiz: 20\nEnd Semester Exam: 40 points",
-      "projectWeight": null,
+      "projectWeight": 0,
       "projectSource": ""
     },
     {
@@ -2045,7 +2045,7 @@
       "books": "Adorno, Theodor W., 1997. Can One Live After Auschwitz?: A Philosophical Reader, ed. by Rolf Tiedemann, trans. by Rodney Livingstone et al, Cultural Memory in the Present. Stanford: Stanford University Press (2003) Ali,Agha Shahid. A Country Without a Post Office. Delhi: Penguin, 2013.\nAo, Temsula, These Hills Called Home: Stories from a War Zone.Zubaan/Penguin, 2005.\nBhalla, Alok. ed. Stories About the Partition of India. Vol.1,2,3. New Delhi: Indus, 1994.\nLevi, Primo, The Truce, 1963 trans. by Stuart Woolf. London: Abacus Books (1987).\nReference Books:\n\nCaruth, Cathy. Unclaimed Experience: Trauma and the Possibility of History.Baltimore: Johns Hopkins University Press, 1996.\nDas, Veena, “Language and Body: Transactions and the Construction of Pain.” Life and Words: Violence and the Descent into the Ordinary. Berkeley: University of California Press, 2007.\nDerrida, Jacques, Demeure: Fiction and Testimony, with Maurice Blanchot, The Instant of My Death, translated by Elizabeth Rottenberg. Stanford: Stanford University Press, 2000.\nLang, Berel, Holocaust Representation: Art within the Limits of History and Ethics. Baltimore: The Johns Hopkins University Press, 2000.\nTalbot, Ian. “Literature and the Human Drama of the 1947 Partition.” Partition and Post-Colonial South Asia:\nA Reader, Vol. II. Eds. Tai Young Tan and GyaneshKudaisya. London: Routledge, 2008.\nAssessments:\nQuiz 1 10% Quiz 2 10% Quiz 3 10% End semester exam 20% Term Paper 1 20% Term Paper 2 20%",
       "teach": "Students are expected to read prescribed texts in the course of the semester, watch any video lectures made available, and view films when required. This class is based on close reading of the texts prescribed and relies heavily on student participation and discussion.\nThis class shall deal with material students might disagree with. All informed disagreements, opinions, and discussions are encouraged. It shall however be the instructor’s right to shut down any disrespectful behaviour.",
       "assess": "",
-      "projectWeight": null,
+      "projectWeight": 0,
       "projectSource": ""
     },
     {
@@ -2117,7 +2117,7 @@
       "books": "• PythonMLbyExamplebyYuxi(Hayden)Liu,PacktPublishing,2017\n• Stuart Russell andPeter Norvig, Artificial Intelligence A ModernApproach,PearsonEducationInc.,2009\n5. Teaching-LearningStrategiesinbrief:\nThecourselectureswillcoverthecoreconceptswhileassignmentswillprovideamplescopetoimplementandu nderstandmanyoftheconceptsinmoredetail.Learningoftheoretical conceptsandproblemsolvingwillbeenabledviaquizzes,midandfinalexams.\n6. Assessmentmethodsandweightagesinbrief:\nAssignments:35marks,Quizzes:15marks,MidExam:20marks,EndExam:30marks",
       "teach": "",
       "assess": "",
-      "projectWeight": null,
+      "projectWeight": 0,
       "projectSource": ""
     },
     {
@@ -2280,7 +2280,7 @@
       "books": "Alberts B, Bray D, Lewis J, Raff M, Roberts K, and Watson J.D. Molecular Biology of the Cell. Garland Science Watson J.D, Baker T.A, Bell S.P, Gann A, Levine M and Losick R. Molecular Biology of the Gene. Benjamin\u0002Cummins Publishing Co.,\nGrading Scheme:\nQuiz-1: 10% Quiz-2: 10%\n\nMidsem: 20%\nAssignments: 20% End-semester: 40%",
       "teach": "",
       "assess": "",
-      "projectWeight": null,
+      "projectWeight": 0,
       "projectSource": ""
     },
     {
@@ -2536,7 +2536,7 @@
       "books": "Performance modelling and design of computer systems (Cambridgepress) by MorHarchol-Balter (Professor, CMU)\nReferenceBooks :1) Probabilistic modeling by Isi Mitrani\n2)QueueingSystems(vol1and2) by Klienrock E-bookLinks :NA\nGradingPlan :\n(Thetableisonlyindicative) TypeofEvaluation Weightage(in%) Quiz-1 15 MidSemExam 30 Quiz-2 15 EndSemExam 40 MappingofCourseOutcomestoProgramObjectives:(1–Lowest,2—Medium,3–Highest,ora‘- ’dashmarkifnotatallrelevant).Programoutcomesare posted at PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO 10 PO 11 PO 12 PS O1 PS O2 PS O3 PS O 4\nCO1 3 3 3 2 1 1 2 1 1 1 1 2 3 2 3 3\nCO2 3 3 3 2 2 1 2 1 1 1 1 2 3 2 3 3\nCO3 3 3 3 2 2 1 2 1 1 1 1 2 3 2 3 3 CO 4 3 3 3 2 1 1 2 1 1 1 1 2 3 2 3 3\nCO5 3 3 3 2 1 1 2 1 1 1 1 2 3 2 3 3 C06 3 3 3 2 2 1 2 1 1 1 1 2 3 2 3 3 Teaching-LearningStrategiesinbrief(4-5sentences):\n\n● Thecourseisplannedto beafinebalancebetweentheoryandpractice.\n● Traditionally,thiscoursehasbeenatheoryintensivecoursewithlittleemphasisonpracticala pplications.Wewillhoweverflipthisaround.\n● Wewillintroducetheoreticalmathematicalconceptsonaneedtoknowbasisor asand when required.\n● Theemphasiswillbeto lookatplentyofpracticalexamplesofqueueingsystems that we encounter not just in our daily lives but also see inadvancedcomputing systems.\n● The goal isnot only to design queueing systems that offer betterperformanceguaranteesbutalsotobeabletoanalyzesuchsystemssoastofinetune or control them.\n● The12lecturesaremeanttobeveryinteractive,therewouldbelotofdiscussion and exchange of ideas on the design aspect of queueingsystems.\n● As for the analysis, ample practice problems and practice assignmentswouldbe providedtogain analytical expertise.",
       "teach": "",
       "assess": "",
-      "projectWeight": null,
+      "projectWeight": 0,
       "projectSource": ""
     },
     {
@@ -2653,7 +2653,7 @@
       "teach": "",
       "assess": "",
       "raw": "Title of the Course : Product Lifecycle Management\nName of the Faculty : Ravi Warrier\nCourse Code : PD2.502 Credits 4 L-T-P : 3-0-0 (L - Lecture hours, T-Tutorial hours, P - Practical hours) Semester, Year : Spring 2027 Pre-Requisites :NONE Course Description The Product Lifecycle Management (PLM) course is designed to equip participants with the skills and knowledge needed to develop comprehensive and functional strategies for bringing a product or service to the market. Throughout the course, participants will gain a deep understanding of the various stages involved in the lifecycle of a product, including the unique characteristics and challenges associated with each stage. They will learn how to accurately identify and differentiate these stages, allowing them to effectively strategize and mitigate risks at every step of the lifecycle. By mastering the ability to adapt to changes, manage product development across stages, and prepare for seamless transitions, participants\n\nwill develop the expertise needed to navigate the complexities of the product lifecycle.\nCourse Outcomes\n1. Understand and Identify Product Lifecycle Stages: Students will gain a clear understanding of what a product lifecycle is, its various stages, and the unique characteristics and challenges of each stage.\nThey will be able to accurately identify and differentiate these stages.\n2. Strategize and Mitigate Risks Across the Product Lifecycle: Students will learn how to develop effective product, marketing, and customer engagement strategies for each stage of the product lifecycle. This will include assessing potential risks at each stage and creating mitigation strategies to minimize their impact.\n3. Adapt to Changes in the Product Lifecycle: Students will learn how to effectively anticipate, adapt, and respond to changes and fluctuations within the product lifecycle, including adjusting the product roadmap when necessary.\n4. Manage Product Development Across Stages: Students will gain a thorough understanding of the strategies and approaches needed to manage product development efficiently and effectively at each stage of the lifecycle.\n5. Prepare for Lifecycle Transitions: Students will learn to predict and prepare for transitions to the next stage of a product lifecycle before they occur, minimizing disruption and facilitating smooth progression.\n6. Apply Lifecycle Concepts to Real-world Scenarios: Students will demonstrate the ability to apply their knowledge of product lifecycle management to real-world scenarios, making sound decisions based on their understanding of the principles and strategies of lifecycle management.",
-      "projectWeight": null,
+      "projectWeight": 0,
       "projectSource": ""
     },
     {
@@ -2793,7 +2793,7 @@
       "books": "",
       "teach": "",
       "assess": "",
-      "projectWeight": null,
+      "projectWeight": 0,
       "projectSource": ""
     },
     {

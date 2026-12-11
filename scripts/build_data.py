@@ -7,6 +7,11 @@ from pathlib import Path
 
 def estimate_project_weight(course):
     assessment = str(course.get("assess", "") or "")
+    course_text = " ".join(str(course.get(key, "") or "") for key in (
+        "name", "syl", "teach", "prog", "prereq", "co", "assess"
+    ))
+    if not re.search(r"\bprojects?\b", course_text, re.I):
+        return 0
     if not assessment.strip():
         return None
     if not re.search(r"\bprojects?\b", assessment, re.I):
