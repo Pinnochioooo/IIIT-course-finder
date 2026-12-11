@@ -223,11 +223,11 @@ function visible(){
     if(state.half){ if(state.half==='full'){ if(c.half) return false } else if(c.half.indexOf(state.half)<0) return false }
     if(state.fac && c.faculty.indexOf(state.fac)<0) return false;
     if(state.project){
-      var w=typeof c.projectWeight==='number'?c.projectWeight:14;
-      if(state.project==='hide' && w>=10) return false;
-      if(state.project==='with' && w<10) return false;
+      var w=typeof c.projectWeight==='number'?c.projectWeight:null;
+      if(state.project==='hide' && w!=null && w>0) return false;
+      if(state.project==='with' && (w==null || w<=0)) return false;
       if(state.project==='none' && w!==0) return false;
-      if(/^([0-9]+)\+$/.test(state.project)){ var min=+state.project.slice(0,-1); if(w<min) return false }
+      if(/^([0-9]+)\+$/.test(state.project)){ var min=+state.project.slice(0,-1); if(w==null || w<min) return false }
     }
     return matches(c,toks);
   });
@@ -256,7 +256,7 @@ function rowHTML(c,toks){
   var sn=snippet(c,toks);
   return '<button type="button" class="row" data-id="'+c.id+'">'
    +'<span class="code">'+hl(c.code,toks)+'</span>'
-   +'<span class="cname">'+hl(c.name,toks)+(c.half?'<span class="b">'+esc(c.half)+'</span>':'')+(c.code==='TBD'?'<span class="b tbd">NEW</span>':'')+'</span>'
+   +'<span class="cname">'+hl(c.name,toks)+(c.half?'<span class="b">'+esc(c.half)+'</span>':'')+(c.code==='TBD'?'<span class="b tbd">NEW</span>':'')+(c.projectWeight>0?'<span class="b">Project '+c.projectWeight+'%</span>':'')+'</span>'
    +'<span class="ltpc">'+esc(c.ltpc)+'</span>'
    +'<span class="profs">'+hl(c.facultyRaw,toks)+'</span>'
    +(sn?'<span class="snip">'+sn+'</span>':'')
@@ -335,10 +335,12 @@ function openCourse(id,push){
    +'<div class="sheet-body" id="sbody"><span class="code">'+esc(c.code)+'</span><h1>'+esc(c.name)+'</h1>'
    +'<div class="meta"><span class="tag">L-T-P-C <b>'+esc(c.ltpc)+'</b></span><span class="tag"><b>'+c.credits+'</b> credits</span>'
    +(c.half?'<span class="tag">Half semester <b>'+esc(c.half)+'</b></span>':'')+(c.cap?'<span class="tag">Max <b>'+esc(c.cap)+'</b> students</span>':'')
+   +(c.projectWeight>0?'<span class="tag">Project work <b>~'+c.projectWeight+'%</b> of grade</span>':(c.projectWeight===0?'<span class="tag">No project in grading</span>':''))
    +(c.code==='TBD'?'<span class="tag">Course number to be assigned</span>':'')+'</div>'
    +'<h2 style="margin-top:6px">Professors</h2><div class="facs">'+c.faculty.map(function(f){return '<button type="button" class="chip fac" data-fac="'+esc(f)+'">'+esc(f)+'</button>'}).join('')+'</div>'
    +(c.facultyRaw!==c.faculty.join(' + ')&&/\(|Coordinat|taught/i.test(c.facultyRaw)?'<div class="note">As listed: '+esc(c.facultyRaw)+'</div>':'')
-   +block('Programme',c.prog)+block('Prerequisites',c.prereq)+block('Course outcomes',c.co)+block('Syllabus',c.syl)+block('Books and references',c.books)+block('Grading',c.assess)+block('Teaching and learning',c.teach);
+   +block('Programme',c.prog)+block('Prerequisites',c.prereq)+block('Course outcomes',c.co)+block('Syllabus',c.syl)+block('Books and references',c.books)+block('Grading',c.assess)
+   +(c.projectWeight>0&&c.projectSource?'<p class="note">Project weight is estimated from the grading text and may be approximate. Matched: '+esc(c.projectSource)+'</p>':'')+block('Teaching and learning',c.teach);
   if(!c.syl||!c.co) h+='<p class="note" style="margin-top:20px">This course sheet is laid out differently from the others, so some sections could not be separated automatically.</p>';
   if(c.raw) h+='<details class="raw" '+((!c.syl&&!c.co)?'open':'')+'><summary>Full course sheet text</summary><div class="txt" style="margin-top:8px">'+hl(c.raw,toks)+'</div></details>';
   h+='<div class="credit">Source: Syllabus for Courses of Spring 2027, Ver. 2 (10-12-2026). Entry #'+c.id+' of 145.</div></div></aside>';

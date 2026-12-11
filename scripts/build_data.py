@@ -8,7 +8,7 @@ from pathlib import Path
 def estimate_project_weight(course):
     assessment = str(course.get("assess", "") or "")
     if not assessment.strip():
-        return 14
+        return None
     if not re.search(r"\bprojects?\b", assessment, re.I):
         return 0
 
@@ -19,8 +19,7 @@ def estimate_project_weight(course):
     match = re.search(r"\bprojects?\b.{0,80}?(\d{1,3})\s*%", assessment, re.I)
     if match:
         return min(int(match.group(1)), 100)
-    percentages = [int(n) for n in re.findall(r"(\d{1,3})\s*%", assessment)]
-    return max((n for n in percentages if n <= 100), default=40)
+    return None
 
 
 def main():
@@ -50,7 +49,8 @@ def main():
         for field in ("code", "name", "ltpc", "credits", "faculty", "sec"):
             if field not in course or course[field] in ("", None, []):
                 problems.append(f"{course.get('code', course_id)}: missing {field}")
-        course["projectWeight"] = estimate_project_weight(course)
+        if "projectWeight" not in course:
+            course["projectWeight"] = estimate_project_weight(course)
 
     output = {
         "meta": {
