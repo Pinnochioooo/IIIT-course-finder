@@ -18,6 +18,9 @@ The site reads `data/courses.json`. Its `meta` block controls the semester name,
 syllabus version, date, and course count. Course entries contain code, title,
 professors, section, credits, syllabus text, outcomes, references, grading, and
 an estimated `projectWeight`.
+`curriculumYears` lists the academic year or years assigned in the Spring 2027
+curriculum. An empty list means the curriculum does not give the elective a
+fixed year.
 
 For project filters, `projectWeight` is `0` when no project is mentioned, a
 positive number for the estimated percentage of the grade, and `null` when a

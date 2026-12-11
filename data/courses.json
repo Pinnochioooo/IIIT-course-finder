@@ -29,7 +29,8 @@
       "teach": "The course lectures will include activities that promote the understanding of the lecture content by using small examples that students work out during the class itself and promote active and participatory learning. A good part of the lecture will involve problem solving and finding solutions to problems rather than expositing known material. In class tests that are held periodically are useful as summative assessments. Homework assignments are designed to reiterate the material covered in class lectures and also solve problems that are based on simple extensions of concepts described in the lectures.",
       "assess": "– Homeworks: 20%\n– In-class Objective Tests: 20%\n– Quiz1: 15%\n– Quiz 2: 15%\n– End Exam: 30%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 2,
@@ -52,7 +53,8 @@
       "teach": "",
       "assess": "Type of Evaluation Weightage (in %)\nWeekly Evaluations in Tutorial 20 Class Quiz (weekly) 20 Homeworks 10 Midterm 25 Endterm 25",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 3,
@@ -75,7 +77,8 @@
       "teach": "In this course, the main objective is to enable the student to have a good grasp of all the fundamental issues in these advanced topics in structural analysis, besides enjoying the learning process, developing analytical, and intuitive skills.\n6.",
       "assess": "Assignments and Quizzes - 40% Mid Semester Exam - 25% End Semester Exam - 35%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 4,
@@ -98,7 +101,8 @@
       "teach": "Thecourselectureswillincludeactivitiesthatpromotetheunderstandingof thelecturecontentbyusingsmallexamplesthatstudentsworkoutduring theclass itself and promote active and participatory learning. A good part of the lecture will involve problem solving and finding solutions to problems rather than expositing known material. Homework assignments are designed to reiterate the material covered in class lectures and apply them in robotic systems via simulation. The course project will help to read, understand and implement relevant scientificpublications.",
       "assess": " Assignments:20%  Project:20% Quiz1:15% Quiz 2:15%  End Exam:30% ========================================================",
       "projectWeight": 20,
-      "projectSource": "s:20%  Project:20% Quiz1:15% Quiz 2:15%  En"
+      "projectSource": "s:20%  Project:20% Quiz1:15% Quiz 2:15%  En",
+      "curriculumYears": []
     },
     {
       "id": 5,
@@ -121,7 +125,10 @@
       "teach": "The course requires evidence-based and conceptual readings which will be provided in the session plan. Students will be required to regularly answer in\u0002class essays based on these readings. Furthermore, the course utilizes a case study approach by drawing attention to contemporary issues around algorithms reported in academic and public literature. The final assessment for the course requires students to design and test an ‘ethical audit’ protocol for platforms.\n=======================================================================",
       "assess": "Activity Weight Reading-based in-class exams (4 x 10%) 40%\nGroup Project: Designing audit of algorithmic systems 30% Auditing algorithmic systems 30%",
       "projectWeight": 30,
-      "projectSource": "Group Project 30%"
+      "projectSource": "Group Project 30%",
+      "curriculumYears": [
+        4
+      ]
     },
     {
       "id": 6,
@@ -144,7 +151,10 @@
       "teach": "Students will be applying the lecture discussion to solved examples shared with them in the class. The assignments given will reinforce the concepts. Class room learning will be done in interactive method as much as possible. Occasionally self assessment test (1minute paper) will be given. In lab class, students will make simple circuits using simple basic components.\n6.",
       "assess": "Type of Evaluation [3 credit\u0002lecture] Weightage (in %) Mid Sem Exam 1 15* Mid Sem Exam 2 15* End Exam 15* Assignments 25 Mini Project 25 1 minute paper (in class) [weekly prescheduled] 5",
       "projectWeight": 25,
-      "projectSource": "25 Mini Project 25 1 minute paper (in class)"
+      "projectSource": "25 Mini Project 25 1 minute paper (in class)",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 7,
@@ -167,7 +177,8 @@
       "teach": "Fundamentals of analog IC design and practical design approaches will be discussed in the course with examples. SPICE tools will be introduced, and regular assignments will be given based on topics covered in lectures. Weekly tutorials will be conducted for problem solving and further discussions on any questions related to topics covered in lectures. A course project will be given that will involve analysis, design and simulations (schematic and post-layout level) of an analog circuit for given specifications.\n1.",
       "assess": "Type of Evaluation Weightage (in %) HomeWorks 20% Course project 20% Mid Semester Exam-1 15% Mid Semester Exam-2 15% End semester exam 30%",
       "projectWeight": 20,
-      "projectSource": "Course project 20% Mid Semester Exam-1 15% M"
+      "projectSource": "Course project 20% Mid Semester Exam-1 15% M",
+      "curriculumYears": []
     },
     {
       "id": 8,
@@ -190,7 +201,8 @@
       "teach": "Lectures on theoretical concepts and principles, followed by analysis and design examples using manual approach as well as software. Students will be encouraged to apply concepts taught in class in individual assignments and group projects. Project based learning through application of computer software and programming language. Efforts will be made to organize an industrialguest lecture to make students learn about the practical aspects and field implementation of the course.",
       "assess": "End Sem Exam 35 Assignments 10 Project 20",
       "projectWeight": 20,
-      "projectSource": "ents 10 Project 20"
+      "projectSource": "ents 10 Project 20",
+      "curriculumYears": []
     },
     {
       "id": 9,
@@ -214,7 +226,8 @@
       "assess": "Type of Evaluation Weighta ge (in %) Quiz-1 10 Mid Sem Exam 20 Quiz-2 10 End Sem Exam 30 Assignments 10 Project 20",
       "raw": "Title of the Course : Analysis and Design of Bridge Structures\nFaculty Name : Jofin George\nNameoftheProgram : Computer Aided Structural Engineering (CASE)\nCourseCode : CE1.609 Credits 4 L- T -P : 3-1-0 Semester, Year : Spring2027 Pre-Requisites\n1. Structural Analysis Type of Evaluation Weightage (in %) Quiz-1 10 Mid SemExam 15 Quiz-2 10\n\n2. Basic understanding of Structural Design\n3. Strength of Materials Course Outcomes (COs) :\nCO1: Description of basic typologies and structural components of bridges.\nCO2: Quantitative comparison of load transfer mechanisms and structural behaviour of different bridge typologies.\nCO3: Apply basic concepts of structural modelling of bridges in concurrence with codal recommendations.\nCO4: Expertise on Earthquake resistant design of bridges.\nCO5: Perform structural analysis and design of bridge infrastructure.\nCO6: Evaluate the bridge performance using skills acquired in CO3, CO4 and CO5.\nPreferred Textbooks Chen,W.-F., and Duan,L., (Eds.) (2000), Bridge Engineering Handbook Reference Books\n1. Krishna Raju,N., (2009), Design of Bridges, Oxford & IBH Publishing CompanyPrivate Limited, New Delhi.\n2. Parke,G., and Hewson,N, (Eds.), (2008), ICE Manual of Bridge Engineering,Second Edition, Thomas Telford Limited, London, UK.\n3. Zhao,J.J., and Tonias,D.E., (2012), Bridge Engineering – Design, Rehabilitationand Maintenance of Modern Highway Bridges, Third Edition, McGraw Hill, New York.\n4. Priestley,M.J.N., Seible,F., and Calvi,G.M., (1996), Seismic Design and Retrofitof Bridges, John Wiley & Sons, Inc.\n5. Hendy,C.R., and Smith,D.A., (2010), Designers’ Guide to EN 1992-2 –Eurocode 2 Design of Concrete Structures.\n6. Part 2 Concrete Bridges, Thomas Telford Limited, London, UK.\nGrading Plan Type of Evaluation Weighta ge (in %) Quiz-1 10 Mid Sem Exam 20 Quiz-2 10 End Sem Exam 30 Assignments 10 Project 20",
       "projectWeight": 20,
-      "projectSource": "ents 10 Project 20"
+      "projectSource": "ents 10 Project 20",
+      "curriculumYears": []
     },
     {
       "id": 10,
@@ -237,7 +250,8 @@
       "teach": "This course employs activity-based and project-based learning to enhance the understanding of theoretical concepts through hands-on experience. Students will participate in workshops, group discussions, and case studies. A flipped classroom model will be adopted for specific topics, ensuring collaborative and self-driven learning. The project component allows students to address real-world challenges using language model applications in domains such as Education and Healthcare.",
       "assess": "Type of Evaluation Weightage (in %) Project (Proposal, Prototype, and Presentation) 70% Class Participation and Activities 30%",
       "projectWeight": 70,
-      "projectSource": "(in %) Project (Proposal, Prototype, and Pre"
+      "projectSource": "(in %) Project (Proposal, Prototype, and Pre",
+      "curriculumYears": []
     },
     {
       "id": 11,
@@ -260,7 +274,8 @@
       "teach": "The course will be primarily lecture and project-based learning course. Students will be required to make presentations for the projects. Students will be required to engage in discussions, and to present topics based on the chosen project topics. Each student will be required to do at least two presentations during idea presentation and final project presentation. Students will be encouraged to take assignments and projects inspired from their everyday experiences and will be asked to evaluate the event/phenomenon/ processes critically and scientificallyusing attentional research paradigm, tasks, and experimental methods. They will be asked to perform some of theactivities in team and demonstrate the individual contribution to the team activities. Students may be asked to perform peer review as well.\n6.",
       "assess": "Assessment Scheme:\nS.No. Component Count Weight Course Outcomes\n1. Assignment/ Home and Class Activities (Studentpresentation) N=2 10% CO: 1, 2,3, 5, and 7\n2. Quiz N=2 15% CO: 1, 2, 3,5 and 6\n\n3. Project in Group – 3-4 students N=1 20% CO: 4, 5, 6, and 7\n4. Mid Exam N=1 20% CO: 1, 2, 3, and 5\n5. Final Exam N=1 25% CO: 2, 3,5 and 6\n6. Experiment participation based on credits N=3 5% CO:7\n7. Class participation 5% CO:7 TOTAL 100%\nGrading Policy: Absolute grading policy scheme A >90 A- >80 B >70 B- >60 C >55 C- >50 D >/=45 F < 45\nAcademic Honesty:\nDo’s: Discussion on meaning and interpretation of assignments, general approaches and strategies with otherstudents in the course.\nDon’ts: No sharing/copying of assignment with any student who is not in your group for any reason;\nnot asking another student for help debugging your assignment code, method, or topics; no copying of code or document orassignment from any other sources (including internet).\nThe course will use plagiarism-detection software to check your assignments/ projects/ codes/ exam/ quiz responses. Copying from another student will be treated equally to plagiarism. Violation of any of the above policies, whether you are the",
       "projectWeight": 20,
-      "projectSource": "Project in Group 20%"
+      "projectSource": "Project in Group 20%",
+      "curriculumYears": []
     },
     {
       "id": 12,
@@ -285,7 +300,8 @@
       "teach": "sentences):\nThe course will be primarily lecture and project-based learning course. Students will be required to make presentations for the projects/ assignments. Students will be required to engage in discussions, and to present topics based on the chosen project topics. Each student will be required to do at least a presentation during project/ major assignment final presentation. Students will be assigned pre-planned assignments requiring them to explore the experiential, empirical, and computational perspectives of visual art. They will be asked to perform some of the activities in team and demonstrate the individual contribution\n\nto the team activities. Students may be asked to perform peer review as well.\n5.",
       "assess": "Assessment Scheme:\nS No. Component Count Weight Course Outcomes\n1. Assignment N = 2 30% CO: 1-7\n2. Project N = 1 30% CO: 2-7\n5. Final Exam N = 1 30% CO: 1, 2, 3, & 4\n6. Others - 5%\n7. Class participation\n- 5% TOTAL 100%\nGrading Policy: Absolute grading policy scheme – Attendance is necessary A >90 A- >80 B >70 B- >60 C >55 C- >50 D >/=45 F < 45\nAcademic Honesty:\nDo’s: Discussion on meaning and interpretation of assignments, general approaches and strategies with other students in the course.\nDon’ts: No sharing/copying of assignment with any student who is not in your group for any reason; not asking another student for help debugging your assignment code, method, or topics; no copying of code or document or assignment from any other sources (including internet).\nThe course will use plagiarism-detection software to check your assignments/ projects/ codes/ exam/ quiz responses. Copying from another student will be treated equally to plagiarism. Violation of any of the above policies, whether you are the giver or receiver of help, will result in zero on the assignment or the respective assessment components and fail the course in case of repetition.\n===================================",
       "projectWeight": 30,
-      "projectSource": "1-7 2. Project N = 1 30% CO: 2-7 5. Final Ex"
+      "projectSource": "1-7 2. Project N = 1 30% CO: 2-7 5. Final Ex",
+      "curriculumYears": []
     },
     {
       "id": 13,
@@ -308,7 +324,10 @@
       "teach": "The course is on Imagination, aesthetic sensibility, goodness in life and improving humanities skill. This is achieved b Education. The course does not focus on creating artists out of the students which would be intense, but the course form is secondary, while the means to achieve is primary. The course introduces the students to the thought and th appreciation. The course explains the confluence of art and other popular knowledge systems.\n6.",
       "assess": "It is a 2-credit course The semester evaluations are based on the participation of students in the sessions.",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 14,
@@ -332,7 +351,8 @@
       "teach": "methods employed in the analysis of behavioral and other data. The material will be delivered as a combination of lectures and practical sessions. In the practical sessions, students will be provided with data and code snippets to help them practice the concepts taught in the lectures. They will also receive regular problem sets/assignments/mini- projects which will comprise the majority of the course evaluation. We will primarily rely on R for statistical analysis but may also use other tools as deemed appropriate for the material being covered.",
       "assess": "(The table is only indicative) Description Percentage Assignments 30 Mini-project 20 2 Quizzes (10% each) 20 End sem exam 30 Total 100 Bonus Max 5% (submission of in-class problem sets, mini-project presentations)",
       "projectWeight": 20,
-      "projectSource": "30 Mini-project 20 2 Quizzes (10% each) 20 En"
+      "projectSource": "30 Mini-project 20 2 Quizzes (10% each) 20 En",
+      "curriculumYears": []
     },
     {
       "id": 15,
@@ -355,7 +375,10 @@
       "teach": "6.",
       "assess": "Quizzes (20%), Assignments (25%), Reading Projects (25%), Final Exam (30%)",
       "projectWeight": 25,
-      "projectSource": "Reading Projects (25%), Final Exam (30%)"
+      "projectSource": "Reading Projects (25%), Final Exam (30%)",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 16,
@@ -378,7 +401,8 @@
       "teach": "I believe in inclusive teaching with involvement from the class as much as possible. I tend to keep the teaching and learning hand in hand and ensure we teach, learn and evaluate as we go. This helps students to pace the subject well and also makes them accustomed to the subject in a better way. I keep quizzes and assignments to include them in the classes as much as possible. We keep the Case studies and hands\u0002on culture intact.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 10 Mid SemExam 20 Quiz-2 10 End Sem Exam 40 Assignments 20",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 17,
@@ -401,7 +425,8 @@
       "teach": "its applications in practice. Hence, it will involve a lot of discussion in class. There are two programming assignments that will help students to work in groups. There are also a use case study and paper reading and presentation which have to be done in groups.\n--------------------------------------------------------------------------------------------------------------------------------------------------------------",
       "assess": "Type of Evaluation Weightage (in %) Mid Sem Exam 20% End Sem Exam 40% Scribing 6% Programming Assignments (2 x 8%) 16% Paper Presentation 8% Use Case Development and Report Writing on it 10%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 18,
@@ -424,7 +449,10 @@
       "teach": "This is the basic course on Classical Mechanics. The focus would be on concepts and intuition building with reasonable stress on the underlying mathematical structure.\n6.",
       "assess": "Assignments + Quizzes – (60%), Final exam (40%)",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 19,
@@ -447,7 +475,8 @@
       "teach": "The course will commence by introducing oscillators and their applications. Different architectures of oscillators like ring, crystal and relaxation will be discussed and choosing architectures based on specification sheet will be taught. During tutorial sessions, select circuits discussed in class will be practically implemented and simulated in different technology nodes using Cadence Virtuoso. This hands-on approach provides students with firsthand experience in circuit design under stringent constraints akin to those encountered in industry applications. Assignments will consist of small-scale analog blocks (based on industry specs) and the final project will be to integrate all these blocks. To encourage innovation in low- power circuit design, students will be tasked with reviewing research papers, preparing project reports, and delivering presentations to hone their research skills. Exams, will evaluate students' intuitive grasp of the concepts.",
       "assess": "– Assignments: 20%\n– Quiz: 7.5%\n– Mid Semester Exam: 10%\n– End Semester Exam: 12.5%\n– Mid Project: 20%\n– End Project: 30%",
       "projectWeight": 50,
-      "projectSource": "% – Mid Project: 20% – End Project: 30% … % – End Project: 30%"
+      "projectSource": "% – Mid Project: 20% – End Project: 30% … % – End Project: 30%",
+      "curriculumYears": []
     },
     {
       "id": 20,
@@ -470,7 +499,8 @@
       "teach": "The inclass lectures will cover basics – developmental brain, areas, neurons, followed by discussions based on research findings. As each topic is introduced as case studies supported by videos, the learning is reenforced. Quizzes are conducted periodically to evaluate transfer of knowledge and critical thinking of the implication of each study finding.\n\n5.",
       "assess": "Type of Evaluation Weightage (in %) Mid Sem-1 Exam 15 Mid Sem-2 Exam 15 End Sem Exam 20 Quiz (2)/viva 20 Project/term paper 30 Other Evaluation",
       "projectWeight": 30,
-      "projectSource": "viva 20 Project/term paper 30 Other Evaluatio"
+      "projectSource": "viva 20 Project/term paper 30 Other Evaluatio",
+      "curriculumYears": []
     },
     {
       "id": 21,
@@ -494,7 +524,8 @@
       "teach": "Lectureswillinitiallyintroducethemotivationsandconcepts,illustratedwithsimplerexamples.This will be followed by assignments and in-class presentation of relevant papers that will ensure that the students are engaged with the methods and the debates. Deeper lectures and final projectare expectedtoleadthestudentstoabroaderbutmoreconcreteunderstandingoftheissuesinCogsci& AI. The practical (programming) assignments and the final project (with significant programming component) give hands-on experience of application of ML and DL algorithms for problems in cognitiveneuroscience.",
       "assess": "",
       "projectWeight": null,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 22,
@@ -517,7 +548,11 @@
       "teach": "Lectures will be integrating ICT into classroom teaching, active learning by students, followed by weekly tutorials involving problem solving,and project-based learning by doing theoretical and simulation assignments.\n6.",
       "assess": "Quizzes: 20\nMidSem: 20\nAssignments: 20\nFinal Quiz: 40",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 23,
@@ -541,7 +576,8 @@
       "assess": "1. Mini Homeworks (7 to 8) : 15 percent\n2. Course Project a. Syntax Analysis: 10 percent b. AST Construction: 10 percent c. Semantic Analysis: 10 percent d. LLVM IR Generation: 10 percent\n3. Mid Term Quiz: 15 percent\n4. Final Theory Exam: 30 percent",
       "raw": "Title of the Course : Compilers\nFaculty Name : Venkatesh Choppella\nCourse Code : CS1.403 L-T-P : 3-1-0.\nCredits 4 (L = Lecture Hours, T = Tutorial Hours, P = Practical Hours) Semester, Year : Spring 2027\n1. Prerequisite Course / Knowledge:\nComputer Programming. Data structures and algorithms. Computer Systems Organization. Operating Systems. Automata Theory.\n2. Course Outcomes (COs) After completion of this course successfully, the students will be able to:\nCO-1: Explain the principles and practices underlying production quality compilers such as GCC and LLVM (Cognitive Level: Understand)\nCO-2: Modify open source compilers such as GCC and LLVM to support new languages and processor architectures; and write custom analysis and transformation passes. (Cognitive Leve: Apply)\nCO-3: Identify problems or sub-problems in real world projects which can be solved by building custom compilers and interpreters of varying scale and complexity. (Cognitive Levels: Analyze, Evaluate and Create)\nCO-4: Employ software engineering principles and practices to design, develop and manage complex software engineering tasks. Examples include object oriented design and programming, choosing appropriate design patterns, good support for debugging the system with ease and, develop comprehensive test suite with good coverage. (Cognitive Levels: Analyze, Evaluate and Create)\nCO-5: Use software management tools such as GIT, build systems such as Make/Ant etc. Write proper software design documents and end-user manuals (Cognitive Levels: Apply)\n3.",
       "projectWeight": 40,
-      "projectSource": "Course Project, four parts of 10% each"
+      "projectSource": "Course Project, four parts of 10% each",
+      "curriculumYears": []
     },
     {
       "id": 24,
@@ -565,7 +601,8 @@
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 10 Mid Sem Exam 10 Quiz-2 10 End Sem Exam 25 Assignments 10 Project 30 Class Participation 5",
       "raw": "Title of the Course : Compilers for Machine Learning Faculty Name(s) : Suresh Purini\nName of the Program: B.Tech in Computer Science and Engineering\nCourse Code : TBD\nCredits : 4 (proposed) L - T – P : 3 - 1 - 0 (proposed) (L - Lecture hours, T-Tutorial hours, P - Practical hours) Semester, Year :\nPre-Requisites Compiler construction, including intermediate representations and basic program analysis; data structures and algorithms; computer architecture; Python/C++ programming; basic machine learning and linear algebra.\nCourse Outcomes\nCO1. Analyze ML execution pipelines and identify compute, memory and compilation bottlenecks using profiling and performance models.\nCO2. Represent tensor computations in graph and multi-level intermediate representations, and implement semantics-preserving rewrites and lowering passes.\nCO3. Design and evaluate CPU and GPU tensor schedules using tiling, fusion, vectorization and parallel mapping.\nCO4. Evaluate compiled ML execution across input shapes, accounting for specialization, memory planning, runtime dispatch and compilation overhead.\nCO5. Build and evaluate learned cost models and optimization policies against heuristic and search baselines using held-out workloads and equal tuning budgets.\nCO6. Conduct a team compiler project through literature review, problem scoping, implementation and reproducible experiments, and communicate results in a report and presentation.\n\nCourse Topics The first three quarters of the course will focus on Compilers for ML, and the final quarter will focus on ML for Compilers.\nModule 1. ML execution stack and performance analysis. Framework execution, graph capture, tracing, static and dynamic shapes, specialization, latency and throughput, arithmetic intensity and profiling.\nTutorial: trace and benchmark a small inference workload.\nModule 2. Tensor representations and progressive lowering. Tensor semantics, graph IR, SSA, MLIR operations and dialects, structured tensor and loop representations, rewrite legality and lowering.\nTutorial: inspect representations and implement a simple rewrite.\nModule 3. Graph and tensor optimizations. Algebraic simplification, operator fusion, layout transformations, dependence analysis, loop interchange, tiling, locality and vectorization. Introduce transformation schedules through TensorIR and the MLIR Transform dialect. Tutorial: optimize matrix multiplication and validate numerical results.\nModule 4. Hardware mapping and runtime systems. GPU execution model, thread and block mapping, memory coalescing, shared memory and matrix instructions; bufferization, allocation, memory planning, dynamic dispatch and asynchronous execution. Tutorial: compare schedules and analyze memory use.\nModule 5. Model compilation and autotuning. PyTorch compilation pipeline, framework integration, compile-time and steady-state measurements, legal schedule search spaces and measurement-driven autotuning. Tutorial: benchmark compiled inference across shapes and collect schedule measurements.\nModule 6. ML for compiler optimization. Program and schedule features, learned performance prediction and ranking, training data collection, optimization selection, phase ordering and reinforcement learning formulations. Evaluate generalization across shapes and workloads, distribution shift, tuning overhead and fallback policies. Tutorial: train a cost model from Module 5 data and compare with fixed heuristics and search under equal budgets.\nReference Books Machine Learning Compiler, online book. Selected chapters on tensor program abstraction, end-to-end execution, automatic optimization, GPU acceleration and graph optimization. https://book.mlc.ai/ Aho, Lam, Sethi and Ullman, Compilers: Principles, Techniques, and Tools, second edition. Background reference for IRs, analysis and optimization.\nAussie AI online book. Selected background reading on AI execution and optimization.\nhttps://www.aussieai.com/book/toc E-book Links and Online Course Resources Machine Learning Compiler online book. https://book.mlc.ai/ ApX, ML Compiler & Runtime Optimization Techniques. https://apxml.com/courses/compiler-runtime\u0002optimization-ml UIUC, Machine Learning for Compilers and Architecture, Fall 2023.\nhttps://mlcomp.cs.illinois.edu/fa2023/ UIUC, Machine Learning for Compilers and Architecture, Fall 2022.\nhttps://charithm.web.illinois.edu/cs598cm/fa2022/ UIUC CS 526, Advanced Compiler Construction, Spring 2026.\nhttps://charithm.web.illinois.edu/cs526/sp2026/ Aussie AI online book contents. https://www.aussieai.com/book/toc\n\nPyTorch ASPLOS 2024 workshop. https://github.com/meta\u0002pytorch/workshops/blob/master/ASPLOS_2024/README.md Stanford CS149, Domain-Specific Programming Systems and AI-Driven Performance Optimization.\nhttps://gfxcourses.stanford.edu/cs149/fall25/lecture/aiperfoptimization/ MLIR Transform dialect documentation. https://mlir.llvm.org/docs/Dialects/Transform/ Grading Plan Type of Evaluation Weightage (in %) Quiz-1 10 Mid Sem Exam 10 Quiz-2 10 End Sem Exam 25 Assignments 10 Project 30 Class Participation 5",
       "projectWeight": 30,
-      "projectSource": "ents 10 Project 30 Class Participation 5"
+      "projectSource": "ents 10 Project 30 Class Participation 5",
+      "curriculumYears": []
     },
     {
       "id": 25,
@@ -588,7 +625,10 @@
       "teach": "This is a mix of theory and project based. The focus is on using the methods taught in class to extend to Indian languages\n6.",
       "assess": "How the students are able to connect the linguistic concepts by using computational techniques to analyse and generate data at the level of sound, word and sentence. The course will have a project content where students will study and solve a problem using real language data. The focus is on individual as well as collaborative learning.\n\nType of Evaluation Weightage (in %) Assignments 15%, Seminar 10% Project 25%, Midsem Exam 15%, Endsem Exam 35%",
       "projectWeight": 25,
-      "projectSource": "nar 10% Project 25%, Midsem Exam 15%, Endsem"
+      "projectSource": "nar 10% Project 25%, Midsem Exam 15%, Endsem",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 26,
@@ -612,7 +652,11 @@
       "teach": "by understanding the physics of light transport. We will look at how light propagates in the real world and perform a simulation of it in virtual worlds. By doing this, we will learn about ray tracing or path tracing, which is the industry standard to generate photorealistic images for applications like VFX, architecture visualization (or any visualizations) and now even games (primarily with NVIDIA RTX).\nThis course lies at the intersection of art, computer science and physics and should be interesting to teach as well as for students to take.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz 10 % Final Exam 35 % Assignments 55 %",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 27,
@@ -637,7 +681,11 @@
       "assess": "1. Programming Assignments (5 to 6) :25 percent\n2. Two Quizes: 2 x 10 percent\n3. Mid Term: 20 percent\n4. Final Exam: 35 percent",
       "raw": "Title of the Course : Computer Systems Organization\nFaculty Name : Deepak Gangadharan and Abhishek Kr. Singh\nCourse Code : CS2.201 L-T-P : 3-1-0.\nCredits 4 (L = Lecture Hours, T = Tutorial Hours, P = Practical Hours)\nName of the Academic Program:B.Tech in Computer Science and Engineering Semester, Year : Spring 2027\n\n1. Prerequisite Course / Knowledge:\nDigital logic circuits and design. Combinational and Sequential Circuits. Fundamentals of Programming.\n2. Course Outcomes (COs) After completion of this course successfully, the students will be able to:\nCO-1:Explain the Von Neumann Model of Computing. Describe all the steps involved in the execution of a program: composition, compilation, assembly, linking, loading and hardware interpretation of the program instructions. (Cognitive Level: Understand)\nCO-2:Describe the instruction set architecture design principles. Show how programming language constructs can be mapped to sequences of assembly language instructions. Analyze and assess any given ISA. (Cognitive\nLevels: Analyze and Evaluate)\nCO-3: Describe processor design architectural approaches. Compare and contrast sequential designs with pipelined designs. Propose new architectural approaches to optimize on performance and hardware costs (Cognitive Levels: Apply, Analyze and Create)\nCO-4:Describe the basic functionality of an operating system. Clearly explain the system call interface, its design and implementation. Build systems akin to a bash shell, file server etc. using system calls. (Cognitive\nLevels: Understand and Apply)\nCO-5:Describe the basics of process control and management. (Cognitive Levels: Understand and Apply)\nCO-6:Describe the principles of virtual memory management. Analyze various memory management schemes for process isolation and physical memory utilization across multiple processes (Cognitive Levels: Understand, Apply and Analyze)\n3.",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 28,
@@ -661,7 +709,8 @@
       "teach": " Lectures with references to background from pre-requisites; balancing analyzing the state- of-the-art approaches with engaging students to come up with new ideas.\n Tutorials to supplement lectures, allowing opportunity to dive deeper into the code and clarify doubts.\n Quizzes will help students to be active during lectures and make them prepare for exams.\n Hands-on optional assignments will be provided to learn by implementing.\n Project heavy evaluation for engaging interested students in a research mode.\n----------------------------------------------------------------------------------------------------------------------------------------------",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quizzes (2) 20 Mid semester exam 20 End semester exam (or project) 40 Surprise Quizzes (10) 20 Mapping of CourseOutcomes to Program Objectives: (1 – Lowest, 2—Medium, 3 – Highest, or a ‘-’ dash mark if not at all relevant). Program outcomes are posted at https://intranet.iiit.ac.in/offices/static/files/PEOs%2CPOs%26PSOs-ofAllProgrammes- Jan2023.pdf PO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO 2 PSO 3 PSO 4\nCO1 2 3 2 3 3 2 - - 3 3 2 3 3 3 2 3\nCO2 3 3 2 3 3 - 1 - 3 3 3 3 3 3 2 3\nCO3 3 3 3 3 3 - - - 3 3 - 3 3 3 3 3\nCO4 3 3 3 3 3 2 - 2 3 2 2 3 3 3 3 3\nCO5 3 3 3 3 3 2 - - 3 2 - 3 3 2 3 3",
       "projectWeight": 40,
-      "projectSource": "xam (or project) 40 Surprise Quizzes (10) 20"
+      "projectSource": "xam (or project) 40 Surprise Quizzes (10) 20",
+      "curriculumYears": []
     },
     {
       "id": 29,
@@ -684,7 +733,10 @@
       "teach": "After going over the theory in the first lecture, the next two meetings (1 lecture and 1 turotiral) will be hands on practice, after which student will hand in the submssion for that Unit. Students are encouraged to form small groups and work through the compter programming and solving teh problems.\n6.",
       "assess": "Each unit will have a submission of a workbook. All submissions will be given equal weightage and will have a weightage of 75% of the grade. An endsem will be conducted which will have one problem, and will have a weightage of 25%; the problem will be choosen to have (a) graphical visualsation, (b) use of one or more scientific modules in python and (c) some amount of theory covered in the lectuers.",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 30,
@@ -707,7 +759,8 @@
       "teach": "This is a highly practicals-oriented course. Lectures showcase handson usage of various computing tools and modules for interdisciplinary students. Theoretical concepts in database design and data analytics are also covered with a practical focus, with examples and assignments. A mini-project is given in each module. Mini projects may be done in groups of 3. Lab exams may be done as a single large problem with intermediate milestones and choice of 1 out of 3 problems to solve. Python modules specified are suggestive and may be replaced with better ones.",
       "assess": "– Mini Projects: 5x10=50%\n– Lab reports: 10%\n– Mid semester exams: 10+15=25%\n– Lab exams: 15%",
       "projectWeight": 50,
-      "projectSource": "Mini Projects 5 x 10% = 50%"
+      "projectSource": "Mini Projects 5 x 10% = 50%",
+      "curriculumYears": []
     },
     {
       "id": 31,
@@ -730,7 +783,8 @@
       "teach": "The course will use lectures, discussions, and problem-solving to develop a clear understanding of the concepts. Theoretical ideas will be connected to ultracold\u0002atom experiments and real physical systems. Simple numerical exercises will be used to introduce students to many-body calculations. Selected research papers and recent developments will be discussed to connect the course with current research.\n===================================================================",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 5 % Mid Sem Exam 20 % Quiz-2 5 % End Sem Exam 50 % Assignments 10 % Project 10 % Term Paper\n\nOther Evaluation",
       "projectWeight": 10,
-      "projectSource": "ts 10 % Project 10 % Term Paper Other Evaluat"
+      "projectSource": "ts 10 % Project 10 % Term Paper Other Evaluat",
+      "curriculumYears": []
     },
     {
       "id": 32,
@@ -753,7 +807,8 @@
       "teach": "throughout the class hours. I will present the course with good mathematical rigor so that students can apply the techniques themselves to various other problems. The assignments will be thought provoking and will be at the edge of current state-of-the-art theory.",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 20 Quiz-2 20 End Sem Exam 25 Assignments 35",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 33,
@@ -779,7 +834,8 @@
       "assess": "The following table is indicative.\nType of Evaluation Weightage (in %) Quiz-1 / Assignment -1 (Cyber Law) 20 Mid Sem (Cyber Law) 30 Quiz-2:/ Assignment -2 (Cybersecurity) 10 End Sem / Project (Cybersecurity) 40 Other Evaluation Nil",
       "raw": "Title of the Course : Cyber Law and Cybersecurity Faculty/Instructor Name(s) : K.V.K. Santhy, Aakansha Natani, Rohit Negi\nName of the Program : B.Tech\nCourse Code : TBD\nCredits : 04 L – T – P : 3-1-0 (L – Lecture hours, T – Tutorial hours, P Practical hours) Semester, Year : Spring, 2027 Pre-Requisites: None Course Outcomes\nCO1. Understand the fundamentals of cyber law and identify the laws applicable to common online activities and cyber offences.\nCO2. Analyse privacy rights, data protection obligations and legal responsibilities relating to cybersecurity and digital platforms.\nCO3. Apply cyber law principles to practical cases, understand digital evidence requirements and evaluate legal responses to cyber incidents.\nCO4. Explain fundamental cybersecurity principles, identify common threats, vulnerabilities, and adversary TTPs, and apply basic threat modelling and risk assessment techniques.\nCO5. Explain and implement basic cybersecurity defence mechanisms, including system hardening, vulnerability assessment, intrusion detection, and security monitoring, and analyse potential security incidents using relevant logs and digital evidence.\nCO6. Apply AI-assisted techniques, including NLP, retrieval-augmented generation, and LLM-based workflows, to analyse cybersecurity policies, map compliance requirements to security controls, identify potential gaps, and recommend governance and compliance improvements.\nCourse Topics\nModule 1: [NALSAR] Foundations of Cyber Law and Legal Framework: Introduction to cyber law: meaning, scope, evolution and importance; Legal recognition of electronic records, electronic signatures and digital contracts; Information Technology Act, 2000, and its major provisions; Cybercrime and legal liability: hacking, identity theft, online fraud and cyberstalking; Electronic commerce, intellectual property and intermediary liability; Jurisdiction and the challenges of regulating cyberspace.\nModule 2: [NALSAR] Data Protection, Privacy and Cyber Laws: Right to privacy and protection of personal data; Digital Personal Data Protection Act, 2023, and applicable Rules; Consent, data collection, processing, storage and disclosure; Data breaches, cybersecurity obligations and incident reporting; Social media regulation, intermediary due diligence and content moderation; Cybersecurity governance, CERT-In and organisational compliance; Emerging legal challenges involving artificial intelligence,\n\ndeepfakes and surveillance.\nModule 3: [NALSAR] Investigation, Digital Evidence and Emerging Issues: Legal procedures for reporting and investigating cybercrime; Collection, preservation and admissibility of electronic evidence; Digital forensics, metadata, chain of custody and expert testimony; Criminal liability, investigation procedures and judicial remedies;\nAnalysis of landmark Indian cyber law judgments; Cross-border cybercrime, jurisdiction and international cooperation; Legal challenges posed by cryptocurrency, blockchain and generative AI.\nModule 4: [IIIT-H] Cybersecurity Fundamentals and Geopolitics: Explores cybersecurity principles, threats, vulnerabilities, and risk assessment, with a specific focus on Section 70 of the Information Technology Act, 2000, the National Critical Information Infrastructure Protection Centre (NCIIPC), and the Indian Computer Emergency Response Team (CERT-In). Institutional frameworks for identifying and protecting critical information infrastructure, cybersecurity incident reporting and response, supply-chain security, cybersecurity capability maturity, and adversary Tactics, Techniques, and Procedures (TTPs), along with the politics and geopolitics of cybersecurity.\nModule 5: [IIIT-H]Cybersecurity Technologies and Defence: Covers system hardening, Security Information and Event Management (SIEM), deception technologies, malware analysis, threat detection, and Security Orchestration, Automation, and Response (SOAR).\nModule 6: [IIIT-H]AI-Assisted Cybersecurity Governance and Compliance: Examines AIdriven policy analysis, Retrieval-Augmented Generation (RAG) architecture, Large Language Models (LLMs), multi-step agentic AI workflows, automated compliance assessment, and cybersecurity auditing, including the roles and responsibilities of auditors and auditees.\nPreferred Textbooks [Selected Chapters] / Articles\n1. Cyber Crime Impact in the New Millennium, R. C. Mishra, Author Press, 2010 Link\n2. Cyber Security: Understanding Cyber Crimes, Computer Forensics and Legal Perspectives, Sumit Belapure and Nina Godbole, Wiley India Pvt. Ltd., First Edition, 2011 Link\n3. Security in the Digital Age: Social Media Security Threats and Vulnerabilities, Henry A. Oliver, CreateSpace Independent Publishing Platform Link\n4. Cyber Laws: Intellectual Property & E-Commerce Security, K. Kumar, Dominant Publishers Link\n5. Network Security Bible, Eric Cole, Ronald Krutz, and James W. Conley, 2nd Edition, Wiley India Pvt. Ltd. Link\n6. Fundamentals of Network Security, E. Maiwald, McGraw Hill Link\n7. Guidelines on Information Security Practices for Government Entities Link\n8. Augmenting analyst thinking through human-centered design to enable asset management in cybersecurity Link\n9. CERT-In Technical Guidelines on SBOM, QBOM, CBOM, AIBOM, and\n\nHBOM Link\n10. System and method for cybersecurity risk management Link\n11. Vulnerability Assessment and Mitigation for Industrial Critical Infrastructures with Cyber Physical Test Bed Link\n12. Intrusion Detection & Prevention in Programmable Logic Controllers:\nA Modeldriven Approach Link\n13. Robust Multivariate Anomaly-Based Intrusion Detection System for Cyber-Physical Systems Link\n14. Security Orchestration, Automation, and Response Engine for Deployment of Behavioural Honeypots Link\n15. AuditorMatch: A data-driven decision-support system for evaluating and selecting cybersecurity auditors Link\n16. Automating Organizational Cyber Security Policy Compliance Against Industry Standards Using Agentic AI Link\n17. Small Models, Big Standards: Can Low-Compute LLMs Recall ISO 27002:2022 Control Guidance? Link Reference Books\n1. Implementing Enterprise Cybersecurity with Open-Source Software and Standard Architecture: Volume I Book Link\n2. Implementing Enterprise Cyber Security with Open-Source Software and Standard\nArchitecture: Volume II Book Link E-book Links\n1. Operating Systems: Three Easy Pieces (OSTEP) Grading Plan The following table is indicative.\nType of Evaluation Weightage (in %) Quiz-1 / Assignment -1 (Cyber Law) 20 Mid Sem (Cyber Law) 30 Quiz-2:/ Assignment -2 (Cybersecurity) 10 End Sem / Project (Cybersecurity) 40 Other Evaluation Nil",
       "projectWeight": 40,
-      "projectSource": "d Sem / Project (Cybersecurity) 40 Other Eval"
+      "projectSource": "d Sem / Project (Cybersecurity) 40 Other Eval",
+      "curriculumYears": []
     },
     {
       "id": 34,
@@ -805,7 +861,10 @@
       "assess": "1. Programming Assignments (5): 40%\n2. Programming Lab Exam: 15%\n3. Best 2 out of 3 Theory Quiz: 30%\n4. Mini Project (4 members per team): 15% For programming assignments and lab exams, online judges such as DMOJ are used to provide immediate feedback to students. While some test cases are revealed, others are hidden. Partial marks are allocated for code peer-reviewing in programming assignments. For mini project, a presentation followed by a code\u0002execution demonstration is used for evaluation.",
       "raw": "Title of the Course : Data Structures and Algorithms\nFaculty Name : Lini Thomas + Kshitij Gajjar+ Raghavendra GS\nCourse Code : CS1.201 L-T-P : 3-1.5-3.\nCredits 4 (L = Lecture Hours, T = Tutorial Hours, P = Practical Hours)\nName of the Academic Program :B.Tech in Computer Science and Engineering\n1. Prerequisite Course / Knowledge:\nCS1.302 - Computer Programming\n2. Course Outcomes (COs) After completion of this course successfully, the students will be able to:\nCO-1: Explain the design and implementation details of fundamental data structures and sorting/searching algorithms. (Cognitive Level: Understand)\nCO-2: Write programs involving fundamental data structures and sorting/searching algorithms (Cognitive\nLevels: Apply and Analyze)\nCO-3: Compare and contrast the performance of different data structures and sorting/searching algorithms with respect to time and memory. (Cognitive Levels: Analyze and Evaluate)\nCO-4: Discover the algorithmic logic and new composite data structures required to solve well-defined computational problems while following specified compute constraints. (Cognitive Levels: Apply and Analyze)\n3.",
       "projectWeight": 15,
-      "projectSource": "4. Mini Project (4 members per team): 15% For"
+      "projectSource": "4. Mini Project (4 members per team): 15% For",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 35,
@@ -828,7 +887,8 @@
       "teach": "Lectures by integrating ICT into classroom teaching, weekly tutorials involving problem solving and active learning by students and Project-based Learning by doing 5 mini-projects in laboratory by the students\n6.",
       "assess": "Assignments in theory: 10 marks, Quizzes in theory: 10 marks, Mid Semester Examination in theory: 20 marks , End Semester Examination in Theory: 30 marks, Assessment of 5 mini projects in Laboratory: 30 marks",
       "projectWeight": 30,
-      "projectSource": "5 mini projects in laboratory: 30 marks"
+      "projectSource": "5 mini projects in laboratory: 30 marks",
+      "curriculumYears": []
     },
     {
       "id": 36,
@@ -851,7 +911,11 @@
       "teach": "Significant in class lab exercises with relevant reasoning for visualization. Practice by doing, and learning with doing, Detailed assignments and projects to comprehend the materials",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Assignments 40% Project 60% Term Paper Nil Other Evaluation 100%",
       "projectWeight": 60,
-      "projectSource": "nts 40% Project 60% Term Paper Nil Other Eval"
+      "projectSource": "nts 40% Project 60% Term Paper Nil Other Eval",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 37,
@@ -875,7 +939,8 @@
       "assess": "Type Weightage in percentage Quizzes/assignments 10 Class Participation 10 Mid-term 20 End term 35 Project 25 =================================================================",
       "raw": "Title of the Course : Debates in Indian Philosophy\nFaculty Name : Saurabh Todariya\nName of the Academic Programs : B.Tech. in CSE & ECE\nCourse Code : HS0.306 L-T-P : 3-0-0 (L = Lecture hours, T = Tutorial hours, P = Practical hours)\nCREDITS : 04\n1. Prerequisite: Nil\n2. Course Outcomes (COs):\nAfter completion of this course successfully, the students will be able to:\n CO1: identify the difference between argument and rhetoric.\n CO2: identify and explain the difference between dualism, realism and pluralism.\n CO3: analyze the difference between cognition, self and memory.\n C04: examine and identify the debates on knowledge and its validation.\n CO5: evaluate the debates in the domain of moral philosophy and apply it in different contexts.\n3.",
       "projectWeight": 25,
-      "projectSource": "term 35 Project 25 =========================="
+      "projectSource": "term 35 Project 25 ==========================",
+      "curriculumYears": []
     },
     {
       "id": 38,
@@ -898,7 +963,11 @@
       "teach": "The proposed course provides an introduction to software engineering concepts and techniques to undergraduate students using project based methodology. Students work in a small teams to deliver a software system that are proposed by real industrial clients. The course content and project introduces various software technologies, process and project management skills that are needed for the delivery of software in a team setting.\n6.",
       "assess": "Component Percentage (%) Project 40 Client Feedback (R1 1% + R2 3%) 4 Coding Assignments (4) 20 Quizzes (Q1 + Q2, no midterm) 12 Class submissions (3 Questions) 4 Class Assignments 8 End Exam/Research Paper 12 TOTAL 100",
       "projectWeight": 40,
-      "projectSource": "age (%) Project 40 Client Feedback (R1 1% + R"
+      "projectSource": "age (%) Project 40 Client Feedback (R1 1% + R",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 39,
@@ -921,7 +990,8 @@
       "teach": "• Project-Based Learning (PBL): Students work on a project over an extended period, culminating in a final product or presentation that demonstrates mastery of skills and knowledge.\n• Problem-Based Learning (PBL): Students learn by actively working to solve a complex, real-world problem, which requires them to research and apply knowledge.\n• Inquiry-Based Learning: Students are encouraged to ask questions and explore topics to discover answers, promoting a deeper and more self-directed learning process.\n--------------------------------------------------------------------------------------------------------------------------------------------------------------",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 10 Mid Sem Exam 20 Quiz-2 10 End Sem Exam 30 Assignments 10 Project 20",
       "projectWeight": 20,
-      "projectSource": "ents 10 Project 20"
+      "projectSource": "ents 10 Project 20",
+      "curriculumYears": []
     },
     {
       "id": 40,
@@ -944,7 +1014,8 @@
       "teach": "The course will be taught by using global case studies to compare and contrast varying elements of\n\nurbanization. In addition, students will have to spend some of their practical hours doing field visits in Hyderabad to get a hands-on understanding of local urban issues. Guest lecturers from companies such as Vassar Labs, Pixelvide, startups at T-Hub and representatives from Hyderabad and Telangana governments will be invited to introduce students to contemporary urban technology initiatives. The final group project encourages students to apply their interdisciplinary training in crafting a potential technology solution aimed at urban governance.\n------------------------------------------------------------------------------------------------------------------------------------------",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Reading-based Mid-Semester Exam 30% Field Visit Study 30% Problem Statement for Group Project 10% End-Semester Group Project 30%",
       "projectWeight": 40,
-      "projectSource": "r Group Project 10% End-Semester Group Projec … r Group Project 30%"
+      "projectSource": "r Group Project 10% End-Semester Group Projec … r Group Project 30%",
+      "curriculumYears": []
     },
     {
       "id": 41,
@@ -967,7 +1038,8 @@
       "teach": "The course will be based on classroom lectures and in class discussion of assigned reading material. On an average, each student will be required to read between 500 to 700 pages of books and articles and submit written work between 3000-4000 words, cumulatively. The students will be expected to follow the latest news and developments on the topics to be discussed in this course. The assignments and project will focus on training students to develop their own ideas and research skills in social sciences. Audio-visual and interactive materials may be used.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 10% Mid SemExam 20% Quiz-2 10% End Sem Exam 30% Assignments\n\nProject 30%",
       "projectWeight": 30,
-      "projectSource": "gnments Project 30%"
+      "projectSource": "gnments Project 30%",
+      "curriculumYears": []
     },
     {
       "id": 42,
@@ -991,7 +1063,8 @@
       "teach": "Teaching - Learning\nLectures Guest Lectures Reading research papers Class participation in Q&A, discussions Online discussions over MS Teams Learning by doing Hands on exercises – in class and assignments Short Presentation and Discussion led by Student.\nCourse project on conceptualization and implementation Real world applications Multi-disciplinary approach ===========================================================================",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Class Quizzes + Assignments 20.0 Mid Sem Exams 15.0 End Sem Exam 25.0\n\nProject/Term paper demonstrating the Practical applications 40",
       "projectWeight": 40,
-      "projectSource": "Project/Term paper 40"
+      "projectSource": "Project/Term paper 40",
+      "curriculumYears": []
     },
     {
       "id": 43,
@@ -1014,7 +1087,11 @@
       "teach": "",
       "assess": "",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 44,
@@ -1038,7 +1115,8 @@
       "teach": "",
       "assess": "Assignments in theory: 20 marks, Quizzes in theory: 10 marks, Mid Semester Examination in theory: 20 marks, End Semester Examination in Theory: 30 marks, Term-project: 20 marks",
       "projectWeight": 20,
-      "projectSource": "s, Term-project: 20 marks"
+      "projectSource": "s, Term-project: 20 marks",
+      "curriculumYears": []
     },
     {
       "id": 45,
@@ -1061,7 +1139,8 @@
       "teach": "Lectures of the class use the active learning methodology and allow students to learn concepts thoroughly in class along with practising small examples. Homeworks assigned as part of the course are useful to impart knowledge of using practical distributed programming tools and libraries. To promote team work, some of the homeworks are done in a team of two students. The overall learning from the course is enhanced by doing a substantial practice-based project – usually in a team of two students. The course will also have a summative assessment in the form of a final/end\u0002semester exam.\n6.",
       "assess": "• In-class Quiz Exams (Cumulative over several): 15%\n• Homeworks: 20%\n• Project: 25%\n• End Semester Examination: 40%",
       "projectWeight": 25,
-      "projectSource": ": 20% • Project: 25% • End Semester Examinati"
+      "projectSource": ": 20% • Project: 25% • End Semester Examinati",
+      "curriculumYears": []
     },
     {
       "id": 46,
@@ -1084,7 +1163,8 @@
       "teach": "A lecture on a theory concept will be preceded by its practical relevance, appreciation of field level challenges and immediately followed by on-hands-practice using manual approach as well as using appropriate scientific software. Student will be encouraged to come up with issues and how the theory and hands-on experience is helping them. Student is also encouraged to do homework and assignments individually and mini-projects as a group task.\n6.",
       "assess": "The course will rely heavily on looking at problem solving capability of student and hence the assessment is divided as follows i.e..\na) 20% weightage is given to individual assignments for checking the concepts taught in the class, b) 20% weightage is for group projects for checking software application c) 30% is quizzes & Mid exam for checking the application of concept and, d) 30% for end-sem exam is for overall assessment.",
       "projectWeight": 30,
-      "projectSource": "r group projects for checking software applica"
+      "projectSource": "r group projects for checking software applica",
+      "curriculumYears": []
     },
     {
       "id": 47,
@@ -1107,7 +1187,8 @@
       "teach": "Teaching various ecological processes and approaches of integrating computational techniques, presentations by students on chosen topic, assignments with respect to understanding scientific computational ecology papers, periodical evaluation of course project implemented with open data and tools to understand, simulate ecological processes and possible design of open-source tools.\n=======================================================================",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 5 Mid Sem Exam 15 Quiz-2 5 End Sem Exam 25 Assignments 10 Project 40 Term Paper NA Other Evaluation NA",
       "projectWeight": 40,
-      "projectSource": "ents 10 Project 40 Term Paper NA Other Evalua"
+      "projectSource": "ents 10 Project 40 Term Paper NA Other Evalua",
+      "curriculumYears": []
     },
     {
       "id": 48,
@@ -1130,7 +1211,10 @@
       "teach": "This is the basic course on Electrodynamics. The focus would be on concepts and intuition building with reasonable stress on the underlying mathematical structure.\n6.",
       "assess": "Assignments + Quizzes – (60%), Final exam (40%)",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 49,
@@ -1154,7 +1238,11 @@
       "teach": "",
       "assess": "",
       "projectWeight": null,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 50,
@@ -1177,7 +1265,8 @@
       "teach": "Students are introduced to theories and concepts through lectures. Photographs, short 4-5 minutes videos, posters, pamphlets, songs and slogans related to environmental issues are used during the lectures. Discussions and interventions in the classroom are highly encouraged. Students are given 4-5 reading-based assignments through the course, which help them to firstly understand the concepts in some depth and secondly apply the concepts in specific situations.\nEach assignment involves 40-50 pages of intense reading. Students also submit one long term paper, which requires them to collect information, read extensively and apply concepts discussed in the class.\n6.",
       "assess": "Type of Evaluation Weightage (in %) Mid Sem- Exam 12.5%. Questions designed to evaluate understanding of basic concepts.\nEnd Sem Exam 30%. Questions designed to evaluate understanding of basic concepts. One long question which involves application of concepts discussed in the course.\nAssignment 1 12.5%. Related to Unit I Assignment 2 12.5%. Related to Units II/III Assignment 3 12.5%. Related Units IV/V Project 20%. Hand-on application of concepts discussed in the entire course.\n-----------------------------------------------------------------------------------------------------------------------------------------",
       "projectWeight": 20,
-      "projectSource": "ts IV/V Project 20%. Hand-on application of c"
+      "projectSource": "ts IV/V Project 20%. Hand-on application of c",
+      "curriculumYears": []
     },
     {
       "id": 51,
@@ -1201,7 +1290,10 @@
       "assess": "Grounded in an Assessment for Learning (AfL) framework, assessment in this course comprises a formative quiz (20%) and a summative research proposal (80%), which constitutes the mid-semester evaluation. The formative quiz assesses\n\nstudents’ understanding of the theoretical foundations and ethical paradigms introduced in Module I. Following the quiz, students will develop an empirical research proposal addressing a novel research question or issue in Applied Linguistics, drawing on methodological and analytical frameworks introduced in\nModules II or III. Students may propose either an experimental study in SLA or the construction of a linguistic corpus. The proposal will provide a comprehensive account of the research rationale, methodological design, ethical reflexivity, ethical decision-making, and relevant procedural protocols.\nType of Evaluation Weightage Quiz (Formative Assessment) 20% Research Proposal (Summative Assessment) 80% Total 100%",
       "raw": "Title of the Course : Ethics in Applied Linguistics Research\nName of the Faculty : Priya Prithiviraj\nName of the Program : B.Tech in CSE and B.Tech in ECE, DD\nCourse Code : HS0.225\nCredits : 2 L - T - P per week (L - Lecture hours, T-Tutorial hours, P - Practical hours): 3-1-0 Semester, Year : Spring, 2027\nPrerequisites: Basics of Ethics (HS0.203a) Course Description This course introduces students to situated research ethics and ethical reflexivity across subdisciplines of Applied Linguistics, with a particular focus on experimental Second Language Acquisition (SLA) and research involving human language data. It examines macroethical considerations, including institutional review procedures and professional codes of conduct, alongside microethics (ethics-in-practice) and context-specific ethical dilemmas that arise throughout the research lifecycle. The course also explores how researchers’ positionality and underlying assumptions shape research practices and their implications for research participants and communities. Key topics include informed consent, participant confidentiality, validity and reliability, research integrity, questionable research practices, and open science. Through case studies, students will engage with ethical challenges in language assessment and measurement, experimental data elicitation, corpus construction and the reuse of language data, with particular attention to multilingual child language research.\nCourse Outcomes By the end of this course, students will be able to:\n● CO1: Explain macroethical principles and microethical considerations in Applied Linguistics research. [Understand]\n● CO2: Analyse ethical issues related to consent, positionality, power, and representation in research involving children and multilingual speakers. [Analyse]\n● CO3: Evaluate the methodological validity, reliability, and ethical implications of language assessment and language data analysis. [Evaluate]\n● CO4: Justify ethical decisions in Applied Linguistics research by applying relevant ethical principles, guidelines, and frameworks. [Evaluate]\n● CO5: Develop ethically informed protocols for the collection, analysis, management, and sharing of human language data. [Create] Course Topics\nModule I: Foundations of Ethics in Applied Linguistics Theoretical foundations and underlying assumptions, macroethics vs microethics (ethics-in-practice), procedural ethics and institutional review board (IRB) protocols,\n\nethics creep, ethical reflexivity and researcher positionality, ethics of care and relational accountability, power asymmetries and researcher-participant relationships, informed consent (dynamic, ongoing, and cross-cultural consent protocols), ethical considerations in research involving children (safeguarding and child assent protocols), participant confidentiality and empirical anonymisation.\nModule II: Ethical Imperatives in SLA Research Research Integrity and Methodological Ethics Researcher degrees of freedom, questionable research practices (QRPs), statistical malpractice (p-hacking, HARKing, and selective reporting), methodological rigour as ethics, epistemic accountability in research design, analysis, and interpretation, role of replication studies in research quality reform, sampling biases and the generalisability of findings beyond WEIRD populations.\nValidity, Measurement, and Assessment Ethics Argument-based validation (Kane’s framework), psychometric justice, fairness and bias, operationalising constructs and defining variables, validity and reliability in language assessment/measurement, measurement error and variance partitioning.\nEthical and Methodological Issues in Child Language Research Research methods in child language research, naturalistic and elicited language data, designing language elicitation tasks, transcribing and coding child speech, morphosyntactic and lexical indices in child language assessment, bi-/multilingual assessment and dual-language profiling, cross-linguistic influence, clinical vs typological differentiation.\nModule III: Corpus Linguistics and Open Science Ethics of Corpus Construction and Language Data Management Ethical principles in corpus construction, transcription and annotation ethics, representation of complex multilingual communicative repertoires, voice anonymisation and re-identifiability, consent withdrawal and data minimisation, ethical sharing and secondary reuse of language data.\nOpen Science and Epistemic Equity Open science in applied linguistics, study preregistration and registered reports, repositories for open data and materials, FAIR data principles, epistemic inequity, ethical considerations in research involving low-resource languages and contexts.\nRecommended Reading\n1. De Costa, P. I. (2015). Ethics and applied linguistics research. In B. Paltridge & A.\nPhakiti (Eds.), Research methods in applied linguistics: A practical resource (pp. 245–\n257). Bloomsbury Academic.\n2. Thomas, M., & Pettitt, N. (2017). Informed consent in research on second language acquisition. Second Language Research, 33(2), 271–288.\nhttps://doi.org/10.1177/0267658316670206\n\n3. Mackey, A., & Gass, S. M. (2022). Second language research: Methodology and design (3rd ed.). Routledge. https://doi.org/10.4324/9781003188414\nSelected chapters: Chapters 1, 3, 4, and 5.\n4. Purpura, J. E., Brown, J. D., & Schoonen, R. (2015). Improving the validity of quantitative measures in applied linguistics research. Language Learning, 65, 37–75.\nhttps://doi.org/10.1111/lang.12112\n5. Brookes, G., & McEnery, T. (2024). Corpus linguistics and ethics. In P. I. De Costa, A.\nRabie-Ahmed, & C. Cinaglia (Eds.), Ethical issues in applied linguistics scholarship (pp.\n28–44). John Benjamins. https://doi.org/10.1075/rmal.7.02bro Additional Reading\n1. British Association for Applied Linguistics. (2021). Recommendations on good practice in applied linguistics (4th ed.). https://www.baal.org.uk/wp\u0002content/uploads/2021/03/BAAL-Good-Practice-Guidelines-2021.pdf\n2. British Educational Research Association. (2024). Ethical guidelines for educational research (5th ed.). https://www.bera.ac.uk/publication/ethicalguidelines-for\u0002educational-research-2024\n3. Capewell, C., Hanna, H., & Pongpajon, C. (2024). Watch your language: Ethical issues when working with young people—meaning and power. In S. W. Chong & A. Fox (Eds.), Research ethics case studies. British Educational Research Association.\nhttps://www.bera.ac.uk/publication/research-ethics-case-studies2024-watch-your\u0002language-ethical-issues-when-working-with-young-people-meaning-and-power\n4. Farrow, R., & Holmes, W. (2024). Thinking it through or thinking through ‘it’? The ethics of research involving artificial intelligence and education. In S. W. Chong & A.\nFox (Eds.), Research ethics case studies. British Educational Research Association.\nhttps://www.bera.ac.uk/publication/research-ethicscase-studies-2024-thinking-it\u0002through-or-thinking-through-it-the-ethics-of-research-involvingartificial-intelligence\u0002a",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        4
+      ]
     },
     {
       "id": 52,
@@ -1225,7 +1317,8 @@
       "teach": "This course combines theory-based and hands-on learning, with a focus on applying evaluation techniques to real-worldNLP tasks. The approach includes:\n• Lectures:to introduce and explain fundamental concepts of evaluation inNLP, including both automatic and human evaluation techniques.\n• Case Studies:to analyze different evaluation metrics and their application to variousNLP tasks like Machine Translation, Text Summarization, and more.\n• Practical Sessions:to provide students with the opportunity to work with datasets andbenchmarks, applying evaluation techniques to NLP models.\n• Projects andGroupDiscussions:to foster collaborative learning andproblem-solving skills,focusing on the challenges of multilingual and low-resource NLP evaluation.",
       "assess": "This course emphasizes evaluating and benchmarkingNLP models using both theoretical knowledge and practical applications. Students will gain hands-on experience by engaging with projects and case studies involving real-world datasets.\nType ofEvaluation Weightage (in %) Assignments 30% Seminar 10% Project 40% Quiz 20%",
       "projectWeight": 40,
-      "projectSource": "nar 10% Project 40% Quiz 20%"
+      "projectSource": "nar 10% Project 40% Quiz 20%",
+      "curriculumYears": []
     },
     {
       "id": 53,
@@ -1248,7 +1341,10 @@
       "teach": "This course is good mix of mathematical foundations of ethical AI and practice.\nHence, it will involve lot of discussion in class. The students will be expected to solve problems in the class regularly and will also be tested through surprise quizzes. To enable group based learning and better exposure, the students will be assigned two programming assignments, reading assignment and use case study. These activities will be in groups. Also students will be asked to scribe the lectures – produce high quality notes for a lecture assigned to the group that can be used by other students.\n6.",
       "assess": "Type of Evaluation Weightage (in %) Mid Sem Exam 15 End Sem Exam 25 Quizzes (Option of Reading Assignment + Viva in lieu of in class quizzes) 15 Programming Assignments (2) 15 Reading Assignment 10 Use Case Development 10 Scribes 5 Course Participation 5\n\n--------------------------------------------------------------------------------------------------------------------------------------",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        4
+      ]
     },
     {
       "id": 54,
@@ -1271,7 +1367,8 @@
       "teach": "The course instruction is delivered through lectures slides explained by the instructor. The slides include theoretical concepts with examples of real-world applications of flexible electronic systems to foster student understanding and interest. Assignments are designed to encourage students to critically think about the concepts discussed in the class and to learn to independently solve problems. The students are asked to create a literature survey report detailing the advances in the state-of-the-art of one of the topics in flexible electronic systems.\n6.",
       "assess": "Continuous evaluations:\nAssignments – 20% MCQ Quizzes – 20%\nComprehensive exams: End semester exam – 35% Term-paper report – 25%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 55,
@@ -1295,7 +1392,11 @@
       "assess": "• Lecture Scribing – 20%\n• Class Participation -- 10%\n• QUIZ1 – 20%\n• End Sem – 50%",
       "raw": "Title of the Course : Foundations for Trustworthy Parallel Computing\nName of the Faculty : Abhishek Kr Singh, SERC, IIIT Hyderabad\nName of the Academic Program : CSE\nCourse Code : CS6.303 Credits 02 L - T - P : 2-0-0 (L - Lecture hours, T-Tutorial hours, P - Practical hours) Semester, Year : Spring, 2027\n1. Prerequisite Course / Knowledge Discrete Mathematics, Fundamentals of Programming, and Computer Organisation.\n2. Course Outcomes (COs) Upon successful completion of this course, the student will be able to:\n• CO1: Model and analyze concurrent programs using classical interleaving semantics and identify fundamental concurrency hazards.\n• CO2: Explain the hardware and semantic reasons for weak memory models and contrast them with the sequential consistency model.\n• CO3: Formally specify and verify the correctness of concurrent algorithms using program logics and model checking principles.\n• CO4: Learn about the state-of-the-art testing and verification techniques for detecting bugs in programs running under weak memory models.\n• CO5: Critically analyze and discuss current research trends in the domain of trustworthy parallel computing.\n3. Course Articulation Matrix",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 56,
@@ -1318,7 +1419,11 @@
       "teach": "===========================================================================",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 Mid Sem Exam Quiz-2 30% End Sem Exam 70% Assignments Only for practice (0%) Project Term Paper Other Evaluation",
       "projectWeight": null,
-      "projectSource": "Project mentioned, weight not stated"
+      "projectSource": "Project mentioned, weight not stated",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 57,
@@ -1341,7 +1446,10 @@
       "teach": "The course will involve lectures, exercises/assignments, quizzes, tutorials, and exams.\n6.",
       "assess": "The student assessment in the course involves written tests, quizzes, and assignments.\n1. Assignments: 20%\n2. Quizzes (2*10): 20%\n3. Mid-Sem Exam: 20%\n4. End-Sem Exam (WHOLE Syllabus): 40%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 58,
@@ -1364,7 +1472,8 @@
       "teach": "The course will be based on classroom lectures and will require intensive reading and writing. On an average, each student will be required to read between 1,000 to 1,500 pages of books and articles and submit written work between 6,000 to 8,000 words, cumulatively.\nIn each class some select students will be given a small topic from the next class to read up on, and they will be expected to initiate discussions around these.\nPictures, Extracts from primary sources, audio and video resources will be used to illustrate the points being taught.\nThe project will focus on training students to develop their own ideas, and apply computer science tools, to the topic given.",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 10% Mid SemExam 20% Quiz-2 10% End Sem Exam 40% Project 20%",
       "projectWeight": 20,
-      "projectSource": "xam 40% Project 20%"
+      "projectSource": "xam 40% Project 20%",
+      "curriculumYears": []
     },
     {
       "id": 59,
@@ -1387,7 +1496,8 @@
       "teach": " The course covers in-depth study of architectural techniques to design hardware accelerators for training and inference in artificial intelligence/machine learning (AI/ML) systems. The learners will get clear and detailed exposure to emerging electronic devices, circuits, architectures/systems and software toolchains to efficiently process AI/ML algorithms (course content will be based on state\u0002of-the-art research papers and products on AI hardware).\n We will especially analyze the complex trade-offs among key metrics – model accuracy, performance (latency/throughput), energy/consumption, silicon area (H/W resources) and cost across various accelerator designs and systems for varying workloads and ML models.\n\n The course targets both ECE and CS students. CS students will benefit with developing AI hardware architecture-aware highly efficient AI/ML algorithms and compiler toolchains/software stack. ECE students will benefit with developing energy/area efficient devices/circuits/architectures/systems for AI/ML. Students will get a multidisciplinary exposure towards developing an optimized AI processing system.\n Major portion of evaluation will be through semester-long group projects to design and benchmark AI accelerators with aspects relevant to students’ domain of interest (such as systems/architecture or compilers or circuits - digital/analog/mixed-signal or emerging electronic devices for AI acceleration), along with mid- and end-semester exams.\n We will also hold exp",
       "assess": "Type of Evaluation Weightage (in %) Mid Sem Exam 10 End Sem Exam 10 Project 80",
       "projectWeight": 80,
-      "projectSource": "Exam 10 Project 80"
+      "projectSource": "Exam 10 Project 80",
+      "curriculumYears": []
     },
     {
       "id": 60,
@@ -1410,7 +1520,8 @@
       "teach": "Lectures and tutorials to analyze, process, visualize and map various water and climate related information.\nHands on sessions and assignments with real-time case studies and data to process and understand hydroinformatics with the use of computer programming skills.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 10% Mid SemExam 15% Quiz-2 10% End Sem Exam 10% Assignments 25% Project 30% Term Paper Nil Other Evaluation Nil",
       "projectWeight": 30,
-      "projectSource": "nts 25% Project 30% Term Paper Nil Other Eval"
+      "projectSource": "nts 25% Project 30% Term Paper Nil Other Eval",
+      "curriculumYears": []
     },
     {
       "id": 61,
@@ -1433,7 +1544,10 @@
       "teach": "The course has lectures supported by assignments. Via the assignments, problems related to the concepts presented in the class are solved by teaching assistants. Problem Sets will be provided for students to apply the concepts learned in the class (some of them could be programming assignments). Exams are conducted periodically so that students can actively engage with the course material.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quizzes 15% Mid Sem 20% End Sem 35% Project 15% Assignments 15%",
       "projectWeight": 15,
-      "projectSource": "Sem 35% Project 15% Assignments 15%"
+      "projectSource": "Sem 35% Project 15% Assignments 15%",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 62,
@@ -1456,7 +1570,8 @@
       "teach": "Course will be primarily driven by classroom discussions, readings, surveys, exploratory practical assignments.\nIt will involve a lot of critical thinking and active learning by the students to solve practical problems. Students will be asked to make presentations on topics assigned to them for exploration/experiment.",
       "assess": "Based on class participation, presentations, assignments, security audits, Mid/End Sem exams, Simulation exercise, etc. Tentative marks distribution for grading is as follows:\nType of Evaluation Weightage (in %) Participation in class discussions, presentations 25 Assignments 25 Mid Semester Examination 20 End Semester Examination 30",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 63,
@@ -1479,7 +1594,8 @@
       "teach": "refresher lecture reviewing all the related concepts from it to ensure all the students are on the same page.\nAll the concepts and the theoretical results in the course are illustrated through examples and/or applications wherever possible so that the students can comprehend them easily.",
       "assess": "Type of Evaluation Weightage (in %) Assignments 15% Quizzes 10%\n\nMid-Sem Exam 20% End-Sem Exam 30% Term Paper 25%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 64,
@@ -1503,7 +1619,8 @@
       "teach": "Project problems Discussions; Project architecture & design reviews; Guest lectures from Industry (Projects built in previous years- JMS Server. Distributed web services platform (SOA). MiroServices Platforms. Ai on the Edge. Fog computing (IOT) platform) There will be labs to understand basic concepts and then hackathons to help build susbsystems. And through the course projects understand the various elemensot and subsystems of a distributed applications erver platforms.",
       "assess": "Type of Evaluation Weightage (in %) Class quizzes 5 Lab submissions 15 Hackathons 10 Projects 40\n\n- Reqts& Design docs 15\n- Pre Demos 10\n- Final Demos 15 End Sem Exam 30",
       "projectWeight": 40,
-      "projectSource": "hons 10 Projects 40 - Reqts& Design docs 15 -"
+      "projectSource": "hons 10 Projects 40 - Reqts& Design docs 15 -",
+      "curriculumYears": []
     },
     {
       "id": 65,
@@ -1527,7 +1644,11 @@
       "teach": "Each module will have one faculty delivering five lectures of 85 mins each. Through discipline-specific modes of understanding and everyday examples, class lectures will enable students to connect and ponder about themselves, the society and cultures that surround them. The teaching-learning strategy emphasises the merits of avoiding simplistic solutions to complex problems and, instead, ask meaningful questions that enrich debates about how we produce, distribute, consume, reflect, represent, and govern ourselves. Lectures impress upon students the need to critically reflect on issues that are impacted by technology, the historical and social context of the world they live in, the literary and philosophical ideas that permeate human thought and psychological principles of human behaviour.",
       "assess": "This is mainly a writing-driven course, and the evaluation questions in exams are carefully designed to make students think independently. Students are assessed for abilities like critically assessing issues, questioning assumptions, clarifying distinctions, and bringing out nuances. Students are expected to demonstrate these abilities by presenting their views clearly and systematically.\nEach module will have equal weightage of 20% each.\nQuiz 1 20% Mid-Sem 20% Quiz 2 20% End-Sem 40%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 66,
@@ -1551,7 +1672,11 @@
       "assess": "Type of Evaluation Weightage (in %) Quiz 1 10 End Sem Exam 30 Project 60",
       "raw": "Title of the course : Intro to Processor Architecture\nFaculty Name : Priyesh Shukla\nCourse Code : EC2.204 L-T-P : 3-1-0\nCredits : 2 ( Half semester course) (L=Lecture hours, T=Tutorial hours, P=Practical hours)\nName of the Academic Program: B-Tech in Computer Science and Engineering\n1. Prerequisite Course/Knowledge Digital Systems and Microcontrollers\n2. Course Outcomes (COs) After completion of this course successfully, the students will be able to\nCO-1. Explain Instruction Set Architecture (ISA) and the different paradigms RISC and CISC.\nCO-2. Employ the different instructions and addressing modes to write assembly programs.\nCO-3. Describe the instruction encoding in an ISA.\nCO-4. Design and Develop Sequential and Pipelined Implementation of a Processor.\nCO-5. Explain the different types of cache memories in memory hierarchy and its impact.\nCO-6. Explain the importance of virtual memory and associated concepts such as page table, page faults\n\nand address translation.\n3.",
       "projectWeight": 60,
-      "projectSource": "Exam 30 Project 60"
+      "projectSource": "Exam 30 Project 60",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 67,
@@ -1575,7 +1700,11 @@
       "teach": "The key elements of robotic autonomy viz. localization and perception, motion planning, and feedback control will be covered with necessary mathematical details. Assignment problems will cover both theory and state of the art robotic simulations. The end project will enable the student to execute the complete pipeline of localization, perception, planning and control in high fidelity robotic simulation software.",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 10 Mid Sem Exam 30 Assignments 20 Project 40",
       "projectWeight": 40,
-      "projectSource": "ents 20 Project 40"
+      "projectSource": "ents 20 Project 40",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 68,
@@ -1598,7 +1727,11 @@
       "teach": "The course will introduce the students to the world of silicon processors and microcontrollers that are essential for all electronic devices. Students will understand the way digital and analog ICs are designed, constraints are overcome, and specifications are met, to obtain a system that performs a given operation. On the application side, students will be familiarized with the domains presently gaining importance for the use of VLSI and embedded systems, such as AI, IoT, healthcare, space applications etc.",
       "assess": "– Class participation: 10%\n– Assignments: 20%\n– Quiz: 25%\n– End Semester Exam: 45% ====================================================================",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 69,
@@ -1621,7 +1754,11 @@
       "teach": "",
       "assess": "Since the courseisahalf-course, we will have one quiz evaluation and one finalevaluation.\nType of Evaluation Weightage(in%) Quiz-1 20% MidSem Exam Quiz-2 EndSemExam 30% Assignments 25% Project 25% MappingofCourseOutcomestoProgramObjectives:(1–Lowest,2—Medium,3–Highest, ora‘- ’dashmarkifnotat allrelevant).Programoutcomes are postedat\n\nPO1 PO 2 PO3 PO 4 PO5 PO 6 PO7 PO 8 P O 9 PO1 0 PO 11 PO 12 PSO 1 PSO 2 PSO 3 PSO 4\nCO1 1 2 2 2 1 1 1 1 1 2 1 1 2 1 1 2\nCO2 1 2 2 2 1 1 1 1 2 2 1 1 2 1 1 2\nCO3 1 2 3 3 1 1 1 1 2 2 1 1 2 1 1 2 Teaching-LearningStrategiesinbrief(4-5sentences):\nThe course will have hands-on exercises that help students understand themechanisms available for algorithm engineering. The course project also equipsthem to explore an existing algorithm and a problem in depth and gain usefulpractical knowledge. The material used in the course is not part of standard text book as yet, so lecture slides and referencepapers will be made available for reading.",
       "projectWeight": 25,
-      "projectSource": "nts 25% Project 25% MappingofCourseOutcomesto"
+      "projectSource": "nts 25% Project 25% MappingofCourseOutcomesto",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 70,
@@ -1644,7 +1781,11 @@
       "teach": "The IBC course is primarily lecture and discussion-based learning course. Students will be introduced to undergraduate-level introductory topics and issues in brain and cognition. Reading material will be assigned.\nStudents will be required to engage in discussions, and to write a term paper on related topics. Students will be encouraged to relate the theory topicsto everyday experiences and will be asked to evaluate the event/phenomenon/ processes critically and scientifically. They will be encouraged to interact with various research teams in Cognitive Science Lab to familiarize themselves with the research projects so that they can start thinking about a future lab to conduct their research work.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quizzes (3 out of 4: each 20%) 60% End Sem Exam 30% Term Paper 10%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 71,
@@ -1667,7 +1808,11 @@
       "teach": "The course has lectures supported by assignments. Via the assignments, problems related to the concepts presented in the class are solved by teaching assistants. Problem Sets will be provided for students to apply the concepts learned in the class (some of them could be programming assignments). Exams are conducted periodically so that students can actively engage with the course material.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz 20% Scribing 10% Assignments/Problem Sets 15% End Sem Exam 40% Viva based on Problem Sets 15%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 72,
@@ -1691,7 +1836,12 @@
       "teach": "Each module will have one faculty delivering five lectures of 85 mins each. Through discipline-specific modes of understanding and everyday examples, class lectures will enable students to connect and ponder about themselves, the society and cultures that surround them. The teaching-learning strategy emphasises the merits of avoiding simplistic solutions to complex problems and, instead, ask meaningful questions that enrich debates about how we produce, distribute, consume, reflect, represent, and govern ourselves. Lectures impress upon students the need to critically reflect on issues that are impacted by technology, the historical and social context of the world they live in, the literary and philosophical ideas that permeate human thought and psychological principles of human behaviour.",
       "assess": "This is mainly a writing-driven course, and the evaluation questions in exams are carefully designed to make students think independently. Students are assessed for abilities like critically assessing issues, questioning assumptions, clarifying distinctions, and bringing out nuances. Students are expected to demonstrate these abilities by presenting their views clearly and systematically.\nEach module will have equal weightage of 20% each.\nQuiz 1 20% Mid-Sem 20% Quiz 2 20% End-Sem 40%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "id": 73,
@@ -1714,7 +1864,11 @@
       "teach": "* Design of efficient and secure symmetric/public key cryptosystems * Design of efficient intrusion detection systems * Understanding various system related attacks and their remedies * Understanding security aspects of IoT-related applications * Understanding Blockchain technology and its usage in various real-life applications\n6.",
       "assess": "• In-Class Tests: 20%\n• Assignments: 20%\n• Mid Semester Examination: 20%\n• End Semester Examination: 40%\n---------------------------------------------------------------------------------------------------------------------------------------------------",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 74,
@@ -1739,7 +1893,10 @@
       "assess": "Type of Evaluation Weightage (in %) Quizzes 15 End Sem Exam 30 Labs 30 Project 25",
       "raw": "Title of the Course : Introduction to IoT\nFaculty Name : Kavita Vemuri + Sourav Garg\nCourse Code : CS3.303 L-T-P :1-0-3 Cr edit s 3 (L=Lecture hours, T=Tutorial hours, P=Practicalhours)\nName of the Academic Program:B-Tech in Computer Science and Engineering\n1. PrerequisiteCourse/Knowledge Basic knowledge of C/C++ programming, Digital Systems and Microcontrollers\n2. Course Outcomes(COs) After completion of this course successfully, the students will be able to\nCO-1. Explain the definition of IoT and the various IoT architectures.\nCO-2. Explain the types and characteristics of commonly used sensors, actuators and microcontrollers.\nCO-3. Explain the communication and application layer IoT protocols.\nCO-4. Explain the concepts of Cloud+Fog Computing, IoT Interoperability, data handling and analytics.\nCO-5. Employ the Arduino Programming concepts to program microcontrollers.\nCO-6. Employ the interfacing of sensors and actuators with microcontroller.\nCO-7. Employ a few communication and application layer protocols.\nCO-8. Employ an Interoperability standard called oneM2M.\n3.",
       "projectWeight": 25,
-      "projectSource": "Labs 30 Project 25"
+      "projectSource": "Labs 30 Project 25",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 75,
@@ -1762,7 +1919,10 @@
       "teach": "",
       "assess": "Assignments: 15%,\nMid Sem: 30%,\nEnd Sem: 35%\nSeminar: 20%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 76,
@@ -1785,7 +1945,10 @@
       "teach": "Lectures by integrating ICT into classroom teaching, weekly tutorials involving problem solving and active learning by students and Project-based Learning by doing fourassignments and a project. Evaluation based on personal viva to judge deeper understanding.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz 10 Mid SemExam 10 End Sem Exam 20 Assignments 20 Project 40",
       "projectWeight": 40,
-      "projectSource": "ents 20 Project 40"
+      "projectSource": "ents 20 Project 40",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 77,
@@ -1808,7 +1971,8 @@
       "teach": "This is an introductory (elective) course on Particle Physics designed to give the students who have no prior exposure to Quantum Field Theory a broad overview and some taste of the exciting world of Particle Physics.\nThe approach would be somewhat intuitive. The design is for students with diverse backgrounds. The focus would be on concepts, simple explanations, and intuition building.\n\n6.",
       "assess": "Assignments + Quizzes – (30%), Mid-term evaluation (30%), Final exam (40%)",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 78,
@@ -1831,7 +1995,11 @@
       "teach": "First of all there will be lectures which will introduce the motivations, concepts, definitions along with simpler examples. After that there are going to be assignments and quizzes that will make sure that the students have understood the concepts. These will be followed by deeper lectures and assignments as the area is interdisciplinary and new. These will also be supplemented with innovative problems so that they can apply the concepts learned by them.",
       "assess": "Mid semester exam- 20% End SemExam- 30% Assignment- 15% Quizz- 15% Project -20%",
       "projectWeight": 20,
-      "projectSource": "zz- 15% Project -20%"
+      "projectSource": "zz- 15% Project -20%",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 79,
@@ -1856,7 +2024,10 @@
       "assess": "",
       "raw": "Title of the Course : Introduction to Software Systems\nFaculty Name : Anil Nelakanti + Anoop Namboodi\nCourse Code : CS6.201\nLTP : 3-1-0.\nCredits 2 ( L= Lecture hours, T=Tutorial hours, P=Practical hours)\n1. Prerequisite Course / Knowledge: Not applicable.\n2. CourseOutcomes (COs)(5 to8for a 3or4 creditcourse):\nAfter completion of this course successfully, the students will be able to…\nCO-1:Demonstrate familiarity with various OS Concepts, Shell programming, Web Technologies, Database Systems, Python Programming, software engineering principles.\nCO-2:Understand the different types of tools and technologies that are suitable for solving different software problems\nCO-3: Apply tools and technologies to implement simple software solutions\n3. MappingofCourseOutcomes(COs)withProgramOutcomes(POs)andProgramSpecificOutcom es (PSOs) – Course Articulation Matrix PO1 PO2 PO 3 PO 4 PO 5 PO 6 PO 7 PO 8 PO 9 PO1 0 PO11 PO1 2 PSO 1 PSO 2 PSO 3 PSO 4\nCO1 2 2 CO 2 3 2 2 2 2 1 CO 3 3 1 3 3 1\nNote:EachCourseOutcome(CO)maybemappedwithoneormoreProgramOutcomes(POs)andPSOs. Write ‘3’ in the box for ‘High-level’ mapping, 2 for ‘Medium-level’ mapping, 1 for ‘Low’-level’ mapping\n4. Detailed Syllabus:\nUnit 1: Software and Systems overview - SHELL: OS concepts, Kernel, Memory, Shell basics, Advance Linux commands including file management and schedulers, Control flows, Regex, Awk,\n\nUnit 2: Developing web applications- Introduction to HTML, CSS and Javascript concepts, Data types, variables, operators, conditions, loops, functions, function expressions, events, form controls, data structures, java script libraries, AFrame, Three.js\nUnit 3: Programming with Python – Functions, Exceptions, Error Handling, Sequences, scoping rules, closures, higher order functions, mutability, object model and inheritance, modules and packages, variable args, decorators, usage of libraries including SOAP and REST API, Flask based server set up.\nUnit4:SDLC and Databases – SDLC concepts, Version Control Systems, Editors, Bug trackers, Basics of SQL, CRUD;\nReference Material/Books:\n1. Mastering Linux Shell Scripting : A practical guide to Linux command-line, Bash scripting, and Shell programming, by Mokhtar Ebrahim, Andrew Mallett. 2nd Edition, 2018. ISBN-13 : 978- 1788990554\n2. Learning Python: Powerful Object-Oriented Programming, by Mark Lutz. 5th Edition, 2013. ISBN\u000213 : 978-1449355739\n3. JavaScript: The Definitive Guide, by David Flanagan. 7 thEdition, 2020. ISBN-13: 978-1491952023\n4. Workbook/Gitbook created by the course instructors (https://serciiit.gitbook.io/introduction-to\u0002software-systems/)\n5. Teaching-LearningStrategies inbrief (4 to5 sentences):\nThe course is delivered using problem based learning methodology. The major goal of the course is to introduce the students to various software and systems technologies and tools that can facilitate them to develop simple software systems. To achieve this goal, the course is delivered as a combination of lectures and tutorial sessions that provide students with hands-on experience in understanding the problem and implementing solutions using the corresponding software technologies and tools.\n6. Assessmentmethods andweightages inbrief(4to 5 sentences):\nMid Exam – 15% Final Exam – 20% Assignments (3) – 25 % Labs (4) – 20% Others– 20% (In-class Activities, Surprise quiz/test)",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 80,
@@ -1880,7 +2051,11 @@
       "teach": "Teaching, discussing current approaches of information extraction, challenges, and limitations with spatial data; Research papers presentations by students on chosen topic and written assignments, periodical evaluation of course project implemented with open data and tools.\n6.",
       "assess": "1. Quiz (1 and 2) - (30%)\n2. Project - (40%)\n3. End Semester Exam - (30%)",
       "projectWeight": 40,
-      "projectSource": "30%) 2. Project - (40%) 3. End Semester Exam"
+      "projectSource": "30%) 2. Project - (40%) 3. End Semester Exam",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 81,
@@ -1903,7 +2078,11 @@
       "teach": "Class lectures will focus on explaining the theory concepts. Tutorials will be used for doubt clarifications and problem solving. Assignments are given to promote the application of theory concepts for problem solving.",
       "assess": "The table is only indicative.\nType of Evaluation Weigh t Quiz 30% Assignments 30% Final Exam 40%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 82,
@@ -1926,7 +2105,10 @@
       "teach": "The teaching process is a mix of theory and activity based. The focus is on using the concepts taught in class to extend to mother tongue. Translation method to compare the languages they know will be done individually, as pairwork and in groups\n6.",
       "assess": "Type of Evaluation Weightage (in %) Assignments 20%, Seminar 10% Graded Exercises 10%, Midsem Exam 20%, Endsem Exam 40%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 83,
@@ -1951,7 +2133,8 @@
       "assess": "Assessment Methods Weightage 1 Class Participation and Reflection Notes 10% 2 Mid-Term Test 20% 3 Case Study/Group Project 30% 4 Final Examination/Presentation 40% Total 100%\n5. DETAILED WEEK-BY-WEEK COURSE CONTENT (SYLLABUS)\nWeek 1: Introduction to Law and Legal Systems – Concept of Law, Rights, Duties, and Governance\nWeek 2: Jurisprudence and the Role of Law in Technological Societies\nWeek 3: Overview of Indian Legal System – Constitution, Fundamental Rights, and Rule of Law\nWeek 4: IT Act, 2000 – Historical Background, Objectives, and Key Provisions\nWeek 5: Offences and Adjudication under IT Act; Cybercrime Case StudiesWeek 6: Cybersecurity and Digital Evidence – Legal Admissibility and Investigation\nWeek 7: Mid-Term Review and Discussion on Indian Cyber Law Practice\nWeek 8: Introduction to Data Protection – Concepts of Privacy, Consent, and Accountability\nWeek 9: The European GDPR (2018) – Principles, Rights, and Compliance Requirements\nWeek 10: The Digital Personal Data Protection Act (DPDP), 2023 – Indian Framework and Comparison with GDPR, 2018\nWeek 11: Cross-border Data Transfer and Corporate Compliance Obligations. Privacy Enhancing Technologies (PETs), focusing on how the",
       "raw": "Name of the Course : Law, Technology and Digital Governance\nName of the Faculty : Raman Saxena and Dr. G.K. Goswami, IPS, Director UP State Institute of Forensic Sciences (UPSIFS), Lucknow\nCourse Code : CS6.504 No. of Credits :4\nLecture, Tutorial; Labs/Studio: 1.5 -0- 3\nTarget Students: Open Elective for B.Tech (2nd Year onward) and M.Tech\nCourse Duration : 14 Weeks Semester, Year : Spring 2027\n1. INTRODUCTORY STATEMENT In today’s era of Artificial Intelligence, Cloud Computing, and Data Analytics, engineering professionals face increasingly complex challenges around privacy, data protection, cyber ethics, and legal compliance.\nUnderstanding these dimensions is no longer optional—it is essential for driving responsible and sustainable innovation.\nLegal frameworks such as the EU’s General Data Protection Regulation (GDPR, 2018) and India’s Digital Personal Data Protection Act (DPDP Act, 2023) have set new global standards for how technology must respect individual rights and organisational accountability. As a result, tomorrow’s technology leaders\n\nmust be equipped not only with technical expertise but also with a deep appreciation of the legal and ethical boundaries within which innovation thrives.\nThe joint elective course by IIIT Hyderabad and the Partner Institute (UPIFS), a leading authority in the integration of law, technology, and practice) is designed precisely to meet this need. It empowers engineering students with:\n• Foundational legal literacy to navigate complex regulatory landscapes confidently.\n• Ethical and compliance frameworks to design technologies that are both innovative and responsible.\n• Global perspectives to ensure readiness for international data governance and cross- border compliance.\nBy bridging the worlds of law and technology, this course prepares future engineers to become trusted innovators—professionals who can build cutting-edge solutions while upholding the highest standards of ethics, privacy, and compliance.\n2. COURSE OBJECTIVES This interdisciplinary course has a vision to prepare future technocrats with a clear understanding of interfaces of technology with law which became a global new normal in the recent past. The legally compliant data protection landscape became an integral and mandatory component of cyber security.\nBrief objectives of the course are:\nCO1- To introduce engineering students to the basic principles of law, jurisprudence, and governance.\nCO2- To familiarise students with key legal frameworks such as the IT Act, 2000, and its amendments.\nCO3- To develop understanding of global and Indian data protection regimes (GDPR, DPDP Act, 2023, HIPPA, 1996)\nCO4- To equip students to identify legal, ethical, and compliance challenges in emerging technologies.\nCO5- To encourage students to apply legal reasoning to real-world technological problems.",
       "projectWeight": 30,
-      "projectSource": "y/Group Project 30% 4 Final Examination/Prese"
+      "projectSource": "y/Group Project 30% 4 Final Examination/Prese",
+      "curriculumYears": []
     },
     {
       "id": 84,
@@ -1976,7 +2159,10 @@
       "teach": "Lectures will initially introduce the motivations, concepts, definitions along with simpler examples. This will be followed by assignments and quizzes that will make sure that the students have understood the concepts. These will be followed by deeper lectures and assignments which lead the students to the bigger questions in the area. These will also be supplemented with real world engineering problems so that they can apply the concepts learned by them.",
       "assess": "– Tutorial Quizes: 15%\n– Assignments: 15%\n– Quiz 1: 10%\n– Quiz 2: 10%\n– Mid Exam: 20%\n– End Exam: 30%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 85,
@@ -2000,7 +2186,8 @@
       "assess": "",
       "raw": "Title of the Course : Linguistic Data III-Data modelling in ILs\nName of the faculty : Rajakrishnan P Rajkumar\nCourse Code : CL3.406 Credits 2 L - T - P : 3-1-0 (L - Lecture hours, T-Tutorial hours, P - Practical hours) Semester, Year : Spring, 2027 [H1] Pre-requisite: Introduction to Linguistics 1\nCOURSE OUTCOME:\nCO-1: Provide understanding of to the necessary concepts and methods for analyzing linguistic data at different levels of language organization.\nCO-2: Acquire practical training in analyzing data, storing and modelling it for NLP applications\nCO-3: Get training in general analytical thinking, practice and accountability with respect to linguistic data.\nCO-4: They will explore data from different Indian Languages (ILs).\nCO-5: The students will be exposed to different schemas necessary for future research. We focus simultaneously on language data and on the techniques used.\nCOURSE TOPICS:\nUnit 1: Introduction to Linguistic analysis and Analytical techniques in Linguistics.\nUnit 2: Basics of Data and Data Collection and Extraction; Crowd Sourcing; Structured Data acquisition and Pre-processing\nUnit 3: Morphological Data Analysis and Compilation. Modelling morphological analysis and generation REFERENCES BOOKS Handel, Zev (Compiled and revised). 2009.Asian Linguistics Workbook. Seattle: University of Washington.\nBased on Hal Schiffman’s Asian Linguistics Workbook, a Draft version.\nHeine, Bernd and Heiko Narrog (Eds.). 2009. The Oxford Handbook of Linguistic Analysis. New York: OUP.\nLangacker, Ronald Wayne. 1972. Fundamentals of Linguistic Analysis. New York: Harcourt Brace Jovanovich.\nNida, E. Nida.1949. Morphology: The Descriptive Analysis of Words (2nd edition). Ann Arbor, MI:University of Michigan Press.\nSylak-Glassman, J., 2016. The composition and use of the universal morphological feature schema (unimorph schema). Johns Hopkins University.\nPO1 PO2 PO3 PO4 PO5 PO6 PO7 PO8 PO9 PO10 PO11 PO12 PSO1 PSO 2 PSO 3 PSO 4\nCO1 2 2 1 1 2 2 1 1 2 3 1 2 3\nCO2 2 3 3 3 2 2 1 1 2 3 1 2 3\nCO3 2 2 3 3 2 2 3 1 1 3 1 3 3\nCO4 2 2 1 1 2 2 1 1 2 3 1 2 3\nCO5 2 3 3 3 2 2 1 1 2 3 1 2 3\nGrading Scheme:\nAssignment: 40 points\nQuiz: 20\nEnd Semester Exam: 40 points",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 86,
@@ -2023,7 +2210,10 @@
       "teach": "The teaching-learning strategy in this course will consist of class discussions based on set readings, which students are expected to complete in advance of the class, and a course-long solo project conducted in-class using a workshop mode. The discussions on the readings will incorporate prompts for workshop activity to enable active learning and critical thinking and work towards completing the project. This learning will be further consolidated through assessments that will be designed to test and develop the student’s knowledge and skills, especially in literary translation and the interpretative reading of\n\ntheory.\n================================================================",
       "assess": "Type of Evaluation Weightage (in %) Project (Continuous Assessment) 50% Exam (Theory) 50%",
       "projectWeight": 50,
-      "projectSource": "(in %) Project (Continuous Assessment) 50% E"
+      "projectSource": "(in %) Project (Continuous Assessment) 50% E",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 87,
@@ -2046,7 +2236,10 @@
       "teach": "Students are expected to read prescribed texts in the course of the semester, watch any video lectures made available, and view films when required. This class is based on close reading of the texts prescribed and relies heavily on student participation and discussion.\nThis class shall deal with material students might disagree with. All informed disagreements, opinions, and discussions are encouraged. It shall however be the instructor’s right to shut down any disrespectful behaviour.",
       "assess": "",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        4
+      ]
     },
     {
       "id": 88,
@@ -2069,7 +2262,8 @@
       "teach": "Even though probability theory, linear algebra, digital communication, wireless communication, and machine learning are a prerequisite for the course, there will be refresher lectures reviewing the concepts from them to ensure all the students are on the same page. All the concepts and the theoretical results in the course are illustrated through examples and/or applications whenever possible so that the students can comprehend them easily.\n\n======================================================================",
       "assess": "Type of Evaluation Weightage (in %) Scribes 10 % Assignments 20 % Mid Sem Exam 20 % End Sem Exam 20 % Project 30 %",
       "projectWeight": 30,
-      "projectSource": "am 20 % Project 30 %"
+      "projectSource": "am 20 % Project 30 %",
+      "curriculumYears": []
     },
     {
       "id": 89,
@@ -2094,7 +2288,8 @@
       "teach": "Lectures will initially introduce the motivations, concepts, definitions along with simpler examples. This will be followed by assignments and quizzes that will make sure that the students have understood the concepts. These will be followed by deeper lectures and assignments which lead the students to the bigger questions in the area. These will also be supplemented with real world engineering problems so that they can apply the concepts learned by them.",
       "assess": "• Light In-class Quizes: 15%\n• Assignments: 15%\n• Mini Project: 20%\n• Major Project: 50%",
       "projectWeight": 70,
-      "projectSource": "• Mini Project: 20% • Major Project: 50% … • Major Project: 50%"
+      "projectSource": "• Mini Project: 20% • Major Project: 50% … • Major Project: 50%",
+      "curriculumYears": []
     },
     {
       "id": 90,
@@ -2118,7 +2313,11 @@
       "teach": "",
       "assess": "",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 91,
@@ -2142,7 +2341,10 @@
       "teach": "The course will be held in the workshop mode with student engagement in the topics discussed in each class. Readings will be given out before the class and students will be expected to read and come, and then engage with the topic under discussion.\nEach of the different modules will be taught using research papers and books from different disciplines of the Human Sciences.\nStudents will be asked to submit a written term-paper and make presentation on this paper.\nStudents will be expected to read between 1,200 to 1,500 pages of academic texts, as well as write about 3000 words for their assignment.",
       "assess": "Type of Evaluation Weightage (in %) Term paper and presentation 30% Midsemester Exam 30% End Sem Exam 40%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 92,
@@ -2165,7 +2367,8 @@
       "teach": "The objective of the course is to give the students a flavor of mathematical techniques used in modeling biological systems. In particular, the focus will be on analyzing biological systems from a dynamical systems point of view. Applications include analysis of enzymatic pathways, reaction networks, epidemic models and\n\nstability of steady states. The course will familiarize students with state-of-the-art softwares like pplane for simulating dynamical systems arising from biological networks.\n6.",
       "assess": "Assignments (25%), Midterm Iexam (20%), Midterm II exam(20%), End semesterexam (35%)",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 93,
@@ -2188,7 +2391,8 @@
       "teach": "● The course is designed to balance theoretical foundations with practical applications in quantitative finance.\n● Theoretical concepts from the Capinski textbook will be introduced contextually, as needed to support modeling and analysis.\n● Students will engage with numerous examples and exercises, including pricing models, portfolio construction, and risk management strategies.\n========================================================================",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 10 Mid Sem Exam 20 Quiz-2 10 End Sem Exam 30 Project 30 PO 1 PO 2 PO 3 PO 4 PO 5 PO 6 PO 7 PO 8 PO 9 PO1 0 PO1 1 PO1 2 PSO 1 PSO 2 PSO 3 PSO 4 CO 1 1 2 - 2 - 2 - - - - - 2 2 2 1 2 CO 2 3 2 - 2 2 2 - - 2 1 - 2 2 2 3 2 CO 3 2 3 2 1 2 2 - 1 2 1 - 2 2 2 1 2 CO 4 3 3 2 1 2 2 - 1 2 1 - 2 2 2 2 2",
       "projectWeight": 30,
-      "projectSource": "Exam 30 Project 30 PO 1 PO 2 PO 3 PO 4 PO 5 P"
+      "projectSource": "Exam 30 Project 30 PO 1 PO 2 PO 3 PO 4 PO 5 P",
+      "curriculumYears": []
     },
     {
       "id": 94,
@@ -2212,7 +2416,8 @@
       "teach": "",
       "assess": "",
       "projectWeight": null,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 95,
@@ -2235,7 +2440,8 @@
       "teach": "The course will be based on classroom lectures and will require intensive reading, writing and active participation during the class. On an average, each student will be required to read between 500 to 800 pages of books and articles, and submit written work between 3,000 to 4,000 words, cumulatively.\nClassroom discussions will be structured around certain pre-circulated question based on the larger thematic focus of that lecture and broad ideas emanating from prescribed readings for it. Students are expected to not only be able to grasp and articulate the arguments presented in the course literature but also to engage critically with how they speak to the more free-flowing discussion taking shape in the classroom based on these readings and the lecture.\nPictures, Extracts from primary sources, audio and video resources will be used to illustrate the points being taught.\nThe assignments and exams will focus on training students to develop their own ideas, and apply computer science tools, to the topics on hand.\n=======================================================================",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 8% Mid SemExam 20% Quiz-2 7% End Sem Exam 35%\n\nAssignments (15x2) 30%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 96,
@@ -2258,7 +2464,8 @@
       "teach": "The students’ learning in this course would strongly supported by project and assignments which would be done in teams possibly. The assignments would have a number of programming questions where the students learn how to simulate the encoding and decoding algorithms of various codes being discussed in the classroom to effectively learn about how these codes perform when deployed in the field.\n========================================================================================",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quizzes (Best X=3/4 out of Y=5 or 6 model) 35 End Sem Exam 40 Project/Term-paper 25",
       "projectWeight": 25,
-      "projectSource": "Exam 40 Project/Term-paper 25"
+      "projectSource": "Exam 40 Project/Term-paper 25",
+      "curriculumYears": []
     },
     {
       "id": 97,
@@ -2281,7 +2488,8 @@
       "teach": "",
       "assess": "",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 98,
@@ -2305,7 +2513,8 @@
       "teach": "The course aims to enable students to model a given chemical or biological molecular process. Lectures followed by practicals on the same aspects will be done in tandem. A bird’s eye view will be followed where the emphasis is more on the philosophical understanding of the methods than elaborate derivations of all concepts. The evaluations will be continuous and will test the students’ understanding of concepts and their implementations in performing a given task.\n6.",
       "assess": "Assignments - 20% Quiz - 30% Exams - 50%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 99,
@@ -2328,7 +2537,8 @@
       "teach": "Regular classes will be supplemented with weekly Tutorials. Class exercises and assignment problems will be discussed as and when necessary.\nAssignments are open for discussion before submission, though submission must be original.\nInstructor is available 24X7 for discussions over the net either by a meeting or over email. This interactive process has helped the students to develop clarity on the learning material.\n6.",
       "assess": "Two Quizzes : 20% Mid sem Exam 25% Assignments (8) 20% Final exam 35%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 100,
@@ -2351,7 +2561,8 @@
       "teach": "Lectures are given by integrating ICT into classroom teaching. Regular software-oriented assignments are given to understand the concepts. Along with assignments, course projects are considered to encourage the students to learn the concepts by doing and the problem-solving ability. As a part of course, seminars are conducted to create awareness of the recent trends in the course research area.\n=================================================================================",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 10% Mid Sem Exam 15% Quiz-2 10% End Sem Exam (90 mins) 15% Seminars 10% Project 40%",
       "projectWeight": 40,
-      "projectSource": "ars 10% Project 40%"
+      "projectSource": "ars 10% Project 40%",
+      "curriculumYears": []
     },
     {
       "id": 101,
@@ -2374,7 +2585,8 @@
       "teach": "This is a course which is designed with 60percent practical and 40 percent theoretical approach.\nThe students would be taught a good number of songs that enable them to understand the role of creativity in binding music and language together to generate aesthetics. Personal demonstrations and you tube videos would be the main resources. Various experiments in music based on creative ideas would be discussed. At least one or two lecture demonstrations by experienced artists and professionals.\n\n6.",
       "assess": "…Assignments: 20% …Mid term exams: 20%\nQuizzes: 10% Class participation 10%\nProject: 40%",
       "projectWeight": 40,
-      "projectSource": "ion 10% Project: 40%"
+      "projectSource": "ion 10% Project: 40%",
+      "curriculumYears": []
     },
     {
       "id": 102,
@@ -2397,7 +2609,8 @@
       "teach": "Students will be introduced to the broad field of music cognition. The objective of the course is to give an appreciation of the main concepts of the field of Music Cognition and Technology. Students will learn about topics in music psychology (from perception to cognition), familiarize yourselves with music signal analysis and music information retrieval (MIR), ending with the interdisciplinary field of cognitive neurosciences of music (with a focus on functional magnetic resonance imaging (fMRI) studies). Apart from this, the course provides an overview of main areas of contemporary research of music perception and cognition such as musical preferences and personality, music and movement, music and emotion, music and mental well-being, and music processing in the brain.\nBy attending lectures, in addition to a few guest lectures by leading music researchers from around the world, students will be exposed to this interdisciplinary field and open questions. Students learn by working in groups to solve existing open problems in addition to creating their own research problem and addressing it to the best of their abilities.\nLectures are highly interactive as the course requires a student to actively participate and think and be creative. Students learn by doing assignments designed to achieve course outcomes and collaboratively working on a final project. The final project wherein students learn by working in teams, especially to devise a research question, identify hypotheses,",
       "assess": "Quiz 1 =10% Quiz 2 =10% Assign ments = 30% Final Projec t = 40% Class participation = 10%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 103,
@@ -2420,7 +2633,8 @@
       "teach": "The course will provide the skills to perform comprehensive genome analysis using next generation sequencing data, both at the whole-genome level (WGS) and transcriptome-level (RNAseq). A major component of the course is hands-on-sessions, wherein various publicly available resources will be used to carry out the analysis on real genome/transcriptome data to address biological problems. The course structure will be one theory lecture followed by one lab session. The course also has a project component wherein the students will carry an end-to-end genome analysis using NGS data for a biological problem and submit a term paper on some recent application of NGS data analysis.\n6.",
       "assess": "Assignment - 15% Term paper + Project - 15%, Mid semester exams - 20% End semester exam - 50%\n-------------------------------------------------------------------------------------------------------------------------------------",
       "projectWeight": 15,
-      "projectSource": "paper + Project - 15%, Mid semester exams - 2"
+      "projectSource": "paper + Project - 15%, Mid semester exams - 2",
+      "curriculumYears": []
     },
     {
       "id": 104,
@@ -2443,7 +2657,11 @@
       "teach": "",
       "assess": "• Assignments: 10%\n• Quiz: 20%\n• Mid Exam: 35%\n• Projects: 35%",
       "projectWeight": 35,
-      "projectSource": ": 35% • Projects: 35%"
+      "projectSource": ": 35% • Projects: 35%",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 105,
@@ -2467,7 +2685,10 @@
       "teach": "Teaching, discussing current approaches of information extraction, challenges and limitations with satellite data; Current research papers presentations by students on chosen topic, writing assignments, periodical evaluation of course project implemented with open data and tools.\n6.",
       "assess": "1. Assignments [written, lab and presentations] - (30%)\n2. Theory [Mid exams-2] - (20%)\n\n3. Project - (35%)\n4. End Semester Exam in Theory - (15%)",
       "projectWeight": 35,
-      "projectSource": "20%) 3. Project - (35%) 4. End Semester Exam"
+      "projectSource": "20%) 3. Project - (35%) 4. End Semester Exam",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 106,
@@ -2490,7 +2711,8 @@
       "teach": "",
       "assess": "Type of Evaluation Weightage (in %) Small Quizzes (10 quizzes) 10% Mid-Sem Exams (2) 30% End Sem Exam 20% Assignments 25% Term Paper/Project 10% Scribe 5%",
       "projectWeight": 10,
-      "projectSource": "m Paper/Project 10% Scribe 5%"
+      "projectSource": "m Paper/Project 10% Scribe 5%",
+      "curriculumYears": []
     },
     {
       "id": 107,
@@ -2514,7 +2736,10 @@
       "assess": "Assignments – (20%), Class Quizzes + Mid-term evaluation (40%), Final exam (40%)",
       "raw": "Title of the Course : Organic Chemistry\nName of the Faculty : Prabhakar Bhimalapuram\nName of the Academic Program : CND\nCourse Code : SC2.202 L-T-P :3-1-0 (L= Lecture hours, T=Tutorial hours, P=Practical hours) Credits 2\n1. Prerequisite Course / Knowledge: NA\n2. Course Outcomes (COs) (2 credit course):\nCO1: Explain various mechanisms of structural stability of organic compounds and their reactivities\nCO2: Apply the mechanisms to describe types of reactions using stability of reaction intermediates\nCO3: Analyze the outcomes of different organic reactions using the principles of structure and stability of reactants and intermediate compounds\n3.",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 108,
@@ -2537,7 +2762,11 @@
       "teach": "",
       "assess": "",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 109,
@@ -2560,7 +2789,8 @@
       "teach": "The course is structured around interactive lectures that connect each concept directly to scenarios a fresh engineering graduate will encounter: choosing a salary structure, filing a first tax return, or starting a systematic investment plan.\nCaselets and short exercises will link theory to practice in every session, while the behavioural finance module uses self-reflection activities to help students recognise their own cognitive biases. An overarching personal financial plan project integrates all five units, requiring each student to construct a coherent, goal-based plan for their first three years of employment.\n================================================================",
       "assess": "Type of Evaluation Weightage (in %) Quiz- 20% End Sem Exam 40% Assignments 10% Project 30%",
       "projectWeight": 30,
-      "projectSource": "nts 10% Project 30%"
+      "projectSource": "nts 10% Project 30%",
+      "curriculumYears": []
     },
     {
       "id": 110,
@@ -2583,7 +2813,8 @@
       "teach": "Lectures will introduce the basic concepts and recent advances in soft condensed matter physics, with particular emphasis on the equilibrium and non-equilibrium properties of simple liquids, biopolymers, and macromolecular assemblies. This will be followed by lectures on theoretical tools needed to understand many-body systems and some discussion on experimental techniques commonly used to probe soft condensed matter. The course will also have hands-on sessions on computational analyses of condensed matter systems. As part of reading assignments, students will be asked to read and present some research articles on some interesting soft condensed matter systems. Class assignments and mid-term exams will be used evaluate students' understanding of concepts covered in the course. Computational projects will be given at the end of the course, which will enable students to apply the concepts to some real-world problems.\n6.",
       "assess": "Mid-term exams (20%), Assignments (20%), Final Exam (30%), Projects (30%)",
       "projectWeight": 30,
-      "projectSource": "(30%), Projects (30%)"
+      "projectSource": "(30%), Projects (30%)",
+      "curriculumYears": []
     },
     {
       "id": 111,
@@ -2606,7 +2837,8 @@
       "teach": "Lectures by integrating ICT into classroom teaching; tutorials involving problem solving; being a fundamental course, it requires critical thinking and active learning by the students to solve problems.\n5.",
       "assess": "Assignments 30 marks Mid Semester Examination 30 marks End Semester Examination 40 marks",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 112,
@@ -2630,7 +2862,8 @@
       "teach": "The course is experiential in nature. It is workshops and discussions-based methodology to discover solutions to problems and projects that enables students to see their designs work in real world.\nLectures by integrating ICT into classroom teaching, weekly tutorials involving problem solving and active learning by students and Project-based Learning by doing 4 mini-projects & one major project in laboratory by the students\n6.",
       "assess": "In-class activities and Quizzes 20%\nWeekly Lab assignments 30% Main Project 40% End Semester Exam 10%",
       "projectWeight": 40,
-      "projectSource": "0% Main Project 40% End Semester Exam 10%"
+      "projectSource": "0% Main Project 40% End Semester Exam 10%",
+      "curriculumYears": []
     },
     {
       "id": 113,
@@ -2654,7 +2887,8 @@
       "assess": "",
       "raw": "Title of the Course : Product Lifecycle Management\nName of the Faculty : Ravi Warrier\nCourse Code : PD2.502 Credits 4 L-T-P : 3-0-0 (L - Lecture hours, T-Tutorial hours, P - Practical hours) Semester, Year : Spring 2027 Pre-Requisites :NONE Course Description The Product Lifecycle Management (PLM) course is designed to equip participants with the skills and knowledge needed to develop comprehensive and functional strategies for bringing a product or service to the market. Throughout the course, participants will gain a deep understanding of the various stages involved in the lifecycle of a product, including the unique characteristics and challenges associated with each stage. They will learn how to accurately identify and differentiate these stages, allowing them to effectively strategize and mitigate risks at every step of the lifecycle. By mastering the ability to adapt to changes, manage product development across stages, and prepare for seamless transitions, participants\n\nwill develop the expertise needed to navigate the complexities of the product lifecycle.\nCourse Outcomes\n1. Understand and Identify Product Lifecycle Stages: Students will gain a clear understanding of what a product lifecycle is, its various stages, and the unique characteristics and challenges of each stage.\nThey will be able to accurately identify and differentiate these stages.\n2. Strategize and Mitigate Risks Across the Product Lifecycle: Students will learn how to develop effective product, marketing, and customer engagement strategies for each stage of the product lifecycle. This will include assessing potential risks at each stage and creating mitigation strategies to minimize their impact.\n3. Adapt to Changes in the Product Lifecycle: Students will learn how to effectively anticipate, adapt, and respond to changes and fluctuations within the product lifecycle, including adjusting the product roadmap when necessary.\n4. Manage Product Development Across Stages: Students will gain a thorough understanding of the strategies and approaches needed to manage product development efficiently and effectively at each stage of the lifecycle.\n5. Prepare for Lifecycle Transitions: Students will learn to predict and prepare for transitions to the next stage of a product lifecycle before they occur, minimizing disruption and facilitating smooth progression.\n6. Apply Lifecycle Concepts to Real-world Scenarios: Students will demonstrate the ability to apply their knowledge of product lifecycle management to real-world scenarios, making sound decisions based on their understanding of the principles and strategies of lifecycle management.",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 114,
@@ -2677,7 +2911,10 @@
       "teach": "The teaching-learning strategy in this course will consist of lectures based on set readings, which students are expected to complete in advance of the class. These lectures will incorporate prompts for classroomdiscussion and activities based on the readings to enable active learning and critical thinking. This learning will be further consolidated through assessments that will be designed to test and develop the student’s knowledge and skills, especially interpretative reading and writing.",
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 (3-5 questions; answers of 200-300 words) 20% Assignment 1 (1000-word essay) 30% Quiz-2 (3-5 questions; answers of 200-300 words) 20% Assignment 2 (1000-word essay) 30%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        4
+      ]
     },
     {
       "id": 115,
@@ -2700,7 +2937,8 @@
       "teach": "The teaching-learning strategy in this course will consist of lectures based on set readings, which students are expected to complete in advance of the class. These lectures will incorporate prompts for classroom discussion and activities based on the readings to enable active learning and critical thinking. This learning will be further consolidated through assessments that will be designed to test and develop the student’s knowledge and skills, especially interpretative reading and writing.\n==================================================================================",
       "assess": "Type of Evaluation Weightage (in %) Quizzes 20% (2 x 10%)\n\nIn-Class Writing Assignments 20% (2 x 10%) Mid-Semester Exam 25% End-Semester Exam 35%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 116,
@@ -2724,7 +2962,10 @@
       "teach": "The course will be held in the workshop mode with student engagement in the topics discussed in each class. Readings will be given out before the class and students will be expected to read and come, and then engage with the topic under discussion.\nEach of the different modules will be taught through two or more examples and illustrations from existing research papers and books from different disciplines of the Human Sciences.\nStudents will be asked to make presentations for their assignments, and will be made to work in teams of three or four for their project.\nStudents will be expected to read about 1,500 pages of academic texts, as well as write about 8000 to 10000 words.",
       "assess": "Type of Evaluation Weightage (in %) Assignments (3x15) 45% Project 35%\nOther Evaluation: Class Participation 20%",
       "projectWeight": 35,
-      "projectSource": "15) 45% Project 35% Other Evaluation: Class P"
+      "projectSource": "15) 45% Project 35% Other Evaluation: Class P",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 117,
@@ -2747,7 +2988,8 @@
       "teach": "Learning\n• Lectures\n• Reading research papers and blogs\n• Class participation: questions, discussions\n• Online discussion: Teams\n• Guest lectures Learning by doing\n• Course project\n• Real world implementation\nPOTENTIAL GUEST LECTURES:\n1. Neel Nanda, Google DeepMind\n2. Arun Jose, Independent Researcher\n3. Prof. Ravi Balaraman, IIT Madras\n4. Daniel Paleka, PhD Student, ETH Zurich\n5. Dr. Adam Gleave, CEO FAR AI\n6. Dr. Dan Hendrycks, Director of Center for AI Safety\n7. Dr. Ethan Perez, Research Scientist, Anthropic\n8. Prof. Vincent Conitzer, Carnegie Mellon University RELATION TO EXISTING IIIT COURSES:\n1. Fairness, Privacy and Ethics by Prof. Sujit Gujar – Our course is about potentially catastrophic harms from modern AI like misuse, deception, toxicity etc. We will not cover fairness, privacy, inequity concerns.\n\n2. Values, Ethics and AI by Prof. Shatrunjay Rawat – This course focuses on human values and how they should be kept in mind while designing technology like AI. Our course will only explore this in the inverse sense, how can we make sure future AIdon’t violate human values.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quizzes 20.0 Assignments + Activities 30.0 Project report + Blog + Video 20.0 [12 + 4 + 4] Project\n30.0 Total 100",
       "projectWeight": 50,
-      "projectSource": "es 30.0 Project report + Blog + Video 20.0 [1 … 4 + 4] Project 30.0 Total 100"
+      "projectSource": "es 30.0 Project report + Blog + Video 20.0 [1 … 4 + 4] Project 30.0 Total 100",
+      "curriculumYears": []
     },
     {
       "id": 118,
@@ -2771,7 +3013,8 @@
       "teach": "Classes invoke rich graphical content in the form of images, representations, videos to elucidate difficult concepts in robotic motion planning. Code walkthroughs, simulation of algorithms used to enhance understanding. Learning by doing, coding and simulation is highly promoted and encouraged. Students understand difficult mathematical concepts and abstraction by coding it using state of the art software, simulation frameworks, libraries and solvers.",
       "assess": "– Programming Assignments: 50%\n– Mid Sem : 20%\n– End Exam: 30%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 119,
@@ -2794,7 +3037,8 @@
       "teach": "",
       "assess": "",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 120,
@@ -2818,7 +3062,10 @@
       "teach": "The objective of the course is to give the CSE students a flavour of biological sciences and scientific computing. To familiarize the students with available web-based resources (databases and tools) for biological sequence analysis and extract meaningful information. Whenever possible, after a theory lecture to follow up with analysis of real sequence data. Give the student small programming tasks in biological data analysis to be able to appreciate the role of computing in biological data analysis. Applications of computational and mathematical models in natural sciences are also discussed.\n6.",
       "assess": "Assignments – (10%), Class Quizzes + Mid-term evaluation (20%), Final exam (20%)",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 121,
@@ -2842,7 +3089,10 @@
       "teach": "The course is a hands-on laboratory course requiringstudents to perform experiments after showing some prerequisite preparation. Then, the student’s setup of the experiment is checked, before allowing to proceed to experimental measurements. After completion of all measurements, students will perform the required calculations for drawing the conclusions. Finally, a viva voice examination is conducted for the experiment to check a broad level of knowledge of the experiment.\n6.",
       "assess": "· Laboratory record- 40% · Viva – 10% ·Quiz - 15% ·Exams - 35%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 122,
@@ -2865,7 +3115,10 @@
       "teach": "Students are introduced to theories and concepts through lectures. Discussions and interventions in the classroom are highly encouraged. Case studies will be used extensively to explain theoretical concepts. This course involves 1 project (which will involve studying digital technologies using theories and methods in STS).\nThe idea behind this project is to bring together theory and practice. In addition, students are given 4 reading\u0002based assignments through the course, which will help them to understand the concepts in some depth.\n6.",
       "assess": "Type of Evaluation Weightage (in %) Project 25%. Related to analysis of the society-technology interface using STS concepts and theories Assignment 1 15%. Related to Unit I, II, III Assignment 2 15%. Related to Unit IV, V Mid Sem 15% Questions designed to evaluate understanding of basic concepts.\nEnd Sem 30%. Questions designed to evaluate understanding of basic concepts.",
       "projectWeight": 25,
-      "projectSource": "(in %) Project 25%. Related to analysis of t"
+      "projectSource": "(in %) Project 25%. Related to analysis of t",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 123,
@@ -2889,7 +3142,8 @@
       "assess": "Type of Evaluation Weightage (in %) Quizzes/exam 40% Individual Research Project 50% Class participation 10%\nOUTCOME:\nStudents will be able to identify and apply a sociological lens to a human-computer interaction context.\nThis will mean applying informed ways to draw boundaries to an HCI context, use the right theoretical tools of study and processing appropriate data to conduct an independent academic study of selective HCI situations in the real world.\n================================================================================",
       "raw": "Title of the Course : Social Science Perspective on Human-Computer Interaction\nCourse Code : CS9.425\nFaculty Name : Nimmi Rangaswamy\nName of the Academic Program: B. Tech. in CSE L-T-P : 4-0-0.\nCredits : 4 (L= Lecture hours, T=Tutorial hours, P=Practical hours) Prerequisite Course / Knowledge:\nUG3 and above – no other prerequisite knowledge\n2. Course Outcomes (COs)- After completion of this course successfully, the students will be able to dop the following”\nCO-1. Develop understanding of the fundamentals of Human Computer Interaction [ HCI] and Human sciences\nCO-2. Understand and apply main theoretical foundations of HCI from a human centric perspective\nCO-3: Grasping concepts and application of Design in HCI systems\nCO-4. Deep analysis of case studies of HCI systems\nCO-5. Develop a research project around a HCI platform, system or theory\n3.",
       "projectWeight": 50,
-      "projectSource": "esearch Project 50% Class participation 10% O"
+      "projectSource": "esearch Project 50% Class participation 10% O",
+      "curriculumYears": []
     },
     {
       "id": 124,
@@ -2912,7 +3166,8 @@
       "teach": "The course is delivered using project-based learning methodology. Topics like software subsystems modeling, design analysis, design trade-offs, language agnostic designs and fundamental principles of software architecture are taught and reinforced via unit-level projects. The lectures emphasize the study and development of software sub-systems, comprehension and analysis of design quality attributes. The focus is on the application of these concepts with and without the help of modern AI tools to concrete design problems through in-class design exercises and analysis of existing designs of currently implemented software systems.\nThe entire class is run in a studio mode to facilitate discussion between student teams and discuss design trade\u0002offs among students within student teams. Students present their designs and implementations to other students who are expected critique the designs.\n6.",
       "assess": "Final Exam 20 % Mid-term Quiz 10 % Assignments 15% 3 Projects (3*15) 45% Other In-class Activities 10 %\n-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
       "projectWeight": 45,
-      "projectSource": "3 Projects (3 x 15%) 45%"
+      "projectSource": "3 Projects (3 x 15%) 45%",
+      "curriculumYears": []
     },
     {
       "id": 125,
@@ -2936,7 +3191,8 @@
       "teach": "Teaching - Learning\nLectures Guest\nLectures Reading research papers Class participation in Q&A, discussionsOnline discussions over MS Teams Learning by doing Short Presentation and Discussion led by Student Course project on conceptualization and implementationReal world applications Multi-disciplinary approach",
       "assess": "Type of Evaluation Weightage (in %) Class Quizzes 15.0 Mid Sem Exams – 2 20.0 End Sem Exam 30.0 Paper reviews and Presentations byeach Student in Class\n10.0 Project/Term paper demonstrating thePractical applications\n25.0",
       "projectWeight": null,
-      "projectSource": "Project mentioned, weight not stated"
+      "projectSource": "Project mentioned, weight not stated",
+      "curriculumYears": []
     },
     {
       "id": 126,
@@ -2961,7 +3217,8 @@
       "assess": "Component Weightag e Description\n1. Class Participation 20% Engagement in \"Future Crits\" and debates.\n2.Weekly Trend Journal 15% Weekly analysis of a \"Weak Signal\" in current tech news.\n3. Mid-term Project 25% World Building: Creation of a cohesive future scenario (STEEP analysis).\n4. Final Capsto 40%\nTheArtifact: Developing a high-fidelity diegetic prototype + a provocative film/presentation.\nne Project\n-------------------------------------------------------------------------------------------------------------------------------------------------------",
       "raw": "Title of the Course : Speculative Design\nName of the Faculty : Raman Saxena + Guest Faculty\nCourse Code : PD2.406 L-T-P :1.5-0-3\nCredits : 4 (L=Lecture hours, T=Tutorial hours, P=Practical hours) Semester, Year : 3rd Sem – Year 2\n1. Prerequisite Course / Knowledge  Design Thinking/Human-Centered Design (HCD): Proficiency in user research and prototyping.\n Product Management Fundamentals: Understanding of market dynamics and product lifecycles.\n Critical Thinking: Awillingness to challenge the \"status quo\" and \"solutionist\" mindsets.\n2. Course Objectives & Outcomes (COs)\n• Shift student focus from \"user-needs\" to \"societal-implications.\"\n• Equip students with \"world-building\" and \"scenario planning\" tools.\n• Foster a critical lens toward emerging technologies (AI, Biotech, etc.).\nUpon completion, students will be able to:\nCO1. Identify and analyse weak signals and emerging trends.\nCO2. Construct \"Future Cones\" to map probable, plausible, and preferable futures.\nCO3. Create \"Diegetic Prototypes\" (artifacts from the future) to provoke stakeholder dialogue.\nCO4. Apply speculative methods to corporate strategy and ethical product road mapping.\n3.",
       "projectWeight": 25,
-      "projectSource": "id-term Project 25% World Building: Creation"
+      "projectSource": "id-term Project 25% World Building: Creation",
+      "curriculumYears": []
     },
     {
       "id": 127,
@@ -2984,7 +3241,8 @@
       "teach": "It is an introduction to speech processing course, so regular software-oriented assignments are given to understand the concepts. Surprise class tests are conducted based on assignments to test the seriousness in assignment solving. As a part of teaching, practical systems like speech recognition, speaker recognition etc are demonstrated in the class. Course projects are given on the concepts learned to design speech applications.",
       "assess": "Quizzes 30% Assignments 25% Project 20% End Viva 25%",
       "projectWeight": 20,
-      "projectSource": "nts 25% Project 20% End Viva 25%"
+      "projectSource": "nts 25% Project 20% End Viva 25%",
+      "curriculumYears": []
     },
     {
       "id": 128,
@@ -3007,7 +3265,10 @@
       "teach": "Teaching currently is on line. Along with prepared slides, tools are used to write material extempore and draw pictures to explain the material.\nAssignments are open for discussion before submission, though submission must be original. Class exercises are used for effective learning.\nInstructor is available 24X7 for discussions over the net either by a meeting or over email. This interactive process has helped the students to develop clarity on the learning material.\n6.",
       "assess": "Quiz 25% Final Exam 55% Assignments (4) 20% ==============================================================================",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 129,
@@ -3031,7 +3292,8 @@
       "teach": "The course involves heavy theory and programming components. The strategy is to first discuss a problem statement, introduce an algorithms and work out the details of the algorithm, and then use the algorithm to solve the problem. A lot of teaching on black board to discuss theory, large assignments are given for\n\ncovering practical aspects and a large project is given mid-way of the course to cover the system building aspect.\n6.",
       "assess": "Programming Assignments: 25% Quiz1: 10% Quiz2 : 15%\nFinal exam: 25%\nCourse Project: 25%",
       "projectWeight": 25,
-      "projectSource": "Course Project: 25%"
+      "projectSource": "Course Project: 25%",
+      "curriculumYears": []
     },
     {
       "id": 130,
@@ -3056,7 +3318,10 @@
       "teach": "The course will be based on classroom lectures and in-class discussions of assigned readings. On average, each student will be expected to read approximately 200–250 pages of books and scholarly articles and complete written work, including multiple in-class examinations, totaling approximately 3000-3500 words. Students will also be expected to follow the latest news and developments relevant to the topics covered in the course. The course project will focus on developing students’ ability to formulate their own ideas and strengthen their research skills across both computer science and the social sciences. Audio-visual and interactive materials may also be incorporated into the course to facilitate learning and engagement.\n====================================================================",
       "assess": "(The table is only indicative) Type of Evaluatio n Weight age (in %)\n\nQuiz\u00021/Assignm ent 25% Quiz\u00022/Assign ment 25% Quiz\u00023/Assign ment 25% Project 25%",
       "projectWeight": 25,
-      "projectSource": "ent 25% Project 25%"
+      "projectSource": "ent 25% Project 25%",
+      "curriculumYears": [
+        4
+      ]
     },
     {
       "id": 131,
@@ -3080,7 +3345,8 @@
       "assess": "7.",
       "raw": "Title of the Course : Sustainable Growth Strategy for Startup\nName of the Faculty : Sridhar Kalyanasundaram\nName of the Program : M.Tech – Product Design and Management\nCourse Code : PD2.403 Credits 2 L-T-P (Lecture-Tutorial-Practical hours) : 2-1-0\n1. Prerequisites: Exposure to business models and basic financial statements. Comfort with basic quantitative analysis (spreadsheets, ratios).\n2. Course Objectives This course aims to equip students with the financial and strategic tools to build a profitable, scalable startup. The key objectives are:\n● To introduce frameworks for startup financial and operational strategy.\n● To provide a deep, practical understanding of various revenue and pricing strategies across B2B and B2C models.\n● To master the key performance metrics that inform strategic decision-making and measure a startup's health.\n● To develop an actionable financial forecast and operational strategy focused on achieving profitability and extending runway.\n3. Course Outcomes (COs) Upon successful completion of this course, students will be able to:\n● CO1: Evaluate how changes in key business variables (e.g., pricing, customer acquisition cost, churn rate) impact a startup's financial projections and sustainability.\n● CO2: Design and evaluate various B2C and B2B revenue models and pricing strategies.\n● CO3: Calculate, interpret, and make decisions based on key startup metrics like LTV, CAC, Churn, and ARPU.\n● CO4: Develop a comprehensive financial forecast and operational strategy to manage cash flow and extend runway.\n4. Course Modules & Session Plan\n\nSl. Module Optimized Session Topic 1 M1: Foundations From Business Plan toOperational Strategy 2 Key Business Levers& Financial Statements 3 M2: B2C Business: Revenue, Pricing & Metrics B2C Revenue Architecture 4 B2C Pricing & Go-to-Market (GTM) Strategy 5 B2C Metrics Deep Dive (CAC, LTV, Engagement) 6 M3: B2B Business: Revenue, Pricing & Metrics B2B Revenue Architecture 7 B2B Pricing & Sales Strategy 8 B2B Metrics Deep Dive (MRR/ARR, NRR, Sales Efficiency) 9 M4: Financial Management& Sustainable Operations Financial Modeling for Startups 10 Managing Burn, Runway & Cash Flow\n\n11 Capital Efficiency& Bootstrapping Strategies 12 M5: Project Presenting the Sustainable Growth Plan (Part 1) 13 Presenting the Sustainable Growth Plan (Part 2)\n5. Reference Books The reference books are organized as a guided tour through the startup journey:\nPart 1: The Blueprint (Designing the Initial Plan)\n● \"Business Model Generation\" by Alexander Osterwalder & Yves Pigneur\n● \"Running Lean\" by Ash Maurya Part 2: The Process (Testing and Iterating)\n● \"The Lean Startup\" by Eric Ries Part 3: The Ambition & Market (Defining a Unique Space)\n● \"Zero to One\" by Peter Thiel\n● \"Blue Ocean Strategy\" by W. Chan Kim and Renée Mauborgne Part 4: The Execution (Making It Happen)\n● \"Playing to Win: How Strategy Really Works\" by A.G. Lafley and Roger L. Martin\n● \"Measure What Matters\" by John Doerr\n\n6. Grading Plan\n7.",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 132,
@@ -3103,7 +3369,8 @@
       "teach": "The main objective of this course is to enable students to have a good understanding of the fundamental principles of computer systems and network security. It is designed to help the students understand various attack and defense techniques. The course is especially useful for students who plan to do research and/or product development in the area of system building.",
       "assess": "Type of Evaluation Weightage (in %) Mid-term exams, quizzes 20 End-term exam 30 Assignments and projects 50",
       "projectWeight": 50,
-      "projectSource": "nts and projects 50"
+      "projectSource": "nts and projects 50",
+      "curriculumYears": []
     },
     {
       "id": 133,
@@ -3126,7 +3393,10 @@
       "teach": "This course builds the foundation for inferring the principles of biological systems using mathematical modelling. Lectures include solving problems in class and participation of students and include discussion on research articles. Evaluations test their ability to solve and implement models using computers.\n\n6.",
       "assess": " Quiz - 20%  End semester exam – 30%  Assignments – 30%  Short project – 20%",
       "projectWeight": 20,
-      "projectSource": " Short project – 20%"
+      "projectSource": " Short project – 20%",
+      "curriculumYears": [
+        3
+      ]
     },
     {
       "id": 134,
@@ -3152,7 +3422,8 @@
       "assess": "Type of Evaluation Weightage (in %) Quiz-1 20% Labs 20% Tech Product Quiz-2 20% Demo and Presentation 10% Final submission 30%",
       "raw": "Title of the Course : Technology Product Entrepreneurship\nFaculty Name : Ramesh Loganathan, Prakash Yalla and Sathish K\nCourse Code : CS9.424 Credits 4 L - T - P :3-1-0 (L - Lecture hours, T-Tutorial hours, P - Practical hours)\nName of the Program : Technology product entrepreneurship\u0002Pre-Requisites : No prerequisites\nCourse Outcomes :\nThis course introduces the fundamentals of technology product entrepreneurship. You will learn the process of building a technology enterprise in a workshop format. Starting from a technology\n\nidea, mapping the idea to a high-potential commercial opportunity, defining/designing/validating the product, figuring out the market avenues & how to sell the product, and planning/managing rapid growth.\nThe class will apply the learning to their tech product ideas and create a venture able product & plan; in a workshop mode thru extensive hands-on assignments concurrent with course modules.\nCO1-Understand how to evaluate product ideas and assess the market opportunity in real-time, along with learning from current scenarios.\nCO2-Connect products with markets and identify market & customer segments with the help of frameworks and business models.\nCO3-Assess competition and evolve Value proposition for the product in cognisance of the current market trends and ever-evolving customer needs.\nCO4-Be able to put a complete business plan for a technology product, after analysing the markets and building a GTM strategy.",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 135,
@@ -3175,7 +3446,11 @@
       "teach": "The key goal of the course is to convey a spirit of excitement and grasp basic ideas regarding information-theory’s role in various applications, including communications, data processing, storage, security and privacy, etc. Towards that end we will have worksheets (assignments) regularly to help students to grasp the material. Further, to give the students a taste of current research in these areas, a paper or a topic will be assigned to be presented at the end of course as a term paper presentation.\n=====================================================================",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 20 Mid Sem Exam Quiz-2 End Sem Exam 35 Assignments 20 Project 25 Term Paper Other Evaluation",
       "projectWeight": 25,
-      "projectSource": "ents 20 Project 25 Term Paper Other Evaluatio"
+      "projectSource": "ents 20 Project 25 Term Paper Other Evaluatio",
+      "curriculumYears": [
+        1,
+        2
+      ]
     },
     {
       "id": 136,
@@ -3200,7 +3475,8 @@
       "teach": "The objective is to present a broad overview of some of the advanced theories of physics that describe the universe at different length scales. Lectures are designed to keep the in-depth technical details at a minimum level. Instead, focus is given more on intuitive understanding. Lessons are augmented by additional study materials including YouTube videos and not-too-technical scientific articles.\n6.",
       "assess": "Assignments + Quizzes – (30%), Mid-term evaluation (30%), Final exam (40%)",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 137,
@@ -3225,7 +3501,8 @@
       "assess": "",
       "raw": "Title of the Course : Theory of Innovation: the UPI experience\nCourse Faculty : Santanu Paul and Ramesh Loganathan\nCourse Code : TBD\nCredits : 2 Credits (half sem)\n1. Course Overview\nCourse desc: Theoretical Foundations of Innovation: Theory, Systems, and Digital Public Infrastructure The \"Theory of Innovation: the UPI experience\" is a two-credit, half-semester course that bridges foundational innovation theory with the empirical realities of Digital Public Infrastructure (DPI) using India's Unified Payments Interface (UPI) as its core case study. Structured across four comprehensive modules, the curriculum applies Henry Petroski’s failure-driven design, W. Brian Arthur’s combinatorial innovation, Henry Chesbrough’s open innovation and ecosystem governance, and Everett Rogers’ diffusion of innovations to analyze how transformative payment systems emerge, scale, and reshape markets. The course is assessed through a combination of participation, assignments, a mid-term failure and architecture audit, a final capstone research\n\npaper Learning Objectives This course bridges foundational innovation theory with the empirical realities of Digital Public Infrastructure (DPI), using India’s Unified Payments Interface (UPI) as its anchoring case study.\nDrawing on pedagogical models from leading global institutions—including the University of Zurich, Copenhagen Business School, MIT Sloan, Columbia Business School, and the Institute for Progress—the curriculum is structured around four core theoretical pillars that explain how transformative systems emerge, evolve, govern ecosystems, and scale across populations.\nThe theories of innovation to be covered:\na. Joseph Schumpeter’s Theory of Creative Destruction Joseph Schumpeter argued that innovation drives economic progressthrough a process called \"creative destruction,\" where fresh technologies and business models constantly sweep away old, outdated structures. This relentless cycle eliminates legacy monopolies and forces the entire market to adapt, modernize, and grow.\nb. Clayton Christensen’s Disruptive Innovation Model Showed how smaller companies can challenge established market giants by targeting overlooked customers with simpler, more affordable alternatives. These disruptersstart atthe bottom of the market and steadily improve their offerings until they completely take over the mainstream.\nc. Henry Chesbrough’s Open Innovation Framework That companies cannot rely solely on in-house R&D and must instead look outward to succeed. By actively partnering with startups, research institutions, and other industries, businesses can bring in outside ideas while also commercializing their own unused internal ideas d. Everett Rogers’ Diffusion of Innovations Theory New ideas and productsspread through a population over time, moving steadily from risk-taking innovators and influential early adopters to the cautious early and late majorities, and finally to traditional laggards. Tracking these stages helps predict how and when a new technology will achieve mass adoption.\ne. Systems ofInnovation: Triple/Quadruple Helix Model This model views innovation as a team effort rather than the isolated achievement of a single company orinventor. It highlights how continuous, collaborative interaction between universities, businesses, government agencies, and civil society creates a robust ecosystem that drives technological and social progress.\n2. Course Outcomes\n\nBy the end of this course, students will be able to:\nCO1-Understand how to evaluate Innovation needs and opportunities Deconstruct the technical and architectural origins of UPI through Petroski’s Form Follows Failure and Arthur’s Combinatorial Innovation. Joseph Schumpeter’s Theory of Creative Destruction.\nCO2-Approaches to find innovative ideas and Connect the same with markets/problems .\nEngage broader ecosystem and expand ideas. Analyze multi-sided platform governance and public-private collaboration using Chesbrough’sOpen Innovation alongside Triple/Quadruple Helix ecosystem models.\nO3-Assess how innovations may get adopted, and evolve unique Value creation.\nEvaluate population-scale behavioral adoption and market reshaping through Rogers’ Diffusion of Innovations and Christensen’s Disruptive Innovation.\nCO4- Models to scale innovation leveraging broader ecosystem Synthesize economic growth theory (Schumpeter’s Creative Destruction) and multi-level organizational processes to design or scale modern innovation systems.[Systems of Innovation:\nTriple/Quadruple Helix Model]\n3. Pedagogy An UPI technology development journey as a case study, present various theories and how it applies to UPI experience.\n4 module structure. Each module will have one concept covered thru example, related reading (research paper), UPI relevance, an in class activity.\nThe Four-Module Curriculum Structure\n● Module I: Form Follows Failure (Henry Petroski)\n● Module II: Combinatorial Innovation (W. Brian Arthur)\n● Module III: Open Innovation (Henry Chesbrough)\n● Module IV: Diffusion of Innovations (Everett Rogers) Will include a short paper in the midterm and full paper at end term. Possibly around:\n● Engineering & Architectural Evolution: Synthesizes Henry Petroski’s failure-driven design philosophy with Brian Arthur’s combinatorial technology theory and Copenhagen Business School’s architectural innovation lens.\n● Ecosystems & Open Standards: Adapts the University of Zurich’s inter-organizational alliance focus and Chesbrough’s open innovation framework to public-utility rails.\n● Diffusion & Market Disruption: Draws on Columbia Business School (B7667) customer adoption\n\npsychology, Rogers’ diffusion curves, and Christensen’s disruption mechanics.\n4. Assessment Structure Component Weight Deliverable Description Class participation and quizzes 20 Assignments 20 Mid-Term paper:\nFailure & Architecture Audit 20 A 2,500-word paper combining Petroski (Module I) and Arthur (Module II) to diagnose an emerging bottleneck in Indian DPI Final Capstone Research Paper 20 A 5,000-word scholarly paper or policy proposal evaluating a major innovation system across all four theoretical lenses, India centered Endsem Exam 20\n3.",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": []
     },
     {
       "id": 138,
@@ -3248,7 +3525,10 @@
       "teach": "Along with prepared slides, tools are used to write material extempore and draw pictures to explain the material.\nClass exercises are used to ensure effective learning.\nAssignments are open for discussion before submission, though submission must be original.\nInstructor is available 24X7 for discussions over the net either by a meeting or over email. This interactive process has helped the students to develop clarity on the learning material.\n6.",
       "assess": "Quiz 25% Final Exam 55% Assignments (4) 20%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        2
+      ]
     },
     {
       "id": 139,
@@ -3272,7 +3552,10 @@
       "teach": "Section A: Philosophy – the general teaching strategy employed is the use of conceptual puzzles to introduce course topics. Lectures make use of this strategy to impress upon students the need to critically reflect on problems and the relevance of doing a careful, philosophical investigation of those issues. Students are taught effective reasoning skills to engage with abstract ideas without spoon feeding them any settled philosophical truths. They are trained to think for themselves in a clear and organized manner and encouraged to ask meaningful questions that enrich debates about what we take for granted in thinking and knowing about the world and ourselves.\nSection B: Literature– Plays, novels and poetry have given their authors and their readers an opportunity to consider what it is to be human. This course looks at some the ways in which literary practices imagine and express our relation to the world. The module will survey sets of concepts and intellectual assumptions that constitute historical, cultural, textual, and critical methods of literary analyses. We shall look at specific texts to see how the field of literary studies has evolved to reformulate its primary concerns and moved beyond canon formation to questions of epistemology and subjectivity.\nStudents are expected to read six full texts in the course of the module.\n6.",
       "assess": "Section A: Philosophy – questions are carefully designed to make students reflect critically on what they read.\nStudents are assessed for abilities like logically dissecting issues, questioning assumptions, clarifying distinctions, and bringing out nuances. In assignments and exams, students are expected to demonstrate these abilities by presenting their views clearly, assessing competing positions systematically, anticipating possible objections to a reasoned conclusion and composing cogent responses to those objections. The\n\nassessment components and their weightages are as follows. Assignments: 35%, Essay 10%, and class participation: 10%.?\nSection A: Literature Type of Evaluation Weightage (in %) In-Class assignments (Due every week) 20% Term Paper 1 10% Term Paper 2 15% Participation 5%",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        1
+      ]
     },
     {
       "id": 140,
@@ -3295,7 +3578,10 @@
       "teach": "This course aims at reading, critically evaluating, and thinking through contemporary debates in technology ethics from the dual perspectives of design as well as use. For this purposes, the main strategy is to share the readings and resource material beforehand for the students to acquaint themselves with the topics and use the class time to discuss and evaluate the implications of the various positions respective to each topic. Continuous",
       "assess": "students have acquired the requisite conceptual understanding to explicate and argue for their position with greater nuance and logical rigor.\n6.Assessment Methods and Weightages in Brief Continuous assessment in the form of quiz and exam will make up the entire weightage of the evaluation. The assigned weightage is as follows:\nType of Evaluation Weightage (in %) Quiz 20 Pop quiz 20 Endsem 60",
       "projectWeight": 0,
-      "projectSource": ""
+      "projectSource": "",
+      "curriculumYears": [
+        4
+      ]
     },
     {
       "id": 141,
@@ -3319,7 +3605,8 @@
       "teach": "Student teams present and critique recent papers in class. Two programming assignments and a semester-long team project give hands-on experience in implementing, training and comparing these models against a Transformer baseline, with feedback at the proposal, mid-review and final milestones. Guest lectures from the speech group extend the methods to a second modality and show how they behave beyond text Evaluation based on personal viva to judge deeper understanding.\n=======================================================================",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Mid Sem Exam 15 End Sem Exam 15 Project 60 Seminar 10 Project (60%) Teams of 2–3 build and evaluate one architecture from the course against a matched autoregressive Transformer baseline (comment 9).\nProject types (pick one):\n1. Reproduce and extend: reproduce a key result from a course paper at small scale, then test one change of your own (for example, block diffusion with a new remasking schedule).\n2. Apply to a new setting: take an architecture to a new language, modality or task, such as Indic-language generation, speech synthesis or recognition, or long-document modeling.\n3. Comparative study: train two or more architecture families under the same compute budget and analyse where each wins (for example, Mamba vs. DeltaNet vs. Transformer on a recall-heavy task).\n\nProject Milestones:\nMilestone When Deliverable Weight Proposal Week 4 2-page proposal: question, method, data, baseline, evaluation plan 10% Mid-review Week 8 Working baseline and first results; 10-minute check-in 15% Final report and code Week 13 6–8 page paper in ACL format, plus the repository 25% Presentation and demo\nWeek 13 15-minute talk with Q",
       "projectWeight": 60,
-      "projectSource": "Project 60%"
+      "projectSource": "Project 60%",
+      "curriculumYears": []
     },
     {
       "id": 142,
@@ -3343,7 +3630,8 @@
       "teach": "● The course is planned to be a balance between theory and practice.\n● Traditionally, this course has been a theory intensive course with little emphasis on implementation and applications. We will however flip this around.\n● We will introduce theoretical mathematical concepts on a need to know basis or as and when required.\n● The emphasis will be to look at a lot of examples of MDP’s and RL algorithms and possible be able to use them in real world examples.",
       "assess": "(The table is only indicative) Type of Evaluation Weightage (in %) Quiz-1 10 Mid SemExam 20 Quiz-2 10 End Sem Exam 20 Assignments 20 Project 20 Term Paper 0 Other Evaluation 0",
       "projectWeight": 20,
-      "projectSource": "ents 20 Project 20 Term Paper 0 Other Evaluat"
+      "projectSource": "ents 20 Project 20 Term Paper 0 Other Evaluat",
+      "curriculumYears": []
     },
     {
       "id": 143,
@@ -3367,7 +3655,8 @@
       "teach": "It is topics course in speech to speech translation. Indian government has taken Speech to speech translation in Indian languages as mission project. There is a need to generate manpower in this new are which is combination of NLP and Speech domains. This is mainly project oriented course. After demonstration of necessary topics like Machine translation, ASR and TTS projects will be given.",
       "assess": "Quiz 20% Assignments 30% Project 50%",
       "projectWeight": 50,
-      "projectSource": "nts 30% Project 50%"
+      "projectSource": "nts 30% Project 50%",
+      "curriculumYears": []
     },
     {
       "id": 144,
@@ -3391,7 +3680,8 @@
       "assess": "Assessment Methods Weightage 1 Classroom /Home activities & assignments 30% 2 Project Individual/Group 50% 3 Final Exam 20% Total 100%",
       "raw": "Title of the Course : User Interaction and Usability of Digital Products\nFaculty : Raman Saxena\nCourse Code : CS5.401 No. of Credits 4\nFormat: Lecture; Tutorial; Labs/Studio: 1.5 -1- 3\nTarget Students: Open elective for UG, DD and PG Humanities, and across CS and EC programme Pre-requisite: No\nClass size: 30 Students max.\nCourse Objectives & Outcomes A Positive and Delightful User Experience and High Usability is critical for the succesful acceptance and adoption of any software and digital products by their targeted users. This course focuses on the principles and techniques in the design of an easy to use, safe, trustworthy, efficient and comfortable interaction betweenhuman and computers underthe overall goal of delivering a delightful user experience,which is the key successfactor for any software and digital products.\nThis course introduces the fields of Interaction Design, User Experience (UX) Research, UX Design, and Usability of software and digital products & systems. Students will learn about the Human-Centered SoftwareDevelopment Lifecycle including gaining an understanding of what is involved in Designing Interactions andUser Experience (Human-computer Interaction-HCI, Human-Centered Design - HCD, Digital Anthropology,Cognitive/Mental Models, Human-Action Cycle, Perception, Attention and Memory, Gestalt Principles/laws,Information Architecture, Task/User Flows, etc.), UX Research (understanding User Needs & Requirements, Ethnography Research, Contextual Inquiries, Interviews, Qualitative and Quantitive Research, User Personas,Use Cases diagrams, etc.), Software Usability (Including Low Fidelity and High\u0002Fidelity Prototyping, Heuristic Review, Usability Matrix, Usability Evaluation/Testing in the development cycle, etc.) using principles of interaction design, user experience, and usability engineering. The course will also investigate technology trends such as AI influence on User Interfaces and UX, Conversational User Interfaces (Chatbots.),etc., and their influence on the interactions between users and computers.\nA significant number of students graduating from the CS and ECE backgrounds serve as software engineers and developers in the IT, Software and other industry working on designing and developing software and digital products and systems. This course will not only help them better prepare to design and develop human-centered, easy to use & usable software and digital products and system leading to higher acceptance and adoption of those products but also to work with the product managers and designers more collaboratively andeffectively.\nLearning Outcomes LO-1: Demonstrate good understanding and implementation of User-centered design, HCI. Software interaction Design, Principles of User Experience and Software Usability in software development lifecycles.\nLO-2: Demonstrate good understanding of Interaction design and user experience from the perspectives of human- centered design and human/social sciences including digital anthropology and cognitive sciences, Cognitive Modeling, Human-Action Cycle (HAC), Designer Models, User Workflows, Task analysis and Modelling and System Images.\nLO-3: Demonstrate good understanding and skills to conduct User Experience Research, collect User Requirements, UserPersonas, Use Cases, and evaluate acceptance and adoption of software and digital products and services amongst the targeted user group.\nLO-4: Demonstrate the ability and skills for Information and Data Visualization, Information Architecture, Interaction Models, User Interface Elements, Wireframes and Rapid Prototyping and to articulate new trends in HCI/UX and UI - including AI Influence on UI/UX, Conversational UI or chatbot interfaces\n\nLO-5: Demonstrate good understanding of software usability, usability matrix and skills to conduct usability evaluationsincluding heuristics reviews, usability testing of the software and digital products along with documenting deliverables and communicating course project outcomes LO- 6: Exhibit aptitude for working in teams and deliver task outcomes effectively.\nLO PO1 PO 2 PO3 PO4 PO 5 PO 6 PO7 PO8 PO9 PO1 0 PO 11 PO 12 PS O1 PS O2 PSO 3 PSO 4 LO1 1 1 3 3 2 LO2 3 3 2 LO3 1 3 3 LO4 3 3 3 LO5 3 3 3 LO6 3 2 3 2 Teaching-Learning Strategies To enhance the learning and making it interesting and motivating, other than lecture sessions this course will include lots of interactive and hands-on activities, quizzes, classroom, fieldwork, and studio assignments and experiments both individual and group. Accordingly in the beginning, this course will run like a lecture and tutorial format but later it willtransform into a studio format with students working on a project exploring Human-centered Software Design and Development Lifecycle, User Experience and UX in domain of their interest including, software/IT products including Mobility, Healthcare, Learning, E- commerce, and Utility etc. to experience the full HCI /UX cycle. The course will introduce and discuss a few case studies to HCI, User Experience and UI Design of software/IT/digital products, applications, and services. Other than attending lectures and doing classroom exercises & assignments, students need to spend 4 hours per week on home/field assignments.\nLesson Plans\n• The Course will be divided into lectures (around 24, around 12 in each part) and hands-on work includingassignments, classroom exercises and homework.\n• The course will also include fieldwork, hand on activities, learning by doing, to practice the learning from thelectures.\n• Introduce and discuss a couple of case studies including cases related to the new product development and ICTdomain.\n• It will introduce and discuss a couple of case studies including cases related to HCI, User Experience and UIDesign of software products.\n• Design Project covering Interaction Design, User Experience Design and =project to practice HCI, UX, UI andUsability learnings.\n• Other than attending lectures and doing classroom exercises & assignments students need to spend around fourto five hours per week on home/field assignments.\nThis course will consist of the following units.\nUNIT 1: Introduction to User Experience UNIT 2: Understanding Human-Machine System\n\n• What is User Experience and UX Design?\n• How User interact with outside world?\n• Human Conceptual/Mental models\n• Conflict between Mental Models andDesign Models.\n• Understanding Human-Machine System\n• Human-Action Cycle (HAC)\n• 7 stages of Human-action cycle\n• User Experience Research UNIT 3: Social and Human Science inInteraction, UX and Usability UNIT 4: User-Centered approach to Software Design\n• Digital Anthropology\n• Ethnographic Design\n• Attention and Memory\n• Gestalt theory and principles\n• UI Elements including color andinteraction models.\n• Perceived Usefulness & Ease of Use\n• Understanding User Persona\n• Why user person is important\n• Use cases, User stories\n• Task Flows & Task Analysis\n• Human-centered software Design Workflow\n• UXUI Qualitative Re",
       "projectWeight": 50,
-      "projectSource": "s 30% 2 Project Individual/Group 50% 3 Final"
+      "projectSource": "s 30% 2 Project Individual/Group 50% 3 Final",
+      "curriculumYears": []
     },
     {
       "id": 145,
@@ -3415,7 +3705,11 @@
       "teach": "This is a discussed based course. The instructor shares information on a topic and guides the discussion in the class by asking the right questions. By keeping the objectives in mind, the instructor adopts different techniques including smaller group discussions, role-play/skit, use of video clips/films or images to analyse and some activities to keep the students engaged in class throughout. Talks by experts who made a difference are also organised for the batch.\n6.",
       "assess": "This is a Pass/Fail course. The assessment methods include submissions of assignments and term papers.\nCritical thinking is expected from watching relevant short films or by reading assigned books. The\n\nclassroom participation is also taken into consideration for evaluation. There are a few community-based activities and projects also. Participation in them is also important.\n----------------------------------------------------------------------------------------------------------------------------------------",
       "projectWeight": null,
-      "projectSource": "Project mentioned, weight not stated"
+      "projectSource": "Project mentioned, weight not stated",
+      "curriculumYears": [
+        1,
+        2
+      ]
     }
   ]
 }

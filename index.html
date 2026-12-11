@@ -189,7 +189,7 @@ var SECTIONS=[
  {id:'biz',name:'Product, Business & Innovation'},
  {id:'hum',name:'Humanities, Society & Arts'}
 ];
-var C=[], byId={}, state={q:'',view:'sec',cred:null,half:null,fac:null,project:null,section:null,open:null};
+var C=[], byId={}, state={q:'',view:'sec',cred:null,half:null,fac:null,project:null,years:[],section:null,open:null};
 var $=function(s){return document.querySelector(s)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function rx(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}
@@ -222,6 +222,10 @@ function visible(){
     if(state.cred!=null && c.credits!==state.cred) return false;
     if(state.half){ if(state.half==='full'){ if(c.half) return false } else if(c.half.indexOf(state.half)<0) return false }
     if(state.fac && c.faculty.indexOf(state.fac)<0) return false;
+    if(state.years.length){
+      var years=Array.isArray(c.curriculumYears)&&c.curriculumYears.length?c.curriculumYears.map(String):['other'];
+      if(!years.some(function(y){return state.years.indexOf(y)>=0})) return false;
+    }
     if(state.project){
       var w=typeof c.projectWeight==='number'?c.projectWeight:null;
       if(state.project==='hide' && w!=null && w>0) return false;
@@ -256,7 +260,7 @@ function rowHTML(c,toks){
   var sn=snippet(c,toks);
   return '<button type="button" class="row" data-id="'+c.id+'">'
    +'<span class="code">'+hl(c.code,toks)+'</span>'
-   +'<span class="cname">'+hl(c.name,toks)+(c.half?'<span class="b">'+esc(c.half)+'</span>':'')+(c.code==='TBD'?'<span class="b tbd">NEW</span>':'')+(c.projectWeight>0?'<span class="b">Project '+c.projectWeight+'%</span>':'')+'</span>'
+   +'<span class="cname">'+hl(c.name,toks)+(c.half?'<span class="b">'+esc(c.half)+'</span>':'')+(c.code==='TBD'?'<span class="b tbd">NEW</span>':'')+(c.curriculumYears&&c.curriculumYears.length?'<span class="b tbd">UG Year '+c.curriculumYears.join('/')+'</span>':'')+(c.projectWeight>0?'<span class="b">Project '+c.projectWeight+'%</span>':'')+'</span>'
    +'<span class="ltpc">'+esc(c.ltpc)+'</span>'
    +'<span class="profs">'+hl(c.facultyRaw,toks)+'</span>'
    +(sn?'<span class="snip">'+sn+'</span>':'')
@@ -269,6 +273,10 @@ function renderFilters(){
   h+='<div class="fgroup"><span class="flabel">Credits</span>'+[2,3,4,5].map(function(n){return '<button type="button" class="chip" data-cred="'+n+'" aria-pressed="'+(state.cred===n)+'">'+n+'</button>'}).join('')+'</div>';
   h+='<div class="fgroup"><span class="flabel">Duration</span>'
    +[['H1','First half'],['H2','Second half'],['full','Full semester']].map(function(p){return '<button type="button" class="chip" data-half="'+p[0]+'" aria-pressed="'+(state.half===p[0])+'">'+p[1]+'</button>'}).join('')+'</div>';
+  var yearOptions=[1,2,3,4,5].filter(function(n){return C.some(function(c){return c.curriculumYears&&c.curriculumYears.indexOf(n)>=0})}).map(function(n){return [String(n),'Year '+n]});
+  yearOptions.push(['other','Electives / other']);
+  h+='<div class="fgroup" title="UG year tags follow the curriculum PDF. Electives and postgraduate courses without a fixed UG year are grouped separately. No selected years shows all courses."><span class="flabel">UG year</span>'
+   +yearOptions.map(function(p){return '<button type="button" class="chip" data-year="'+p[0]+'" aria-pressed="'+(state.years.indexOf(p[0])>=0)+'">'+p[1]+'</button>'}).join('')+'</div>';
   h+='<div class="fgroup"><span class="flabel">Project work</span>'
    +[['with','With project'],['none','No project'],['hide','Hide project courses'],['10+','10%+'],['20+','20%+'],['30+','30%+'],['40+','40%+'],['50+','50%+']].map(function(p){return '<button type="button" class="chip" data-project="'+p[0]+'" aria-pressed="'+(state.project===p[0])+'">'+p[1]+'</button>'}).join('')+'</div>';
   if(state.fac) h+='<div class="fgroup"><span class="flabel">Professor</span><button type="button" class="chip fac" data-clearfac="1">'+esc(state.fac)+' &times;</button></div>';
@@ -305,7 +313,7 @@ function render(){
   } else {
     profMap(list).forEach(function(p){
       out+='<div class="pf"><div class="pf-h"><h3>'+hl(p.name,toks)+'</h3><span>'+p.courses.length+' course'+(p.courses.length>1?'s':'')+'</span></div><ul>'
-        +p.courses.map(function(c){return '<li><button type="button" data-id="'+c.id+'"><span class="code">'+esc(c.code)+'</span><span class="cname">'+hl(c.name,toks)+(c.half?'<span class="b">'+esc(c.half)+'</span>':'')+'</span></button></li>'}).join('')
+        +p.courses.map(function(c){return '<li><button type="button" data-id="'+c.id+'"><span class="code">'+esc(c.code)+'</span><span class="cname">'+hl(c.name,toks)+(c.half?'<span class="b">'+esc(c.half)+'</span>':'')+(c.curriculumYears&&c.curriculumYears.length?'<span class="b tbd">UG Year '+c.curriculumYears.join('/')+'</span>':'')+'</span></button></li>'}).join('')
         +'</ul></div>';
     });
   }
@@ -335,6 +343,7 @@ function openCourse(id,push){
    +'<div class="sheet-body" id="sbody"><span class="code">'+esc(c.code)+'</span><h1>'+esc(c.name)+'</h1>'
    +'<div class="meta"><span class="tag">L-T-P-C <b>'+esc(c.ltpc)+'</b></span><span class="tag"><b>'+c.credits+'</b> credits</span>'
    +(c.half?'<span class="tag">Half semester <b>'+esc(c.half)+'</b></span>':'')+(c.cap?'<span class="tag">Max <b>'+esc(c.cap)+'</b> students</span>':'')
+   +(c.curriculumYears&&c.curriculumYears.length?'<span class="tag">UG curriculum year <b>'+c.curriculumYears.join(', ')+'</b></span>':'<span class="tag">Elective / no fixed UG year</span>')
    +(c.projectWeight>0?'<span class="tag">Project work <b>~'+c.projectWeight+'%</b> of grade</span>':(c.projectWeight===0?'<span class="tag">No project in grading</span>':''))
    +(c.code==='TBD'?'<span class="tag">Course number to be assigned</span>':'')+'</div>'
    +'<h2 style="margin-top:6px">Professors</h2><div class="facs">'+c.faculty.map(function(f){return '<button type="button" class="chip fac" data-fac="'+esc(f)+'">'+esc(f)+'</button>'}).join('')+'</div>'
@@ -369,6 +378,7 @@ document.addEventListener('click',function(e){
   var cr=t.closest('[data-cred]'); if(cr){ var n=+cr.getAttribute('data-cred'); state.cred=state.cred===n?null:n; render(); return }
   var hf=t.closest('[data-half]'); if(hf){ var v=hf.getAttribute('data-half'); state.half=state.half===v?null:v; render(); return }
   var pj=t.closest('[data-project]'); if(pj){ var v=pj.getAttribute('data-project'); state.project=state.project===v?null:v; render(); return }
+  var yr=t.closest('[data-year]'); if(yr){ var v=yr.getAttribute('data-year'); var i=state.years.indexOf(v); if(i>=0) state.years.splice(i,1); else state.years.push(v); render(); return }
   var cp=t.closest('[data-copy]'); if(cp){ copySection(cp); return }
   var sl=t.closest('a[data-sec]'); if(sl){ e.preventDefault(); state.section=sl.getAttribute('data-sec'); var el=document.getElementById('s-'+state.section); if(el) el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'}); document.querySelectorAll('.nav a').forEach(function(a){a.classList.toggle('on',a===sl)}); return }
   if(t.closest('[data-noop]')){ e.preventDefault() }

@@ -14,7 +14,9 @@
 6. Review project-work estimates in `data/courses.json` and place confirmed
    corrections in `config/overrides.json`.
 7. Update `config/sections.json` if the topic-section grouping changes.
-8. Start a local server and check search, section navigation, the course sheet,
+8. Update each course's `curriculumYears` from the new curriculum; leave it
+   empty when an elective has no fixed year.
+9. Start a local server and check search, section navigation, the course sheet,
    project filters, mobile layout, and dark/light themes.
-9. Commit and push to `main`. Vercel redeploys automatically when GitHub is
+10. Commit and push to `main`. Vercel redeploys automatically when GitHub is
    connected.
